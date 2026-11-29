@@ -2,10 +2,19 @@
   "platform": "youtube",
   "query": "\"dinosaur jr\" OR mascis OR \"j mascis\" OR \"jmascis\" OR sebadoh OR \"lou Barlow\" OR \"dinosaurjr\"",
   "max_results": 300,
-  "fetched_at_utc": "2026-11-28 12:01 UTC",
-  "fetched_at_iso": "2026-11-28T12:01:34Z",
+  "fetched_at_utc": "2026-11-29 00:03 UTC",
+  "fetched_at_iso": "2026-11-29T00:03:36Z",
   "result_count": 300,
   "videos": [
+    {
+      "video_id": "eYNpONlEvF8",
+      "title": "Squier J Mascis Jazzmaster Mods | Gotoh 510 Tuners &amp; Rewiring [ASMR]",
+      "description": "Follow this Squier J Mascis Jazzmaster modification, from fitting Gotoh 510 Series tuners to rebuilding the wiring under the gold ...",
+      "published_at": "2026-11-28T13:30:19Z",
+      "channel_title": "Eom Works",
+      "channel_id": "UCAE9WMM8iIETpIfpUDLPGFA",
+      "thumbnail_url": "https://i.ytimg.com/vi/eYNpONlEvF8/hqdefault.jpg"
+    },
     {
       "video_id": "vezBgMCaDtM",
       "title": "\ud83e\udd96 Dinosaur Dance Party! \ud83d\udc83\ud83d\udd7a Singing La La La \ud83d\ude02 | Funny Dino Dance #Shorts #dinosaurjr #dino#song",
@@ -367,6 +376,15 @@
       "thumbnail_url": "https://i.ytimg.com/vi/SINuzNYU190/hqdefault.jpg"
     },
     {
+      "video_id": "nXQmyi1lzYo",
+      "title": "Blowing It / I Live For That Look (Live, Maxwell&#39;s, Hoboken, NJ, 17 January 1991)",
+      "description": "Provided to YouTube by Cherry Red Records Blowing It / I Live For That Look (Live, Maxwell's, Hoboken, NJ, 17 January 1991) ...",
+      "published_at": "2026-11-26T10:00:16Z",
+      "channel_title": "Dinosaur Jr - Topic",
+      "channel_id": "UCIhZQ-Z3wMKtMVJ7k9gc-gA",
+      "thumbnail_url": "https://i.ytimg.com/vi/nXQmyi1lzYo/hqdefault.jpg"
+    },
+    {
       "video_id": "zfVi2vlFDNk",
       "title": "Sludgefeast (Live, Town &amp; Country Club, London, 2 October 1991)",
       "description": "Provided to YouTube by Cherry Red Records Sludgefeast (Live, Town & Country Club, London, 2 October 1991) \u00b7 Dinosaur Jr.",
@@ -383,15 +401,6 @@
       "channel_title": "Dinosaur Jr. - Topic",
       "channel_id": "UCIhZQ-Z3wMKtMVJ7k9gc-gA",
       "thumbnail_url": "https://i.ytimg.com/vi/_tUklFKoVJI/hqdefault.jpg"
-    },
-    {
-      "video_id": "nXQmyi1lzYo",
-      "title": "Blowing It / I Live For That Look (Live, Maxwell&#39;s, Hoboken, NJ, 17 January 1991)",
-      "description": "Provided to YouTube by Cherry Red Records Blowing It / I Live For That Look (Live, Maxwell's, Hoboken, NJ, 17 January 1991) ...",
-      "published_at": "2026-11-26T10:00:16Z",
-      "channel_title": "Dinosaur Jr. - Topic",
-      "channel_id": "UCIhZQ-Z3wMKtMVJ7k9gc-gA",
-      "thumbnail_url": "https://i.ytimg.com/vi/nXQmyi1lzYo/hqdefault.jpg"
     },
     {
       "video_id": "Et3LJT2qQnI",
@@ -772,15 +781,6 @@
       "thumbnail_url": "https://i.ytimg.com/vi/eZ4Ozqf-ro4/hqdefault.jpg"
     },
     {
-      "video_id": "YKOxyoZ2n5c",
-      "title": "Dinosaur Jr. - &quot;Feel the Pain&quot; Performed Live in Houston, TX on November 4, 2026",
-      "description": "Dinosaur Jr. - \"Feel the Pain\" House of Blues - Houston, TX November 4, 2026 Presented By Descent Music Live I do not own this ...",
-      "published_at": "2026-11-06T06:00:11Z",
-      "channel_title": "Descent Music Live",
-      "channel_id": "UCYCurWVvkcHCdKlpPsJZDnw",
-      "thumbnail_url": "https://i.ytimg.com/vi/YKOxyoZ2n5c/hqdefault.jpg"
-    },
-    {
       "video_id": "yxOmN3jE5UE",
       "title": "Dinosaur Jr. - [Full Concert] (Houston 11.04.26) 4K",
       "description": "House of Blues - Front Row Houston, Texas 11.04.26 0:26 Severed Lips 6:48 In a Jar 11:00 Watch the Corners 16:15 No Friends ...",
@@ -1130,6 +1130,15 @@
       "channel_title": "Dean Keim",
       "channel_id": "UCgPsPjWdbV3-yVGiuhrQjEw",
       "thumbnail_url": "https://i.ytimg.com/vi/jPnc64svifo/hqdefault.jpg"
+    },
+    {
+      "video_id": "c_p58qv_Mh8",
+      "title": "J Mascis reacts: Lamb Costumes, Stolen Guitars &amp; Skateboarding Bulldogs \ud83c\udf99\ufe0f\ud83d\udca5",
+      "description": "JETZT DEN KANAL ABONNIEREN: http://bit.ly/DiffusAbo For more than 40 years, @dinosaurjrtv has been about more than just ...",
+      "published_at": "2026-08-28T16:15:12Z",
+      "channel_title": "DIFFUS",
+      "channel_id": "UC4o-mujs4McofztN_9hArjw",
+      "thumbnail_url": "https://i.ytimg.com/vi/c_p58qv_Mh8/hqdefault.jpg"
     },
     {
       "video_id": "qaT-7LNbqgU",
@@ -2230,24 +2239,6 @@
       "thumbnail_url": "https://i.ytimg.com/vi/SOgibRJxp8g/hqdefault.jpg"
     },
     {
-      "video_id": "JRj0jcfZs7Q",
-      "title": "5 Things I Love About Squier J Mascis Jazzmaster",
-      "description": "Specs & Prices: \u27a1\ufe0f Thomann: https://thmn.to/thoprod/435927?offid=1&affid=1593 \u27a1\ufe0f Amazon: https://amzn.to/45kWi9I ...",
-      "published_at": "2023-11-04T17:16:48Z",
-      "channel_title": "Best Guitars Now",
-      "channel_id": "UC9fzA3SyL0ZxQXByPH1AZdg",
-      "thumbnail_url": "https://i.ytimg.com/vi/JRj0jcfZs7Q/hqdefault.jpg"
-    },
-    {
-      "video_id": "kL5pHap0GyA",
-      "title": "fake Sebadoh",
-      "description": "",
-      "published_at": "2023-11-01T16:43:46Z",
-      "channel_title": "Pete Camerato",
-      "channel_id": "UCrpTqrikTZwYxXZTQIsV3iA",
-      "thumbnail_url": "https://i.ytimg.com/vi/kL5pHap0GyA/hqdefault.jpg"
-    },
-    {
       "video_id": "PL7_8ZUECkg",
       "title": "Every Dinosaur Jr. Album Ranked!",
       "description": "Here are my personal rankings of Dinosaur Jr's 12 studio albums. Please let me know your thoughts in the comments and thank ...",
@@ -2705,6 +2696,15 @@
       "channel_title": "JinYamaguchi",
       "channel_id": "UCRCZ5glWzXOs88t4iam2IZg",
       "thumbnail_url": "https://i.ytimg.com/vi/LZ26OWfOCPk/hqdefault.jpg"
+    },
+    {
+      "video_id": "yr7Z1YO6U88",
+      "title": "Rig Rundown: Dinosaur Jr &#39;s J Mascis [2022]",
+      "description": "Dinosaur Jr.'s J Mascis is rock 'n' roll's loudest low talker. Onstage, the reserved frontman is overshadowed by his three full stacks, ...",
+      "published_at": "2022-01-12T16:00:28Z",
+      "channel_title": "Premier Guitar",
+      "channel_id": "UC5J-hZ4wNf7OlkzIn49LHoQ",
+      "thumbnail_url": "https://i.ytimg.com/vi/yr7Z1YO6U88/hqdefault.jpg"
     }
   ]
 }
