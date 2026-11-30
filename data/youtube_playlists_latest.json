@@ -2,8 +2,8 @@
   "platform": "youtube_playlists",
   "query": "\"dinosaur jr\" OR mascis OR \"j mascis\" OR \"jmascis\" OR sebadoh OR \"lou Barlow\" OR \"dinosaurjr\"",
   "max_results": 300,
-  "fetched_at_utc": "2026-11-29 12:01 UTC",
-  "fetched_at_iso": "2026-11-29T12:01:28Z",
+  "fetched_at_utc": "2026-11-30 00:03 UTC",
+  "fetched_at_iso": "2026-11-30T00:03:35Z",
   "result_count": 300,
   "playlists": [
     {
@@ -2987,16 +2987,6 @@
       "video_count": 19
     },
     {
-      "playlist_id": "PL3GOaZCXVJzxCwrs89_oTx3dCBxFJDlNd",
-      "title": "J. Mascis+Dinosaur Jr.",
-      "description": "",
-      "published_at": "2021-03-03T14:35:06Z",
-      "channel_title": "Andy Vasquez",
-      "channel_id": "UCQFbw19kUGyJDiQXa3f0mqw",
-      "thumbnail_url": "https://i.ytimg.com/vi/3N9yhRlNaUw/hqdefault.jpg",
-      "video_count": 14
-    },
-    {
       "playlist_id": "PLqMDFcO2exQzD8LH0GQMthr1coH5ndp_L",
       "title": "Dinosaur Jr \u2764",
       "description": "",
@@ -3005,6 +2995,16 @@
       "channel_id": "UCGOWw1ycouslKQq0Km_H2Aw",
       "thumbnail_url": "https://i.ytimg.com/vi/gf6PeXCYDog/hqdefault.jpg",
       "video_count": 13
+    },
+    {
+      "playlist_id": "PLz6fYeROpAx5oiHst-oReh_U5lbJc7R6C",
+      "title": "J Mascis - Guest (Studio Tracks)",
+      "description": "Tracks J Mascis performs on as a guest.",
+      "published_at": "2021-02-06T04:42:02Z",
+      "channel_title": "FreakSceneNet",
+      "channel_id": "UC1uTU8Qf20g7zzbc9NJyp2A",
+      "thumbnail_url": "https://i.ytimg.com/vi/37H4LxE9v3E/hqdefault.jpg",
+      "video_count": 145
     }
   ]
 }
