@@ -2,8 +2,8 @@
   "platform": "youtube_playlists",
   "query": "\"dinosaur jr\" OR mascis OR \"j mascis\" OR \"jmascis\" OR sebadoh OR \"lou Barlow\" OR \"dinosaurjr\"",
   "max_results": 300,
-  "fetched_at_utc": "2026-12-01 12:02 UTC",
-  "fetched_at_iso": "2026-12-01T12:02:10Z",
+  "fetched_at_utc": "2026-12-02 00:02 UTC",
+  "fetched_at_iso": "2026-12-02T00:02:52Z",
   "result_count": 300,
   "playlists": [
     {
