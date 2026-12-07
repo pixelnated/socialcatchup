@@ -2,8 +2,8 @@
   "platform": "youtube_playlists",
   "query": "\"dinosaur jr\" OR mascis OR \"j mascis\" OR \"jmascis\" OR sebadoh OR \"lou Barlow\" OR \"dinosaurjr\"",
   "max_results": 300,
-  "fetched_at_utc": "2026-12-07 00:03 UTC",
-  "fetched_at_iso": "2026-12-07T00:03:18Z",
+  "fetched_at_utc": "2026-12-07 12:01 UTC",
+  "fetched_at_iso": "2026-12-07T12:01:21Z",
   "result_count": 300,
   "playlists": [
     {
@@ -1011,7 +1011,7 @@
       "title": "2026.3.1 \u3044\u308d\u3044\u308d\u3042\u308b\u306dXXX Dinosaur Jr. vs Sonic Youth",
       "description": "",
       "published_at": "2026-02-28T10:45:31Z",
-      "channel_title": "h.katoh1975\u306e\u97f3\u697d\u51e6\u65b9\u7b8b  - Music Prescription -",
+      "channel_title": "\u30d7\u30ec\u30a4\u30ea\u30b9\u30c8\u3084",
       "channel_id": "UCHmSwpF0KUflgUdqjigu_wg",
       "thumbnail_url": "https://i.ytimg.com/vi/ItkZHJwmeN4/hqdefault.jpg",
       "video_count": 14
@@ -2647,16 +2647,6 @@
       "video_count": 6
     },
     {
-      "playlist_id": "PLn0sh1kOujQQLGS05lmASVds7sleUkTUG",
-      "title": "Dinosaur Jr \ud83e\udd95",
-      "description": "",
-      "published_at": "2022-09-13T06:21:18Z",
-      "channel_title": "Kristen Puerto",
-      "channel_id": "UCqy_YJqmIfpHSN1-cEI0FAQ",
-      "thumbnail_url": "https://i.ytimg.com/vi/aTbKFdMBTzI/hqdefault.jpg",
-      "video_count": 13
-    },
-    {
       "playlist_id": "PLv9HpcdN23JznQDtUZkFWDM1Xo0U6FSCC",
       "title": "Dinosaur Jr. by Dinosaur Jr.",
       "description": "",
@@ -3005,6 +2995,16 @@
       "channel_id": "UCVqqooL0OLCftRt3s_6BBlQ",
       "thumbnail_url": "https://i.ytimg.com/vi/j9JhVQv-_E4/hqdefault.jpg",
       "video_count": 17
+    },
+    {
+      "playlist_id": "PLHtWhfLVOoRGxlvC2jCyFwJ4odjm2f0rQ",
+      "title": "J\u30fbmascis",
+      "description": "",
+      "published_at": "2021-03-13T23:31:53Z",
+      "channel_title": "\u6e05\u6c34\u88d5\u4e45",
+      "channel_id": "UCxpNFOJVd1juBZTBekRUElQ",
+      "thumbnail_url": "https://i.ytimg.com/vi/51WW3vUKF5Q/hqdefault.jpg",
+      "video_count": 19
     }
   ]
 }
