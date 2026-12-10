@@ -2,10 +2,20 @@
   "platform": "youtube_playlists",
   "query": "\"dinosaur jr\" OR mascis OR \"j mascis\" OR \"jmascis\" OR sebadoh OR \"lou Barlow\" OR \"dinosaurjr\"",
   "max_results": 300,
-  "fetched_at_utc": "2026-12-09 12:01 UTC",
-  "fetched_at_iso": "2026-12-09T12:01:53Z",
+  "fetched_at_utc": "2026-12-10 00:04 UTC",
+  "fetched_at_iso": "2026-12-10T00:04:05Z",
   "result_count": 300,
   "playlists": [
+    {
+      "playlist_id": "PLCcqS-HyhxHE",
+      "title": "Dinosaur Jr - Withouth a Sound",
+      "description": "",
+      "published_at": "2026-12-09T17:35:19Z",
+      "channel_title": "Joe",
+      "channel_id": "UCdfSFoDosyMcu3-LHJBE36A",
+      "thumbnail_url": "https://i.ytimg.com/vi/ItkZHJwmeN4/hqdefault.jpg",
+      "video_count": 11
+    },
     {
       "playlist_id": "PLUahC383ES04",
       "title": "dinosaur jr - you&#39;re living all over me",
@@ -125,6 +135,16 @@
       "channel_id": "UCRTyiuQmnrRd6PLeJuO5YZA",
       "thumbnail_url": "https://i.ytimg.com/vi/9-tkwY2aDkA/hqdefault.jpg",
       "video_count": 161
+    },
+    {
+      "playlist_id": "PLFphpLA9YW1I",
+      "title": "dinosaur jr \ud83d\udc9c\ud83d\udc9c\ud83d\udc9c\ud83d\udc9c\ud83d\udc9c",
+      "description": "",
+      "published_at": "2026-11-25T22:52:57Z",
+      "channel_title": "Pixie Rose lives Courageously ",
+      "channel_id": "UC1s3_YB7WGZcaIOWf_1aqAQ",
+      "thumbnail_url": "https://i.ytimg.com/vi/66VDnSnqWtM/hqdefault.jpg",
+      "video_count": 6
     },
     {
       "playlist_id": "PLYBhZWI-oApQ",
@@ -2985,26 +3005,6 @@
       "channel_id": "UCEVxXOEgf2ZS0WwK9V_Vvhg",
       "thumbnail_url": "https://i.ytimg.com/vi/nB8PKWGeXpA/hqdefault.jpg",
       "video_count": 13
-    },
-    {
-      "playlist_id": "PLFV4Gr8OvH_N39p-DjaxsdZsMgEwsxkzV",
-      "title": "Dinosaur Jr Best Imaginary Mixtape",
-      "description": "https://www.dinosaurjr.com.",
-      "published_at": "2021-01-13T01:53:23Z",
-      "channel_title": "Andrew Bullock",
-      "channel_id": "UCXayJVTj22Z6po2SVwsJn4Q",
-      "thumbnail_url": "https://i.ytimg.com/vi/gHnPaGFzhTY/hqdefault.jpg",
-      "video_count": 19
-    },
-    {
-      "playlist_id": "PLlqCTAn5ppFLSe0tlkFN4ylKOW_mhAPBk",
-      "title": "Dinosaur Jr. - Green Mind [1991] Vinyl rip",
-      "description": "",
-      "published_at": "2020-12-23T21:11:40Z",
-      "channel_title": "Mel\u00f3manu",
-      "channel_id": "UC3BcmKPmZawzC_vNfWagbFQ",
-      "thumbnail_url": "https://i.ytimg.com/vi/PLVIsF3Q3pQ/hqdefault.jpg",
-      "video_count": 10
     }
   ]
 }
