@@ -2,10 +2,20 @@
   "platform": "youtube_playlists",
   "query": "\"dinosaur jr\" OR mascis OR \"j mascis\" OR \"jmascis\" OR sebadoh OR \"lou Barlow\" OR \"dinosaurjr\"",
   "max_results": 300,
-  "fetched_at_utc": "2026-12-10 12:02 UTC",
-  "fetched_at_iso": "2026-12-10T12:02:09Z",
+  "fetched_at_utc": "2026-12-11 00:04 UTC",
+  "fetched_at_iso": "2026-12-11T00:04:01Z",
   "result_count": 300,
   "playlists": [
+    {
+      "playlist_id": "PLAcP38sHBg7c",
+      "title": "J Mascis,",
+      "description": "",
+      "published_at": "2026-12-10T14:18:53Z",
+      "channel_title": "Brian Simard",
+      "channel_id": "UCeFb54Jbpkjzd1vJVNoqTMg",
+      "thumbnail_url": "https://i.ytimg.com/vi/LkgXTDqiRFs/hqdefault.jpg",
+      "video_count": 10
+    },
     {
       "playlist_id": "PLCcqS-HyhxHE",
       "title": "Dinosaur Jr - Withouth a Sound",
@@ -55,16 +65,6 @@
       "channel_id": "UCn84tFecCsEtIeNz1SkPTOg",
       "thumbnail_url": "https://i.ytimg.com/vi/drVJzWIhtWs/hqdefault.jpg",
       "video_count": 20
-    },
-    {
-      "playlist_id": "PLUAlRcqnMIaE",
-      "title": "Dinosaur Jr",
-      "description": "",
-      "published_at": "2026-12-04T07:31:59Z",
-      "channel_title": "A C P",
-      "channel_id": "UCXBeB__vQmaCBTX0_jkxB5Q",
-      "thumbnail_url": "https://i.ytimg.com/vi/drVJzWIhtWs/hqdefault.jpg",
-      "video_count": 43
     },
     {
       "playlist_id": "PLT0K8wKnLD8g",
@@ -161,7 +161,7 @@
       "title": "Dinosaur Jr",
       "description": "",
       "published_at": "2026-11-22T02:10:44Z",
-      "channel_title": "ZHarlam",
+      "channel_title": "Nightmarish Dumpster Fire",
       "channel_id": "UCNm0zIQmyyN9Om5K0J4VmAw",
       "thumbnail_url": "https://i.ytimg.com/vi/4WAFdBU88bg/hqdefault.jpg",
       "video_count": 8
@@ -205,16 +205,6 @@
       "channel_id": "UCQJ2vyLnE2aj8QEy8qHtFaQ",
       "thumbnail_url": "https://i.ytimg.com/vi/1mMYFMT7ey0/hqdefault.jpg",
       "video_count": 6
-    },
-    {
-      "playlist_id": "PLMPxbwHGxW_I",
-      "title": "Dinosaur Jr, Starter Dozen + 2",
-      "description": "A casual proposal that if you take a song from each Dinosaur Jr album, it can work as an intro to the band where you don't get only ...",
-      "published_at": "2026-11-08T23:14:31Z",
-      "channel_title": "TrendyWebAltar",
-      "channel_id": "UCusksjvnsMbKBB3PCqLnlyQ",
-      "thumbnail_url": "https://i.ytimg.com/vi/ItkZHJwmeN4/hqdefault.jpg",
-      "video_count": 14
     },
     {
       "playlist_id": "PLQXafb3fph1U",
@@ -1347,16 +1337,6 @@
       "video_count": 12
     },
     {
-      "playlist_id": "PLUu3jyHe5kGeMxZ1bezLdeQrbxl6V9g1H",
-      "title": "lou barlow - Forever Instant (Sentridoh &#39;93), Vol. 1 (Full Album)",
-      "description": "The full album for Forever Instant (Sentridoh '93), Vol. 1 / Music by lou barlow playlist lou barlow - Forever Instant (Sentridoh '93), ...",
-      "published_at": "2025-08-18T02:08:14Z",
-      "channel_title": "ranarik",
-      "channel_id": "UC0x41bQInL-xFH0Qt3qiymg",
-      "thumbnail_url": "https://i.ytimg.com/vi/-uwRYalWqms/hqdefault.jpg",
-      "video_count": 9
-    },
-    {
       "playlist_id": "PLEew98Ye0YVBZiiIpXGbpdsEsO94QIB7r",
       "title": "Mix - Sentridoh/Lou Barlow",
       "description": "Music by Sentridoh/Lou Barlow / Sentridoh/Lou Barlow tracklist: Organ Raise The Bells Cello Pooh Piece Untitled 1 Raise Your ...",
@@ -1435,6 +1415,16 @@
       "channel_id": "UCTco7_oqDQw5bfcJICVlSeA",
       "thumbnail_url": "https://i.ytimg.com/vi/3UIXsXyBQfU/hqdefault.jpg",
       "video_count": 11
+    },
+    {
+      "playlist_id": "PL9ElQ_sK6adL2RAdkQvu1i-FQlTiuH0xY",
+      "title": "J Mascis - J &amp; Friends Sing &amp; Chant For Amma (Full Album)",
+      "description": "The full album for J & Friends Sing & Chant For Amma / Music by J Mascis playlist J Mascis - J & Friends Sing & Chant For Amma ...",
+      "published_at": "2025-08-10T22:47:50Z",
+      "channel_title": "lmanning07",
+      "channel_id": "UCDtT76PsKfHsPpCf_QLCCuw",
+      "thumbnail_url": "https://i.ytimg.com/vi/51WW3vUKF5Q/hqdefault.jpg",
+      "video_count": 7
     },
     {
       "playlist_id": "PLvcyvwXUt5hHqAwaYV70hnGeNfEEJ9NeO",
@@ -1817,6 +1807,16 @@
       "video_count": 18
     },
     {
+      "playlist_id": "PLIpjx0BbVzU8uMICuGxFEgvghK07GnSlE",
+      "title": "Superdrag/Supergrass/The Bees (UK)/Sebadoh/The Kooks/ The The",
+      "description": "",
+      "published_at": "2025-04-18T02:32:56Z",
+      "channel_title": "Jubilation T. Cornpone",
+      "channel_id": "UCoGdwhksqz_jCykR-nltj2A",
+      "thumbnail_url": "https://i.ytimg.com/vi/r6xuK1dH93Y/hqdefault.jpg",
+      "video_count": 113
+    },
+    {
       "playlist_id": "PLjCt9hSdJvB6VkDjpHEDx-eoWcWwsMPJU",
       "title": "Best of Dinosaur Jr.",
       "description": "",
@@ -2005,46 +2005,6 @@
       "channel_id": "UC4dJoxl0V_jqRMc6aNcUgBg",
       "thumbnail_url": "https://i.ytimg.com/vi/Ek7-X8s8YFQ/hqdefault.jpg",
       "video_count": 43
-    },
-    {
-      "playlist_id": "PL8oD8wfv8zNyu3ba3s9ESbKnaEFtYOJse",
-      "title": "Dinosaur Jr.",
-      "description": "Dinosaur Jr.",
-      "published_at": "2024-09-14T12:30:04Z",
-      "channel_title": "Leon Doom",
-      "channel_id": "UClOtM8ljSRd-HrBYzj55Tyw",
-      "thumbnail_url": "https://i.ytimg.com/vi/5tBprMS4VS8/hqdefault.jpg",
-      "video_count": 10
-    },
-    {
-      "playlist_id": "PLPF86ZLRdvbBAU3J4wF2nVkXDeONddc0N",
-      "title": "Dinosaur jr",
-      "description": "",
-      "published_at": "2024-09-13T23:21:19Z",
-      "channel_title": "L\u00e9 Garage",
-      "channel_id": "UCASLHanwmc8ZJRuWsca4Ihg",
-      "thumbnail_url": "https://i.ytimg.com/vi/odzSf2Hec2E/hqdefault.jpg",
-      "video_count": 20
-    },
-    {
-      "playlist_id": "PL9UD1Ju8umOX5GGagBs2R0qZEIUsvPI9E",
-      "title": "Dinosaur Jr. Average Setlist",
-      "description": "Dinosaur Jr. average setlist for The Voyage to the Blue Planet tour.",
-      "published_at": "2024-09-10T17:03:07Z",
-      "channel_title": "Joseph Boccagno",
-      "channel_id": "UC7xZ5-pWvYGalmbQw_69MHA",
-      "thumbnail_url": "https://i.ytimg.com/vi/9lN8we7ErgA/hqdefault.jpg",
-      "video_count": 8
-    },
-    {
-      "playlist_id": "PL8Q1V7KfpKnjMSxekRpwszI2ZhrLr1914",
-      "title": "Dinosaur Jr. Video Collection",
-      "description": "As per Wikipedia.",
-      "published_at": "2024-09-06T22:20:38Z",
-      "channel_title": "thsmchnslrnng",
-      "channel_id": "UCStEMycZVLlXxc9xrRjZhiw",
-      "thumbnail_url": "https://i.ytimg.com/vi/4WAFdBU88bg/hqdefault.jpg",
-      "video_count": 27
     },
     {
       "playlist_id": "PL15E1M7fVWj2Q7wuhc40WijwyFdkMEv3O",
@@ -2435,16 +2395,6 @@
       "channel_id": "UCdIjcBBshMRFFuTOwGhRNyg",
       "thumbnail_url": "https://i.ytimg.com/vi/KszIc9uA9nA/hqdefault.jpg",
       "video_count": 23
-    },
-    {
-      "playlist_id": "PLsdJnVRGY5pH-CvAaDX4fj5BURgaLcVs0",
-      "title": "Dinosaur jr",
-      "description": "",
-      "published_at": "2023-06-16T15:29:28Z",
-      "channel_title": "Anderson Oliveira (AndersonFFreestyle)",
-      "channel_id": "UC7NWh13qYNoWa9EU_dCyUtg",
-      "thumbnail_url": "https://i.ytimg.com/vi/8IRxy_ebBNk/hqdefault.jpg",
-      "video_count": 22
     },
     {
       "playlist_id": "PLPyvZNFhwb36-IrL3WdusHMGP4nfkoLMV",
@@ -3005,6 +2955,56 @@
       "channel_id": "UCEVxXOEgf2ZS0WwK9V_Vvhg",
       "thumbnail_url": "https://i.ytimg.com/vi/nB8PKWGeXpA/hqdefault.jpg",
       "video_count": 13
+    },
+    {
+      "playlist_id": "PLFV4Gr8OvH_N39p-DjaxsdZsMgEwsxkzV",
+      "title": "Dinosaur Jr Best Imaginary Mixtape",
+      "description": "https://www.dinosaurjr.com.",
+      "published_at": "2021-01-13T01:53:23Z",
+      "channel_title": "Andrew Bullock",
+      "channel_id": "UCXayJVTj22Z6po2SVwsJn4Q",
+      "thumbnail_url": "https://i.ytimg.com/vi/gHnPaGFzhTY/hqdefault.jpg",
+      "video_count": 19
+    },
+    {
+      "playlist_id": "PLlqCTAn5ppFLSe0tlkFN4ylKOW_mhAPBk",
+      "title": "Dinosaur Jr. - Green Mind [1991] Vinyl rip",
+      "description": "",
+      "published_at": "2020-12-23T21:11:40Z",
+      "channel_title": "Mel\u00f3manu",
+      "channel_id": "UC3BcmKPmZawzC_vNfWagbFQ",
+      "thumbnail_url": "https://i.ytimg.com/vi/PLVIsF3Q3pQ/hqdefault.jpg",
+      "video_count": 10
+    },
+    {
+      "playlist_id": "PLS80DLvJe1xp4RLSXyfRmeJg2-KCHrLDj",
+      "title": "Dinosaur Jr Greatest Hits Vol 1",
+      "description": "rock alternative amherst mass legends jay mascis enjoy.",
+      "published_at": "2020-12-14T06:29:27Z",
+      "channel_title": "Stay Sharp Picks",
+      "channel_id": "UCj5r1JDl633RrAvv0Zn6www",
+      "thumbnail_url": "https://i.ytimg.com/vi/CWlV2Mwp_Tk/hqdefault.jpg",
+      "video_count": 10
+    },
+    {
+      "playlist_id": "PLzjee4oo3d9sQqHLjXn5Ku31uiXG24ce1",
+      "title": "J Mascis and Dinosaur Jr",
+      "description": "",
+      "published_at": "2020-12-09T12:23:54Z",
+      "channel_title": "ProMark-5A-Oak",
+      "channel_id": "UCqFAqJQIaKaqCwIFTsUve7w",
+      "thumbnail_url": "https://i.ytimg.com/vi/QsvuWId7QGA/hqdefault.jpg",
+      "video_count": 139
+    },
+    {
+      "playlist_id": "PL6Zn8Jqxdpm0uSg9m8CWYuYxeAwoNcCEw",
+      "title": "J Mascis",
+      "description": "",
+      "published_at": "2020-10-24T11:26:20Z",
+      "channel_title": "Brian H",
+      "channel_id": "UCy2kEwR8m5XJOGfyD3TONug",
+      "thumbnail_url": "https://i.ytimg.com/vi/Lnkl5-qoj0Q/hqdefault.jpg",
+      "video_count": 10
     }
   ]
 }
