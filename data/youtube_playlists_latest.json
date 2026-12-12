@@ -2,8 +2,8 @@
   "platform": "youtube_playlists",
   "query": "\"dinosaur jr\" OR mascis OR \"j mascis\" OR \"jmascis\" OR sebadoh OR \"lou Barlow\" OR \"dinosaurjr\"",
   "max_results": 300,
-  "fetched_at_utc": "2026-12-12 00:04 UTC",
-  "fetched_at_iso": "2026-12-12T00:04:03Z",
+  "fetched_at_utc": "2026-12-12 12:01 UTC",
+  "fetched_at_iso": "2026-12-12T12:01:59Z",
   "result_count": 300,
   "playlists": [
     {
@@ -507,6 +507,16 @@
       "video_count": 16
     },
     {
+      "playlist_id": "PLJ9tF4Ws5hxM",
+      "title": "Dinosaur Jr.",
+      "description": "",
+      "published_at": "2026-08-27T22:57:46Z",
+      "channel_title": "Neil Congrave",
+      "channel_id": "UC7hJJh_rxFQaTESoirlHOeg",
+      "thumbnail_url": "https://i.ytimg.com/vi/9lN8we7ErgA/hqdefault.jpg",
+      "video_count": 176
+    },
+    {
       "playlist_id": "PLDdDOaWmFEy0",
       "title": "Dinosaur Jr. \u2013 There Near [2026]",
       "description": "Dinosaur Jr. \u2013 There Near \u2117 & \u00a9 2026 Jagjaguwar TRACKLIST: \u2488 Several Got Away \u2489 No Friends \u248a Everything At Once \u248b ...",
@@ -525,6 +535,16 @@
       "channel_id": "UCoVbIxezQ01awI7qXCc_VHQ",
       "thumbnail_url": "https://i.ytimg.com/vi/9lN8we7ErgA/hqdefault.jpg",
       "video_count": 10
+    },
+    {
+      "playlist_id": "PLBI_CjAnN9-I",
+      "title": "Sebadoh/Lou",
+      "description": "",
+      "published_at": "2026-08-18T11:35:06Z",
+      "channel_title": "kien",
+      "channel_id": "UCaNjR6aulyXKAXEHojKuJXA",
+      "thumbnail_url": "https://i.ytimg.com/vi/cHENmlS2ASA/hqdefault.jpg",
+      "video_count": 41
     },
     {
       "playlist_id": "PLFE4khBBrcfc",
@@ -575,6 +595,16 @@
       "channel_id": "UC0u2VmVTdlG1oF4TDRGp8cA",
       "thumbnail_url": "https://i.ytimg.com/vi/OSwgWt0UNgE/hqdefault.jpg",
       "video_count": 46
+    },
+    {
+      "playlist_id": "PLZtx0ci94hi4",
+      "title": "Sebadoh - Bakesale",
+      "description": "Without the bonus tracks.",
+      "published_at": "2026-07-29T04:10:06Z",
+      "channel_title": "wheeliebonus",
+      "channel_id": "UCCik-lQCCrJMwy0Jzv9ntNw",
+      "thumbnail_url": "https://i.ytimg.com/vi/SX4xKY-MrDo/hqdefault.jpg",
+      "video_count": 15
     },
     {
       "playlist_id": "PLMvzD_siBAco",
@@ -687,6 +717,16 @@
       "video_count": 31
     },
     {
+      "playlist_id": "PL794EzVAtItGpKmUqx0Q9_FYLMglU-q2T",
+      "title": "my bloody valentine and j mascis live @ glasgow ovo hydro",
+      "description": "",
+      "published_at": "2026-06-09T00:57:43Z",
+      "channel_title": "jonny",
+      "channel_id": "UCdTE7TNwWPGB6o8MOe-lJOg",
+      "thumbnail_url": "https://i.ytimg.com/vi/Es8elGpszxI/hqdefault.jpg",
+      "video_count": 28
+    },
+    {
       "playlist_id": "PLEOMOHKhhJabzyWCN9tr9ZFZF9OknCNpw",
       "title": "Dinosaur Jr The Best Of",
       "description": "",
@@ -695,6 +735,16 @@
       "channel_id": "UC8_3i5ahrpmFFgK19NdrPQg",
       "thumbnail_url": "https://i.ytimg.com/vi/z45yWIXipy8/hqdefault.jpg",
       "video_count": 15
+    },
+    {
+      "playlist_id": "PLDCjSqcE-gIRhWkalTkgy6E8qKEktrzdz",
+      "title": "Dinosaur Jr. - 2011-06-26: Variety Playhouse, Athens, GA, USA (Full Album)",
+      "description": "",
+      "published_at": "2026-06-03T01:17:54Z",
+      "channel_title": "Madelaine Veres",
+      "channel_id": "UC2syjFT6OSXb986kkMxPQ4A",
+      "thumbnail_url": "https://i.ytimg.com/vi/SyBC63gGTYs/hqdefault.jpg",
+      "video_count": 50
     },
     {
       "playlist_id": "PLrfGczV1yvilfJgfO_TtxafwLCVGPZIUL",
@@ -757,6 +807,16 @@
       "video_count": 50
     },
     {
+      "playlist_id": "PL7yUlRpjPP7IjHLjxczuSSyKOEReu9LoZ",
+      "title": "Dinosaur Jr.",
+      "description": "Studio Albums.",
+      "published_at": "2026-05-15T06:00:56Z",
+      "channel_title": "The DUKE",
+      "channel_id": "UCoFVUgsH_xWNll_L66MnoNg",
+      "thumbnail_url": "https://i.ytimg.com/vi/Ek7-X8s8YFQ/hqdefault.jpg",
+      "video_count": 141
+    },
+    {
       "playlist_id": "PLlYAas71ZO6MGxBil47a7UpBvtS8xEajf",
       "title": "Dinosaur jr",
       "description": "",
@@ -765,6 +825,16 @@
       "channel_id": "UCyQPlrIa0NHJyWZo6Q25H4w",
       "thumbnail_url": "https://i.ytimg.com/vi/ItkZHJwmeN4/hqdefault.jpg",
       "video_count": 9
+    },
+    {
+      "playlist_id": "PLJ5U4k-8GxoFlXjrWzgnNFJA5O97fDmgP",
+      "title": "Dinosaur Jr",
+      "description": "",
+      "published_at": "2026-05-11T18:38:44Z",
+      "channel_title": "Morgan Leighty",
+      "channel_id": "UC6txoL_c2FvuJD-ThVCkaVA",
+      "thumbnail_url": "https://i.ytimg.com/vi/9lN8we7ErgA/hqdefault.jpg",
+      "video_count": 71
     },
     {
       "playlist_id": "PLZtx-ByHoRSe_7g2t791C-GiB2ipxd694",
@@ -784,6 +854,16 @@
       "channel_title": "Middle Migraine.",
       "channel_id": "UCbivojrxJkveZJYF44UkylQ",
       "thumbnail_url": "https://i.ytimg.com/vi/z45yWIXipy8/hqdefault.jpg",
+      "video_count": 10
+    },
+    {
+      "playlist_id": "PLZtx-ByHoRSfBzn2kwMDh8rcgL83MwiP2",
+      "title": "Dinosaur jr- youre living all over me",
+      "description": "",
+      "published_at": "2026-05-11T02:19:07Z",
+      "channel_title": "Middle Migraine.",
+      "channel_id": "UCbivojrxJkveZJYF44UkylQ",
+      "thumbnail_url": "https://i.ytimg.com/vi/9lN8we7ErgA/hqdefault.jpg",
       "video_count": 10
     },
     {
@@ -897,14 +977,14 @@
       "video_count": 13
     },
     {
-      "playlist_id": "PLzjFUEUwfx6EWiu3Sq_a6YQsJwgGg6rRS",
-      "title": "Dinosaur Jr. - \u201cSeventytwohundredseconds\u201d (Full Album)",
+      "playlist_id": "PLxFJvCKlgl-8LB_XlZuWl3TOWbo1Q3co6",
+      "title": "set Dinosaur Jr",
       "description": "",
-      "published_at": "2026-03-13T15:41:02Z",
-      "channel_title": "Evalyn Klebanoff",
-      "channel_id": "UC0Jjeiro5M4HNy3O85LHU3w",
-      "thumbnail_url": "https://i.ytimg.com/vi/w1p0K8Bef5k/hqdefault.jpg",
-      "video_count": 54
+      "published_at": "2026-03-13T23:08:53Z",
+      "channel_title": "Leonardo Camargo",
+      "channel_id": "UCt0Y1rueZvE9QpYWnhcabuw",
+      "thumbnail_url": "https://i.ytimg.com/vi/MwmkErJ35O4/hqdefault.jpg",
+      "video_count": 15
     },
     {
       "playlist_id": "PLwINv1PEjP2l6BGPWbAdh7Vf_5oglS4-j",
@@ -917,16 +997,6 @@
       "video_count": 54
     },
     {
-      "playlist_id": "PL-l-7H7HyyMs6bm6TcpM8G0Y-B-EjUHYP",
-      "title": "Dinosaur Jr",
-      "description": "",
-      "published_at": "2026-03-13T06:54:43Z",
-      "channel_title": "JB",
-      "channel_id": "UCoYCrIs7MXhK_LtVYSur_2A",
-      "thumbnail_url": "https://i.ytimg.com/vi/4QkX3wea8eY/hqdefault.jpg",
-      "video_count": 257
-    },
-    {
       "playlist_id": "PL_QF8Xymdapy7YNo9b_W8I1OD1XpW661n",
       "title": "Dinosaur Jr. - Pieces (Single)",
       "description": "",
@@ -935,36 +1005,6 @@
       "channel_id": "UC1fGfUNKSWjYJZOKpa5jApQ",
       "thumbnail_url": "https://i.ytimg.com/vi/T7ys-jH5kvc/hqdefault.jpg",
       "video_count": 54
-    },
-    {
-      "playlist_id": "PLbQ0CgSIMe6R4_Ptp_TkoqwbRuVsTNQJs",
-      "title": "Dinosaur Jr.  In Session | FULL ALBUM",
-      "description": "",
-      "published_at": "2026-03-08T18:35:30Z",
-      "channel_title": "Earl Burnet",
-      "channel_id": "UCUnDdRDJDTRt70-8uEUmitQ",
-      "thumbnail_url": "https://i.ytimg.com/vi/RG8MMmc_HKI/hqdefault.jpg",
-      "video_count": 54
-    },
-    {
-      "playlist_id": "PL9fD4ClfDDdPXQzU0VT2slV5Vtd_7mI6T",
-      "title": "Dinosaur Jr. - \u201cBBC Sessions EP\u201d (EP)",
-      "description": "",
-      "published_at": "2026-03-07T03:37:42Z",
-      "channel_title": "Cassey Scharmer",
-      "channel_id": "UCO_mTwN7Q2Ha2XgNxlwpv5g",
-      "thumbnail_url": "https://i.ytimg.com/vi/bP2gTUqYCHo/hqdefault.jpg",
-      "video_count": 54
-    },
-    {
-      "playlist_id": "PLsAIZiHGHr4Y_5ZZPvJJvgg2Bd42fkZD2",
-      "title": "Dinosaur Jr.  Get Me | Single",
-      "description": "",
-      "published_at": "2026-03-05T20:37:54Z",
-      "channel_title": "Jarvis Beavers",
-      "channel_id": "UC3636DOpP-8UyeKl0SGZnkw",
-      "thumbnail_url": "https://i.ytimg.com/vi/T7ys-jH5kvc/hqdefault.jpg",
-      "video_count": 53
     },
     {
       "playlist_id": "PLGbPIpBQTMdrFJ0NFQ0mJJ9Skx8iswYrH",
@@ -2057,16 +2097,6 @@
       "video_count": 14
     },
     {
-      "playlist_id": "PLitKtRQYOI1i2ZYl3x9KeQTrsbP3VyZRM",
-      "title": "Dinosaur Jr",
-      "description": "",
-      "published_at": "2024-07-04T23:05:28Z",
-      "channel_title": "Koopa",
-      "channel_id": "UCDw5vcRNul5AkudrBDZ3-eA",
-      "thumbnail_url": "https://i.ytimg.com/vi/9WAgITmqLew/hqdefault.jpg",
-      "video_count": 40
-    },
-    {
       "playlist_id": "PLagUsq7yKA1ddWyT-MKNCs85n5hJBx3re",
       "title": "Dinosaur Jr",
       "description": "",
@@ -2337,6 +2367,16 @@
       "video_count": 68
     },
     {
+      "playlist_id": "PLtz2JE28M7VkTGwlwLGnsl-TClN-2Rix4",
+      "title": "DINOSAUR JR IN LONDON",
+      "description": "",
+      "published_at": "2023-12-11T00:27:06Z",
+      "channel_title": "H O T P L A T T E R S",
+      "channel_id": "UCXv5YvIQoxO5gY7HbSygHuA",
+      "thumbnail_url": "https://i.ytimg.com/vi/mWZIWRUYFAk/hqdefault.jpg",
+      "video_count": 8
+    },
+    {
       "playlist_id": "PLHyK9_YNVyBi0eg4M8iTlnU7eNyZy2q39",
       "title": "DINOSAUR JR",
       "description": "",
@@ -2455,66 +2495,6 @@
       "channel_id": "UCQ_4CKqUlJPQHDye-D6B2mg",
       "thumbnail_url": "https://i.ytimg.com/vi/JXkN3nJyWEA/hqdefault.jpg",
       "video_count": 8
-    },
-    {
-      "playlist_id": "PL97hDb6r7--klAOKxUzOL6WxJWrScqPSd",
-      "title": "Dinosaur Jr.",
-      "description": "",
-      "published_at": "2023-04-29T14:05:20Z",
-      "channel_title": "RIFF MONSTER",
-      "channel_id": "UCfZ66w-MC4vHQCt0sDAYX7A",
-      "thumbnail_url": "https://i.ytimg.com/vi/vV2kJ0rSfKU/hqdefault.jpg",
-      "video_count": 19
-    },
-    {
-      "playlist_id": "PLXqglV28_wm8p8O5vK8dh662vl9riYRcg",
-      "title": "BMB-RTM Bands SONGS Dinosaur Jr.",
-      "description": "",
-      "published_at": "2023-04-28T21:39:43Z",
-      "channel_title": "BMB - RANRET",
-      "channel_id": "UCmAo70yeGp2svGT1fFkx0vg",
-      "thumbnail_url": "https://i.ytimg.com/vi/TgTJtdn6VjM/hqdefault.jpg",
-      "video_count": 33
-    },
-    {
-      "playlist_id": "PLhZTrOGks7VfH2pCuIznG0zkuqBvPAj9p",
-      "title": "Dinosaur Jr.* dinosaur \ud83e\udd96\ud83e\udd95 (Full Album)",
-      "description": "",
-      "published_at": "2023-04-25T22:37:42Z",
-      "channel_title": "Jimi Bell",
-      "channel_id": "UCyQH5-1L9GPx-cg7XoxTBdA",
-      "thumbnail_url": "https://i.ytimg.com/vi/Ek7-X8s8YFQ/hqdefault.jpg",
-      "video_count": 12
-    },
-    {
-      "playlist_id": "PLT6OfWktLtc0BveAeMfYt8R8jeGrQ2U4R",
-      "title": "Sebadoh",
-      "description": "",
-      "published_at": "2023-04-21T23:29:20Z",
-      "channel_title": "BUI",
-      "channel_id": "UCJ9IRuu1qVnfqfPP5LSnSyg",
-      "thumbnail_url": "https://i.ytimg.com/vi/SFniGEsV3Qs/hqdefault.jpg",
-      "video_count": 71
-    },
-    {
-      "playlist_id": "PLFxbMM3a7cnWdFAJDUn2LAJ7u_1OA73zH",
-      "title": "J Mascis list",
-      "description": "https://boingboing.net/2023/04/13/j-mascis-shares-10-albums-that-changed-his-life.html.",
-      "published_at": "2023-04-13T21:16:10Z",
-      "channel_title": "Marty Yu",
-      "channel_id": "UCWSQOrrVpRpqG9Oy9J4GEMw",
-      "thumbnail_url": "https://i.ytimg.com/vi/xKwPOy_nEmI/hqdefault.jpg",
-      "video_count": 140
-    },
-    {
-      "playlist_id": "PL7KbpDK8JabFkBfbVpYiILPHaJJ-ghsf6",
-      "title": "Clutch-Dinosaur Jr-Goose-Ripe",
-      "description": "",
-      "published_at": "2023-04-13T17:48:51Z",
-      "channel_title": "Bob Tucker",
-      "channel_id": "UCCgMyqc8-kar7CTvWcc3MIw",
-      "thumbnail_url": "https://i.ytimg.com/vi/XWYv9Silv0E/hqdefault.jpg",
-      "video_count": 366
     },
     {
       "playlist_id": "PLtaSDEjFImG66xssjg7mLrNvpKsPDpQ5E",
@@ -2837,16 +2817,6 @@
       "video_count": 10
     },
     {
-      "playlist_id": "PLz6fYeROpAx53-YDti17Dhy1tj3rwm0PD",
-      "title": "Dinosaur Jr. - Bluestem Amphitheatre - Moorhead Minnesota - 08-08-2015",
-      "description": "",
-      "published_at": "2021-08-08T21:40:18Z",
-      "channel_title": "FreakSceneNet",
-      "channel_id": "UC1uTU8Qf20g7zzbc9NJyp2A",
-      "thumbnail_url": "https://i.ytimg.com/vi/QNiBb44TLmU/hqdefault.jpg",
-      "video_count": 9
-    },
-    {
       "playlist_id": "PLMmF1TL-1CA9W6iJWLHJ__R0nri5akLo3",
       "title": "Dinosaur Jr - Discography",
       "description": "",
@@ -2895,6 +2865,16 @@
       "channel_id": "UC3Wu6n2AaC0gMfObyTNgZ5g",
       "thumbnail_url": "https://i.ytimg.com/vi/FnvbVJ7MftE/hqdefault.jpg",
       "video_count": 8
+    },
+    {
+      "playlist_id": "PLTwBzh1VktznUhj8Wb1w3UfbjoJiXN6ve",
+      "title": "Disco express : Dinosaur Jr.",
+      "description": "Article \u00e0 retrouver sur exitmusik.fr.",
+      "published_at": "2021-05-09T08:10:53Z",
+      "channel_title": "Exit Musik",
+      "channel_id": "UC_t7wBoFuU6Vw41QOxei_FQ",
+      "thumbnail_url": "https://i.ytimg.com/vi/drVJzWIhtWs/hqdefault.jpg",
+      "video_count": 20
     },
     {
       "playlist_id": "PLzpHvgk6ivsETdESaT8Xh2qJ3a9Aunlz3",
@@ -3005,6 +2985,26 @@
       "channel_id": "UCqFAqJQIaKaqCwIFTsUve7w",
       "thumbnail_url": "https://i.ytimg.com/vi/QsvuWId7QGA/hqdefault.jpg",
       "video_count": 139
+    },
+    {
+      "playlist_id": "PL6Zn8Jqxdpm0uSg9m8CWYuYxeAwoNcCEw",
+      "title": "J Mascis",
+      "description": "",
+      "published_at": "2020-10-24T11:26:20Z",
+      "channel_title": "Brian H",
+      "channel_id": "UCy2kEwR8m5XJOGfyD3TONug",
+      "thumbnail_url": "https://i.ytimg.com/vi/Lnkl5-qoj0Q/hqdefault.jpg",
+      "video_count": 10
+    },
+    {
+      "playlist_id": "PLjSw5ylZPOhZB4bTRQicH4oUO3LbevBxR",
+      "title": "J Mascis",
+      "description": "",
+      "published_at": "2020-10-17T09:00:50Z",
+      "channel_title": "Fr\u00e9d\u00e9ric FILMOTTE",
+      "channel_id": "UCBKz1hwHLlO9ke0cLVqSI8Q",
+      "thumbnail_url": "https://i.ytimg.com/vi/Lnkl5-qoj0Q/hqdefault.jpg",
+      "video_count": 14
     }
   ]
 }
