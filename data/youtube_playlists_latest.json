@@ -2,10 +2,30 @@
   "platform": "youtube_playlists",
   "query": "\"dinosaur jr\" OR mascis OR \"j mascis\" OR \"jmascis\" OR sebadoh OR \"lou Barlow\" OR \"dinosaurjr\"",
   "max_results": 300,
-  "fetched_at_utc": "2026-12-14 00:03 UTC",
-  "fetched_at_iso": "2026-12-14T00:03:57Z",
+  "fetched_at_utc": "2026-12-14 12:01 UTC",
+  "fetched_at_iso": "2026-12-14T12:01:58Z",
   "result_count": 300,
   "playlists": [
+    {
+      "playlist_id": "PLRqGU3y0tjww",
+      "title": "\u03a0\u03b9\u03b8\u03b1\u03bd\u03cc\u03bd \u03b1\u03b3\u03b1\u03c0\u03b7\u03bc\u03ad\u03bd\u03b1 \u03c4\u03bf\u03c5 J Mascis",
+      "description": "",
+      "published_at": "2026-12-14T05:39:59Z",
+      "channel_title": "Chris Christod",
+      "channel_id": "UCWcOc0xvBW6_YJtVRBAKt9w",
+      "thumbnail_url": "https://i.ytimg.com/vi/U8RaDYZnDvA/hqdefault.jpg",
+      "video_count": 49
+    },
+    {
+      "playlist_id": "PLbAUokbhe1Tk",
+      "title": "Dinosaur Jr. &amp; J Mascis: \u03a4\u03b1 \u039a\u03b1\u03bb\u03cd\u03c4\u03b5\u03c1\u03b1 \u03b1\u03c0&#39; \u038c\u03bb\u03bf\u03c5\u03c2 \u03c4\u03bf\u03c5\u03c2 \u0394\u03af\u03c3\u03ba\u03bf\u03c5\u03c2",
+      "description": "",
+      "published_at": "2026-12-14T05:27:38Z",
+      "channel_title": "Chris Christod",
+      "channel_id": "UCWcOc0xvBW6_YJtVRBAKt9w",
+      "thumbnail_url": "https://i.ytimg.com/vi/OUrRKjY2DkI/hqdefault.jpg",
+      "video_count": 46
+    },
     {
       "playlist_id": "PLHsQP1SkszLQ",
       "title": "Dinosaur Jr",
@@ -381,7 +401,7 @@
       "title": "Dinosaur Jr.",
       "description": "",
       "published_at": "2026-09-20T15:40:16Z",
-      "channel_title": "Wolv Ov Siberia",
+      "channel_title": "X-Pert Observer",
       "channel_id": "UCdwjaY7Rxp-4lbYs5sZxI9g",
       "thumbnail_url": "https://i.ytimg.com/vi/Ek7-X8s8YFQ/hqdefault.jpg",
       "video_count": 159
@@ -487,16 +507,6 @@
       "video_count": 11
     },
     {
-      "playlist_id": "PLE-GSlNtHGlA",
-      "title": "J Mascis, Sinclair, 2/25",
-      "description": "",
-      "published_at": "2026-09-01T02:08:24Z",
-      "channel_title": "Abigail Salerno",
-      "channel_id": "UCVStYRw5XXPLkc048ShRpeg",
-      "thumbnail_url": "https://i.ytimg.com/vi/byIxn1HpT_o/hqdefault.jpg",
-      "video_count": 9
-    },
-    {
       "playlist_id": "PLWUSl8UGdZ3Q",
       "title": "DINOSAUR JR. Playlist",
       "description": "",
@@ -505,6 +515,16 @@
       "channel_id": "UCGZAMBVmtVghknhQRKnV_5g",
       "thumbnail_url": "https://i.ytimg.com/vi/ItkZHJwmeN4/hqdefault.jpg",
       "video_count": 48
+    },
+    {
+      "playlist_id": "PLExTb4HQKJ8A",
+      "title": "Dinosaur Jr. Album 2026 - There Near",
+      "description": "Dinosaur Jr. There Near Official Album Playlist Dinosaur Jr. New Album 2026 Dinosaur Jr. Full Album 2026 Dinosaur Jr. Album ...",
+      "published_at": "2026-08-27T23:39:07Z",
+      "channel_title": "PLS PLAY MUSIC ",
+      "channel_id": "UCfuKVWZ2ke9BNsvYM8ltAkg",
+      "thumbnail_url": "https://i.ytimg.com/vi/gEm7cqkV7eU/hqdefault.jpg",
+      "video_count": 16
     },
     {
       "playlist_id": "PLJ9tF4Ws5hxM",
@@ -947,6 +967,16 @@
       "video_count": 16
     },
     {
+      "playlist_id": "PL1yOGPM3hUoCPpc6i8vUMU-tJ2u8s3RHZ",
+      "title": "Dinosaur Jr Live",
+      "description": "",
+      "published_at": "2026-03-19T21:55:54Z",
+      "channel_title": "crisfari1",
+      "channel_id": "UC_1tRfdQF7IEzp_iMlh3n9w",
+      "thumbnail_url": "https://i.ytimg.com/vi/CwXfPs87YMg/hqdefault.jpg",
+      "video_count": 6
+    },
+    {
       "playlist_id": "PLH0ZhV9JBIqNzp0HLe-2vKA731TfPUnD-",
       "title": "J Mascis",
       "description": "",
@@ -1005,6 +1035,16 @@
       "channel_id": "UC1fGfUNKSWjYJZOKpa5jApQ",
       "thumbnail_url": "https://i.ytimg.com/vi/T7ys-jH5kvc/hqdefault.jpg",
       "video_count": 54
+    },
+    {
+      "playlist_id": "PL3DrYXmomx7utD5TX1oqeRfIupxS57oKL",
+      "title": "Dinosaur Jr. - Ear Bleeding Country: The Best of Dinosaur Jr. (Full Album)",
+      "description": "",
+      "published_at": "2026-03-09T17:37:24Z",
+      "channel_title": "Kyle Piccolo",
+      "channel_id": "UCf676oLSPeByvrde2nR7UEA",
+      "thumbnail_url": "https://i.ytimg.com/vi/RG8MMmc_HKI/hqdefault.jpg",
+      "video_count": 53
     },
     {
       "playlist_id": "PLsAIZiHGHr4Y_5ZZPvJJvgg2Bd42fkZD2",
@@ -1957,16 +1997,6 @@
       "video_count": 150
     },
     {
-      "playlist_id": "PLKO-wc_gNHERYoNhtKm2vKkQZjUthjNDs",
-      "title": "dinosaur jr/jmascis tracks",
-      "description": "",
-      "published_at": "2024-12-08T21:09:50Z",
-      "channel_title": "rsh-a LAFLEUU",
-      "channel_id": "UCGAoVhV8HUXGIzmPzPEPK3g",
-      "thumbnail_url": "https://i.ytimg.com/vi/ybExfDHg1i0/hqdefault.jpg",
-      "video_count": 11
-    },
-    {
       "playlist_id": "PLulPgNwpTphRuNLZVj8qbT5uClL-EcU8m",
       "title": "1987.12.14 - Dinosaur Jr. - You&#39;re Living All Over Me",
       "description": "G\u00eaneros: Rock Alternativo, Indie Rock, Noise Rock, Grunge. Dinosaur Jr. \u00e9 uma banda de rock americana formada em Amherst, ...",
@@ -2175,16 +2205,6 @@
       "channel_id": "UCCig0Y6GzXmbCf0Knfx8zJQ",
       "thumbnail_url": "https://i.ytimg.com/vi/5eO6up9Gpv0/hqdefault.jpg",
       "video_count": 11
-    },
-    {
-      "playlist_id": "PLUG-_7dmXEMU8BvKIB60XkJNYRNBKb3YI",
-      "title": "Dinosaur Jr 2",
-      "description": "",
-      "published_at": "2024-04-18T02:33:32Z",
-      "channel_title": "Draize NEGEV",
-      "channel_id": "UCUF7ep2_t1Rj4-cSyMGtKuQ",
-      "thumbnail_url": "https://i.ytimg.com/vi/_PFd6Ag2tDs/hqdefault.jpg",
-      "video_count": 35
     },
     {
       "playlist_id": "PLUG-_7dmXEMVNEIf8_ZBhXFBRbrITzBDM",
@@ -2977,34 +2997,14 @@
       "video_count": 17
     },
     {
-      "playlist_id": "PLz6fYeROpAx5oiHst-oReh_U5lbJc7R6C",
-      "title": "J Mascis - Guest (Studio Tracks)",
-      "description": "Tracks J Mascis performs on as a guest.",
-      "published_at": "2021-02-06T04:42:02Z",
-      "channel_title": "FreakSceneNet",
-      "channel_id": "UC1uTU8Qf20g7zzbc9NJyp2A",
-      "thumbnail_url": "https://i.ytimg.com/vi/37H4LxE9v3E/hqdefault.jpg",
-      "video_count": 145
-    },
-    {
-      "playlist_id": "PLqDGvd-6tzUs1EM3_X8FAcysoypcIyN4r",
-      "title": "Dinosaur Jr. - I Bet On The Sky - Full Album",
+      "playlist_id": "PLqMDFcO2exQzD8LH0GQMthr1coH5ndp_L",
+      "title": "Dinosaur Jr \u2764",
       "description": "",
-      "published_at": "2021-01-21T04:26:23Z",
-      "channel_title": "Gerald Morris",
-      "channel_id": "UCEVxXOEgf2ZS0WwK9V_Vvhg",
-      "thumbnail_url": "https://i.ytimg.com/vi/nB8PKWGeXpA/hqdefault.jpg",
+      "published_at": "2021-02-14T20:20:29Z",
+      "channel_title": "Songbird X",
+      "channel_id": "UCGOWw1ycouslKQq0Km_H2Aw",
+      "thumbnail_url": "https://i.ytimg.com/vi/gf6PeXCYDog/hqdefault.jpg",
       "video_count": 13
-    },
-    {
-      "playlist_id": "PLFV4Gr8OvH_N39p-DjaxsdZsMgEwsxkzV",
-      "title": "Dinosaur Jr Best Imaginary Mixtape",
-      "description": "https://www.dinosaurjr.com.",
-      "published_at": "2021-01-13T01:53:23Z",
-      "channel_title": "Andrew Bullock",
-      "channel_id": "UCXayJVTj22Z6po2SVwsJn4Q",
-      "thumbnail_url": "https://i.ytimg.com/vi/gHnPaGFzhTY/hqdefault.jpg",
-      "video_count": 19
     }
   ]
 }
