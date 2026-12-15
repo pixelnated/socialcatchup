@@ -313,7 +313,11 @@ def fetch_latest_videos(api_key: str, query: str, target_count: int) -> list[Vid
 
     while len(videos) < target_count:
         page_number += 1
-        page_size = min(50, target_count - len(videos))
+        # Keep the page size constant: shrinking the last page to fit the
+        # target changes maxResults mid-pagination, which can make the
+        # YouTube API reject the pageToken with a 400. The loop already
+        # stops at target_count while processing items.
+        page_size = 50
         LOGGER.info(
             "Fetching video page %s (current=%s target=%s request_size=%s)",
             page_number,
@@ -321,13 +325,26 @@ def fetch_latest_videos(api_key: str, query: str, target_count: int) -> list[Vid
             target_count,
             page_size,
         )
-        payload = youtube_search_request(
-            api_key=api_key,
-            query=query,
-            max_results=page_size,
-            page_token=page_token,
-            result_type="video",
-        )
+        try:
+            payload = youtube_search_request(
+                api_key=api_key,
+                query=query,
+                max_results=page_size,
+                page_token=page_token,
+                result_type="video",
+            )
+        except RuntimeError:
+            if page_token and videos:
+                # A later page failed (e.g. a stale nextPageToken); keep
+                # the results already fetched rather than failing the run.
+                LOGGER.warning(
+                    "Video pagination failed on page %s; continuing with %s videos",
+                    page_number,
+                    len(videos),
+                    exc_info=True,
+                )
+                break
+            raise
         items = payload.get("items", [])
         LOGGER.debug("Video page %s returned %s raw items", page_number, len(items))
 
@@ -345,7 +362,9 @@ def fetch_latest_videos(api_key: str, query: str, target_count: int) -> list[Vid
                 break
 
         page_token = payload.get("nextPageToken")
-        if not page_token:
+        if not page_token or len(items) < page_size:
+            # A short page means no more results, even if the API still
+            # hands back a nextPageToken.
             break
 
     videos.sort(key=lambda video: video.published_at, reverse=True)
@@ -363,7 +382,11 @@ def fetch_latest_playlists(api_key: str, query: str, target_count: int) -> list[
 
     while len(playlists) < target_count:
         page_number += 1
-        page_size = min(50, target_count - len(playlists))
+        # Keep the page size constant: shrinking the last page to fit the
+        # target changes maxResults mid-pagination, which can make the
+        # YouTube API reject the pageToken with a 400. The loop already
+        # stops at target_count while processing items.
+        page_size = 50
         LOGGER.info(
             "Fetching playlist page %s (current=%s target=%s request_size=%s)",
             page_number,
@@ -371,13 +394,26 @@ def fetch_latest_playlists(api_key: str, query: str, target_count: int) -> list[
             target_count,
             page_size,
         )
-        payload = youtube_search_request(
-            api_key=api_key,
-            query=query,
-            max_results=page_size,
-            page_token=page_token,
-            result_type="playlist",
-        )
+        try:
+            payload = youtube_search_request(
+                api_key=api_key,
+                query=query,
+                max_results=page_size,
+                page_token=page_token,
+                result_type="playlist",
+            )
+        except RuntimeError:
+            if page_token and playlists:
+                # A later page failed (e.g. a stale nextPageToken); keep
+                # the results already fetched rather than failing the run.
+                LOGGER.warning(
+                    "Playlist pagination failed on page %s; continuing with %s playlists",
+                    page_number,
+                    len(playlists),
+                    exc_info=True,
+                )
+                break
+            raise
         items = payload.get("items", [])
         LOGGER.debug("Playlist page %s returned %s raw items", page_number, len(items))
 
@@ -395,7 +431,9 @@ def fetch_latest_playlists(api_key: str, query: str, target_count: int) -> list[
                 break
 
         page_token = payload.get("nextPageToken")
-        if not page_token:
+        if not page_token or len(items) < page_size:
+            # A short page means no more results, even if the API still
+            # hands back a nextPageToken.
             break
 
     playlists.sort(key=lambda playlist: playlist.published_at, reverse=True)
