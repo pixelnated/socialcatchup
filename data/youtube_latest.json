@@ -2,10 +2,19 @@
   "platform": "youtube",
   "query": "\"dinosaur jr\" OR mascis OR \"j mascis\" OR \"jmascis\" OR sebadoh OR \"lou Barlow\" OR \"dinosaurjr\"",
   "max_results": 300,
-  "fetched_at_utc": "2026-12-16 00:03 UTC",
-  "fetched_at_iso": "2026-12-16T00:03:53Z",
+  "fetched_at_utc": "2026-12-16 12:01 UTC",
+  "fetched_at_iso": "2026-12-16T12:01:35Z",
   "result_count": 300,
   "videos": [
+    {
+      "video_id": "HJ0WGbH7SQM",
+      "title": "Sebadoh - Ocean (cover) ",
+      "description": "Sunee Holland doing a cover of Ocean by Sebadoh.",
+      "published_at": "2026-12-16T11:09:46Z",
+      "channel_title": "Sunee Holland",
+      "channel_id": "UCZqWclSrUOJ8WH6mPP1j7RQ",
+      "thumbnail_url": "https://i.ytimg.com/vi/HJ0WGbH7SQM/hqdefault.jpg"
+    },
     {
       "video_id": "Uh5SrHk673g",
       "title": "J. Mascis, \u201cCortez the Killer\u201d (Neil Young cover), Irving Plaza, NYC, 12/11/2026",
@@ -194,15 +203,6 @@
       "channel_title": "Doomscroll FM",
       "channel_id": "UCCz-aJpPpWIjly9O7po9oMw",
       "thumbnail_url": "https://i.ytimg.com/vi/BD1qxhtqc9Y/hqdefault.jpg"
-    },
-    {
-      "video_id": "MKr8ooCeBgI",
-      "title": "Te Odio Corpoelec - (La mejor cancion del Mundo)",
-      "description": "Letra: No espero mas atras, no se No pienso ver Hace mediahora me quotaste la luz No pienses mas Te odio no te espero Si por ...",
-      "published_at": "2026-12-13T08:00:40Z",
-      "channel_title": "Orden Cerrado ",
-      "channel_id": "UCq17-Fhama6ykMR_7waiLXg",
-      "thumbnail_url": "https://i.ytimg.com/vi/MKr8ooCeBgI/hqdefault.jpg"
     },
     {
       "video_id": "qwU28HouMC0",
@@ -1618,15 +1618,6 @@
       "thumbnail_url": "https://i.ytimg.com/vi/ItkZHJwmeN4/hqdefault.jpg"
     },
     {
-      "video_id": "qmVhftLmq_E",
-      "title": "On the Brink",
-      "description": "Provided to YouTube by Cherry Red Records On the Brink \u00b7 Dinosaur Jr Without a Sound \u2117 1994 Warner Music UK Ltd Producer: ...",
-      "published_at": "2024-08-29T12:59:18Z",
-      "channel_title": "Dinosaur Jr - Topic",
-      "channel_id": "UCIhZQ-Z3wMKtMVJ7k9gc-gA",
-      "thumbnail_url": "https://i.ytimg.com/vi/qmVhftLmq_E/hqdefault.jpg"
-    },
-    {
       "video_id": "bJIeK0P9VLo",
       "title": "Over Your Shoulder",
       "description": "Provided to YouTube by Cherry Red Records Over Your Shoulder \u00b7 Dinosaur Jr Without a Sound \u2117 1994 Warner Music UK Ltd ...",
@@ -1796,15 +1787,6 @@
       "channel_title": "Marshall",
       "channel_id": "UCmVo7smbyR2PuIgKLawjCTQ",
       "thumbnail_url": "https://i.ytimg.com/vi/WNFnBqXo8wA/hqdefault.jpg"
-    },
-    {
-      "video_id": "m80mLbBS6q4",
-      "title": "First Time Hearing DINOSAUR JR! Bass Teacher REACTS to &quot;The Lung&quot; (Live on KEXP)",
-      "description": "BECOME A PATRON! https://www.patreon.com/LowEndUniversity --------------------------------------------------- \u27a1\ufe0f I don't ever think ...",
-      "published_at": "2024-03-05T22:00:20Z",
-      "channel_title": "Low End University",
-      "channel_id": "UC3TqK2sSktlk7CmXGpw7_Cg",
-      "thumbnail_url": "https://i.ytimg.com/vi/m80mLbBS6q4/hqdefault.jpg"
     },
     {
       "video_id": "Dhh04KHbhuE",
@@ -2239,6 +2221,24 @@
       "thumbnail_url": "https://i.ytimg.com/vi/sIJYvkejS9A/hqdefault.jpg"
     },
     {
+      "video_id": "3po7YhCRwG0",
+      "title": "Mint Pickguard For My J Mascis Jazzmaster #shorts",
+      "description": "What do you think? Was this an upgrade?",
+      "published_at": "2022-12-05T19:46:30Z",
+      "channel_title": "Justin Tutor",
+      "channel_id": "UCyz2_XnhjbvypYotx_rhu2w",
+      "thumbnail_url": "https://i.ytimg.com/vi/3po7YhCRwG0/hqdefault.jpg"
+    },
+    {
+      "video_id": "0fCu34wjDUw",
+      "title": "Exploring the J Mascis Signature Jazzmaster Pickup Set | Artist Signature Series | Fender",
+      "description": "Wound to J's exacting specifications, these J Mascis signature Jazzmaster pickups are primed for the fuzz-infused walls of sound ...",
+      "published_at": "2022-11-17T16:59:54Z",
+      "channel_title": "Fender",
+      "channel_id": "UCI7fys0WM62xF2jUlUdq0XQ",
+      "thumbnail_url": "https://i.ytimg.com/vi/0fCu34wjDUw/hqdefault.jpg"
+    },
+    {
       "video_id": "jHjRe3txOvs",
       "title": "Squier Jazzmaster Shootout! | Squier 40th Anniversary Vintage Edition vs J Mascis Jazzmaster",
       "description": "Support the channel by shopping my affiliate links! *** Squier J Mascis JM https://tidd.ly/3CbnsG8 Squier 40th Anniversary JM ...",
@@ -2282,15 +2282,6 @@
       "channel_title": "TheGuitarGeek",
       "channel_id": "UCI5i6aBbINMIEkYW3b6olHg",
       "thumbnail_url": "https://i.ytimg.com/vi/2HOK1IHnU7Y/hqdefault.jpg"
-    },
-    {
-      "video_id": "rQ0nf_8KZrQ",
-      "title": "EHX J Mascis Signature Ram&#39;s Head Big Muff Pedal Review",
-      "description": "Legendary Dinosaur Jr. guitarist J Mascis has defined his sound with the help of an EHX Big Muff pedal since he started playing ...",
-      "published_at": "2022-09-23T09:02:28Z",
-      "channel_title": "The Guitar Manifesto",
-      "channel_id": "UCOdoD5YIMdmIAhMPPCKr1Og",
-      "thumbnail_url": "https://i.ytimg.com/vi/rQ0nf_8KZrQ/hqdefault.jpg"
     },
     {
       "video_id": "5Y16c-GdqyU",
@@ -2356,6 +2347,15 @@
       "thumbnail_url": "https://i.ytimg.com/vi/O3GCog9Nmsk/hqdefault.jpg"
     },
     {
+      "video_id": "Iz7YCol8GKc",
+      "title": "J Mascis - Live bass solo \u201cGarden\u201d #shorts #dinosaurjr #jmascis",
+      "description": "shorts with J Mascis.",
+      "published_at": "2022-04-21T17:31:21Z",
+      "channel_title": "TV by me",
+      "channel_id": "UCGKVzwvy7hlV00do4CAvnTg",
+      "thumbnail_url": "https://i.ytimg.com/vi/Iz7YCol8GKc/hqdefault.jpg"
+    },
+    {
       "video_id": "nkUMsIZ0b_M",
       "title": "How to Play &quot;Feel The Pain&quot; by Dinosaur Jr | Guitar Lesson",
       "description": "In this guitar lesson I'll show you how to play \"Feel The Pain\" by Dinosaur Jr. Enjoy! Guitar used - Seth Baccus Shoreline T ...",
@@ -2399,6 +2399,15 @@
       "channel_title": "Premier Guitar",
       "channel_id": "UC5J-hZ4wNf7OlkzIn49LHoQ",
       "thumbnail_url": "https://i.ytimg.com/vi/yr7Z1YO6U88/hqdefault.jpg"
+    },
+    {
+      "video_id": "XzFzUnOm_hA",
+      "title": "Parts with J Mascis of Dinosaur Jr.",
+      "description": "For our latest \"Parts\" episode, we broke the mold a bit and hit up J Mascis of Dinosaur Jr. to give us some of his favorites.",
+      "published_at": "2022-01-04T16:01:57Z",
+      "channel_title": "jenkemmag",
+      "channel_id": "UCndVTMFzqnWRWR1VggXTM1w",
+      "thumbnail_url": "https://i.ytimg.com/vi/XzFzUnOm_hA/hqdefault.jpg"
     },
     {
       "video_id": "G_GVGgoc3BY",
@@ -2516,15 +2525,6 @@
       "channel_title": "J Mascis",
       "channel_id": "UCNHL4feEEfVFpUaSYpLHlkw",
       "thumbnail_url": "https://i.ytimg.com/vi/Qa8aVe6G9LE/hqdefault.jpg"
-    },
-    {
-      "video_id": "7vUG32BB6uY",
-      "title": "Dinosaur Jr. - Little Fury Things guitar cover (clean)",
-      "description": "stay till the end for the carnage say what's up at gonzaloadrianmusica@gmail.com pitch in for one of those lil phone tripods at ...",
-      "published_at": "2021-05-05T01:14:15Z",
-      "channel_title": "adrian gonz",
-      "channel_id": "UCtdI2x0y2Qii0QqI4_gKOjA",
-      "thumbnail_url": "https://i.ytimg.com/vi/7vUG32BB6uY/hqdefault.jpg"
     },
     {
       "video_id": "zu1sigxqRmE",
@@ -2662,24 +2662,6 @@
       "thumbnail_url": "https://i.ytimg.com/vi/S2LvrGn2gvk/hqdefault.jpg"
     },
     {
-      "video_id": "qereVY3GZAs",
-      "title": "J Mascis | Fender Play LIVE | Fender",
-      "description": "Tune in for a very special edition of Fender Play LIVE with J Mascis of Dinosaur Jr. and enter for a chance to win his signature ...",
-      "published_at": "2020-06-25T01:05:59Z",
-      "channel_title": "Fender",
-      "channel_id": "UCI7fys0WM62xF2jUlUdq0XQ",
-      "thumbnail_url": "https://i.ytimg.com/vi/qereVY3GZAs/hqdefault.jpg"
-    },
-    {
-      "video_id": "9kO-O6zCe2o",
-      "title": "Sebadoh - interview with Lou Barlow (Much Music Break This 11/3/96)",
-      "description": "Lou Barlow of Sebadoh is interviewed and live clips from their Toronto concert on BREAK THIS airdate November 3rd, 1996.",
-      "published_at": "2020-06-22T23:05:34Z",
-      "channel_title": "Cleveland Live Music ",
-      "channel_id": "UCPDwqMECWV_Yxdpn_oBxeRA",
-      "thumbnail_url": "https://i.ytimg.com/vi/9kO-O6zCe2o/hqdefault.jpg"
-    },
-    {
       "video_id": "FZ9SD9eclDY",
       "title": "Squier J Mascis Jazzmaster Demo and Review",
       "description": "Get Squier guitars via this affiliate link to support this channel: https://reverb.grsm.io/GOSquier The J Mascis Squier Jazmaster is ...",
@@ -2705,6 +2687,24 @@
       "channel_title": "FreakSceneNet Audio",
       "channel_id": "UC5vTL1GKo0Ek_VmnB9KHh4A",
       "thumbnail_url": "https://i.ytimg.com/vi/YPpg6FKCBeA/hqdefault.jpg"
+    },
+    {
+      "video_id": "3y4buBmVtjQ",
+      "title": "The Fantastic Squier J. Mascis Jazzmaster Neck",
+      "description": "I have the same Squier J. Mascis Jazzmaster model neck on three of my guitars. I think they're great, and this video talks about ...",
+      "published_at": "2020-05-03T22:51:19Z",
+      "channel_title": "Avi Bortnick",
+      "channel_id": "UCAxDBLKwSltXT3czp2I12fw",
+      "thumbnail_url": "https://i.ytimg.com/vi/3y4buBmVtjQ/hqdefault.jpg"
+    },
+    {
+      "video_id": "OjQ3wiF66vk",
+      "title": "Dinosaur Jr.- Watch A Concert A Day #WithMe #StayHome #Discover #Rock #Live #Music",
+      "description": "WATCH WEDNESDAY at 1PM (PT): Don't miss Dinosaur Jr.'s mesozoic wall of sound in their 2017 Mt. Hood Stage performance ...",
+      "published_at": "2020-04-29T21:29:49Z",
+      "channel_title": "Pickathon",
+      "channel_id": "UCT8Fp9DVEu-jYSRJzZo5qUw",
+      "thumbnail_url": "https://i.ytimg.com/vi/OjQ3wiF66vk/hqdefault.jpg"
     }
   ]
 }
