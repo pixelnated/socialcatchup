@@ -2,10 +2,20 @@
   "platform": "youtube_playlists",
   "query": "\"dinosaur jr\" OR mascis OR \"j mascis\" OR \"jmascis\" OR sebadoh OR \"lou Barlow\" OR \"dinosaurjr\"",
   "max_results": 300,
-  "fetched_at_utc": "2026-12-15 16:25 UTC",
-  "fetched_at_iso": "2026-12-15T16:25:44Z",
+  "fetched_at_utc": "2026-12-16 00:03 UTC",
+  "fetched_at_iso": "2026-12-16T00:03:53Z",
   "result_count": 300,
   "playlists": [
+    {
+      "playlist_id": "PLbzPQhM4FJZk",
+      "title": "Dinosaur Jr. No Skips",
+      "description": "",
+      "published_at": "2026-12-15T19:51:44Z",
+      "channel_title": "parker jensen",
+      "channel_id": "UCIcaQQ66oM59I8Dc0ZJ4pBA",
+      "thumbnail_url": "https://i.ytimg.com/vi/drVJzWIhtWs/hqdefault.jpg",
+      "video_count": 72
+    },
     {
       "playlist_id": "PLXhE7IKTKsek",
       "title": "jmascis",
@@ -1497,16 +1507,6 @@
       "video_count": 32
     },
     {
-      "playlist_id": "PL9ElQ_sK6adL2RAdkQvu1i-FQlTiuH0xY",
-      "title": "J Mascis - J &amp; Friends Sing &amp; Chant For Amma (Full Album)",
-      "description": "The full album for J & Friends Sing & Chant For Amma / Music by J Mascis playlist J Mascis - J & Friends Sing & Chant For Amma ...",
-      "published_at": "2025-08-10T22:47:50Z",
-      "channel_title": "lmanning07",
-      "channel_id": "UCDtT76PsKfHsPpCf_QLCCuw",
-      "thumbnail_url": "https://i.ytimg.com/vi/51WW3vUKF5Q/hqdefault.jpg",
-      "video_count": 7
-    },
-    {
       "playlist_id": "PLvcyvwXUt5hHqAwaYV70hnGeNfEEJ9NeO",
       "title": "Dinosaur Jr. - Live In The Middle East (Full Album)",
       "description": "The full album for Live In The Middle East / Music by Dinosaur Jr. playlist Dinosaur Jr. - Live In The Middle East / Dinosaur Jr. Full ...",
@@ -2007,16 +2007,6 @@
       "video_count": 15
     },
     {
-      "playlist_id": "PLmiMnYsxGDXLQmiGao22PBwWz_j71WGTV",
-      "title": "Yeah We Know (Dinosaur Jr. - Topic), ...",
-      "description": "will be watching on lunch break :D uploads by: Dinosaur Jr. - Topic, KEXP, dinosaurjnr, The Breeders, Reverb, masiozares, ...",
-      "published_at": "2025-01-11T20:19:16Z",
-      "channel_title": "fredericbeguin",
-      "channel_id": "UCEjZiu2TxbXMUNmbcYFgdpg",
-      "thumbnail_url": "https://i.ytimg.com/vi/Y06QUxV6-IY/hqdefault.jpg",
-      "video_count": 13
-    },
-    {
       "playlist_id": "PL9KEmx5LhvtgjZGeBgmj6cd7KCSHDN6qo",
       "title": "dinosaur jr                                                      comp\u00f5:||:comp\u00ec",
       "description": "DINOSAUR JR COMP\u00d5:||:COMP\u00cc.",
@@ -2407,16 +2397,6 @@
       "video_count": 6
     },
     {
-      "playlist_id": "PLTY1dG8ymVZea5gRILIx1ShjV0DIIh9WH",
-      "title": "j mascis specific",
-      "description": "",
-      "published_at": "2023-12-22T17:25:27Z",
-      "channel_title": "nik0ooo",
-      "channel_id": "UC-kiZ7Q8w22CQieZ4H_RhDQ",
-      "thumbnail_url": "https://i.ytimg.com/vi/WVvAppEiYsg/hqdefault.jpg",
-      "video_count": 20
-    },
-    {
       "playlist_id": "PL0-or6onDTMtm8OdKh72JZ-mwPwU8EKDJ",
       "title": "Cult American &quot;indie rock&quot; band 12 : Dinosaur Jr (discographic selection : the first 6 albums) - indie rock/noise pop/slacker rock - [1984-1994]",
       "description": "",
@@ -2505,6 +2485,16 @@
       "channel_id": "UCdIjcBBshMRFFuTOwGhRNyg",
       "thumbnail_url": "https://i.ytimg.com/vi/KszIc9uA9nA/hqdefault.jpg",
       "video_count": 23
+    },
+    {
+      "playlist_id": "PLsdJnVRGY5pH-CvAaDX4fj5BURgaLcVs0",
+      "title": "Dinosaur jr",
+      "description": "",
+      "published_at": "2023-06-16T15:29:28Z",
+      "channel_title": "Anderson Oliveira (AndersonFFreestyle)",
+      "channel_id": "UC7NWh13qYNoWa9EU_dCyUtg",
+      "thumbnail_url": "https://i.ytimg.com/vi/8IRxy_ebBNk/hqdefault.jpg",
+      "video_count": 22
     },
     {
       "playlist_id": "PLPyvZNFhwb36-IrL3WdusHMGP4nfkoLMV",
@@ -2897,16 +2887,6 @@
       "video_count": 9
     },
     {
-      "playlist_id": "PLNFEuWs1lFjC5TsRZCF3pb85EdaY84Llf",
-      "title": "Dinosaur jr bitch",
-      "description": "",
-      "published_at": "2021-09-19T23:25:48Z",
-      "channel_title": "Blurfest",
-      "channel_id": "UClhG20_3IaEt5JqREf3Si_Q",
-      "thumbnail_url": "https://i.ytimg.com/vi/JXkN3nJyWEA/hqdefault.jpg",
-      "video_count": 14
-    },
-    {
       "playlist_id": "PLIsBnICe1ML8xxA7vq91WZ-lVjYAJ_S0O",
       "title": "Dinosaur Jr Covers",
       "description": "",
@@ -2957,6 +2937,16 @@
       "video_count": 10
     },
     {
+      "playlist_id": "PLdUIPLqJ38Fj88podt1Ei3Ehojd6RRJIJ",
+      "title": "Lou Barlow and Family holiday specials!",
+      "description": "",
+      "published_at": "2021-07-03T19:35:34Z",
+      "channel_title": "Lou Barlow",
+      "channel_id": "UCONQk7KuRpH8E3Z7rWH4Hpw",
+      "thumbnail_url": "https://i.ytimg.com/vi/oDx6wffTsM4/hqdefault.jpg",
+      "video_count": 9
+    },
+    {
       "playlist_id": "PLaOFO_OQGbV7oHdn3d4MrV2uPsndrBf4M",
       "title": "sebadoh - defend yourself full album",
       "description": "",
@@ -3005,6 +2995,16 @@
       "channel_id": "UCimZdhYQZBwWnk6-FTdD_nw",
       "thumbnail_url": "https://i.ytimg.com/vi/TgTJtdn6VjM/hqdefault.jpg",
       "video_count": 8
+    },
+    {
+      "playlist_id": "PLoB11Z8A5Nz-9skO3QXfzoWe-dav69BgQ",
+      "title": "Lou Barlow - Reason to Live",
+      "description": "",
+      "published_at": "2021-03-29T15:04:11Z",
+      "channel_title": "Joyful Noise Recordings",
+      "channel_id": "UCVqqooL0OLCftRt3s_6BBlQ",
+      "thumbnail_url": "https://i.ytimg.com/vi/j9JhVQv-_E4/hqdefault.jpg",
+      "video_count": 17
     }
   ]
 }
