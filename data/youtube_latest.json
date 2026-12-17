@@ -2,18 +2,45 @@
   "platform": "youtube",
   "query": "\"dinosaur jr\" OR mascis OR \"j mascis\" OR \"jmascis\" OR sebadoh OR \"lou Barlow\" OR \"dinosaurjr\"",
   "max_results": 300,
-  "fetched_at_utc": "2026-12-17 00:02 UTC",
-  "fetched_at_iso": "2026-12-17T00:02:49Z",
+  "fetched_at_utc": "2026-12-17 12:01 UTC",
+  "fetched_at_iso": "2026-12-17T12:01:24Z",
   "result_count": 300,
   "videos": [
     {
-      "video_id": "fsjtbsttwSs",
+      "video_id": "Er-Y5L4aQ4g",
+      "title": "90s Post-Rock, Alternative &amp; Ambient Grunge | Deep Focus Music for Work &amp; Study + Brown Noise",
+      "description": "Deep focus music for work, study music, and coding music featuring 90s alternative rock, post-rock instrumental, and ambient ...",
+      "published_at": "2026-12-17T10:00:11Z",
+      "channel_title": "Rock Ambient",
+      "channel_id": "UCodJjTdTXjBPO26SacM3EKQ",
+      "thumbnail_url": "https://i.ytimg.com/vi/Er-Y5L4aQ4g/hqdefault.jpg"
+    },
+    {
+      "video_id": "WD65WcMZqNc",
+      "title": "Alternative sources #alternativerock #ween #guitarsolo #dinosaurjr",
+      "description": "",
+      "published_at": "2026-12-17T03:36:24Z",
+      "channel_title": "Trent Plumley",
+      "channel_id": "UCug5xjSuxBJ2_Cpc9QCm3UQ",
+      "thumbnail_url": "https://i.ytimg.com/vi/WD65WcMZqNc/hqdefault.jpg"
+    },
+    {
+      "video_id": "2nMkLnn-bn0",
       "title": "Dinosaur Jr. - Green Mind [2026 Remaster]",
       "description": "If you enjoyed this project and would like to see more (or would even consider donating any amount at all, including a tier that ...",
-      "published_at": "2026-12-16T23:17:31Z",
+      "published_at": "2026-12-17T02:47:53Z",
       "channel_title": "AILM Audio",
       "channel_id": "UCsO5UqpcU0Pppm2OlF-mtfQ",
-      "thumbnail_url": "https://i.ytimg.com/vi/fsjtbsttwSs/hqdefault.jpg"
+      "thumbnail_url": "https://i.ytimg.com/vi/2nMkLnn-bn0/hqdefault.jpg"
+    },
+    {
+      "video_id": "4v8lGFg3V_Y",
+      "title": "Singing along to J. Mascis",
+      "description": "",
+      "published_at": "2026-12-17T02:32:44Z",
+      "channel_title": "Samuel Wooldenheizmer",
+      "channel_id": "UC8NGx1gi9IIje99cq11-hVQ",
+      "thumbnail_url": "https://i.ytimg.com/vi/4v8lGFg3V_Y/hqdefault.jpg"
     },
     {
       "video_id": "O4aYCdsZpNs",
@@ -151,15 +178,6 @@
       "thumbnail_url": "https://i.ytimg.com/vi/dNWYaclHVbo/hqdefault.jpg"
     },
     {
-      "video_id": "xwWEnmNdk70",
-      "title": "RAW of Fame: Tay Day Birthday Replay",
-      "description": "December 13 is Taylor Swift's birthday y'all and a perfect opportunity to re-air two early (and perfectly entertaining) RAW ...",
-      "published_at": "2026-12-14T14:02:26Z",
-      "channel_title": "Lou Barlow",
-      "channel_id": "UCONQk7KuRpH8E3Z7rWH4Hpw",
-      "thumbnail_url": "https://i.ytimg.com/vi/xwWEnmNdk70/hqdefault.jpg"
-    },
-    {
       "video_id": "Do_rAweilr4",
       "title": "14 December 2026",
       "description": "band #music #dinosaurjr #newsong #newband #pieses.",
@@ -176,15 +194,6 @@
       "channel_title": "ALTERSTATE",
       "channel_id": "UCsuqfYnWNam__kDe7hcMnOQ",
       "thumbnail_url": "https://i.ytimg.com/vi/3NpxZ5d3lss/hqdefault.jpg"
-    },
-    {
-      "video_id": "oSLR_-iuE3M",
-      "title": "Dinosaur Jr",
-      "description": "",
-      "published_at": "2026-12-14T05:03:38Z",
-      "channel_title": "pitamdas_n9m",
-      "channel_id": "UCuFUOh8DIQImTHDehgtmd-w",
-      "thumbnail_url": "https://i.ytimg.com/vi/oSLR_-iuE3M/hqdefault.jpg"
     },
     {
       "video_id": "JUS_2IpNiew",
@@ -653,15 +662,6 @@
       "channel_title": "Guitar Minus Tracks",
       "channel_id": "UC2bYqm4ctyvZPRzapqHy9lg",
       "thumbnail_url": "https://i.ytimg.com/vi/_ZH9Syp0s2A/hqdefault.jpg"
-    },
-    {
-      "video_id": "nHhjaveRXFA",
-      "title": "Whatever\u2019s Cool With Me - Dinosaur Jr. cover",
-      "description": "Title track from Dinosaur Jr.'s 1991 EP, \u201cWhatever's Cool With Me\u201d. J Mascis was and still is a huge influence on me. #dinosaurjr ...",
-      "published_at": "2026-11-17T00:18:31Z",
-      "channel_title": "Eric's Guitar Corner",
-      "channel_id": "UCvICqo2PWFgDG6QARMIsIOA",
-      "thumbnail_url": "https://i.ytimg.com/vi/nHhjaveRXFA/hqdefault.jpg"
     },
     {
       "video_id": "qnu_PiVFfeQ",
