@@ -2,8 +2,8 @@
   "platform": "youtube_playlists",
   "query": "\"dinosaur jr\" OR mascis OR \"j mascis\" OR \"jmascis\" OR sebadoh OR \"lou Barlow\" OR \"dinosaurjr\"",
   "max_results": 300,
-  "fetched_at_utc": "2026-12-18 00:03 UTC",
-  "fetched_at_iso": "2026-12-18T00:03:12Z",
+  "fetched_at_utc": "2026-12-18 12:01 UTC",
+  "fetched_at_iso": "2026-12-18T12:01:29Z",
   "result_count": 300,
   "playlists": [
     {
@@ -225,6 +225,16 @@
       "channel_id": "UCPLrNpDL370oIoyGsZouSwA",
       "thumbnail_url": "https://i.ytimg.com/vi/z45yWIXipy8/hqdefault.jpg",
       "video_count": 6
+    },
+    {
+      "playlist_id": "PLIdDaILDtERk",
+      "title": "Sebadoh - Bakesale",
+      "description": "",
+      "published_at": "2026-11-24T00:32:23Z",
+      "channel_title": "Fernando DLM",
+      "channel_id": "UCj91djjo33ThigTrknCsNmw",
+      "thumbnail_url": "https://i.ytimg.com/vi/SX4xKY-MrDo/hqdefault.jpg",
+      "video_count": 15
     },
     {
       "playlist_id": "PLDYVHwtqAI68",
@@ -1217,16 +1227,6 @@
       "video_count": 11
     },
     {
-      "playlist_id": "PL8QaUotc-A-CiiZNDUGX3WQPmXe6mykOz",
-      "title": "Dinosaur Jr. - Where You Been (Full album)",
-      "description": "",
-      "published_at": "2025-12-12T12:52:25Z",
-      "channel_title": "Alberto gomez salas",
-      "channel_id": "UCHK5mgaNDIhwsQJ11Gl51nQ",
-      "thumbnail_url": "https://i.ytimg.com/vi/DGNHcctzKIY/hqdefault.jpg",
-      "video_count": 13
-    },
-    {
       "playlist_id": "PLRYX6_JmGq8B9psodCuReMN5SUbHiXHcJ",
       "title": "Dinosaur Jr. \u2013 Without A Sound (1994) [Full Album]",
       "description": "",
@@ -1495,6 +1495,16 @@
       "channel_id": "UCTco7_oqDQw5bfcJICVlSeA",
       "thumbnail_url": "https://i.ytimg.com/vi/3UIXsXyBQfU/hqdefault.jpg",
       "video_count": 11
+    },
+    {
+      "playlist_id": "PLn9ZHQFyNicq9qN5OlU6e6nf5sGUoIFxf",
+      "title": "Lou Barlow - Songs from Loobiecore 2.5 (Full Album)",
+      "description": "The full album for Songs from Loobiecore 2.5 / Music by Lou Barlow playlist Lou Barlow - Songs from Loobiecore 2.5 / Lou Barlow ...",
+      "published_at": "2025-08-10T23:48:22Z",
+      "channel_title": "trutje1970",
+      "channel_id": "UCbcWr7_cJgAPYfloY9ksA4A",
+      "thumbnail_url": "https://i.ytimg.com/vi/FTjy1NMvYME/hqdefault.jpg",
+      "video_count": 32
     },
     {
       "playlist_id": "PL9ElQ_sK6adL2RAdkQvu1i-FQlTiuH0xY",
@@ -2994,16 +3004,6 @@
       "channel_title": "tetilatus",
       "channel_id": "UC3Wu6n2AaC0gMfObyTNgZ5g",
       "thumbnail_url": "https://i.ytimg.com/vi/FnvbVJ7MftE/hqdefault.jpg",
-      "video_count": 8
-    },
-    {
-      "playlist_id": "PLiopyQiK-cUJrBf5Xf7-Trtzd8Ea72UEQ",
-      "title": "dinosaur jr",
-      "description": "",
-      "published_at": "2021-04-05T16:55:06Z",
-      "channel_title": "Dan Coulter",
-      "channel_id": "UCimZdhYQZBwWnk6-FTdD_nw",
-      "thumbnail_url": "https://i.ytimg.com/vi/TgTJtdn6VjM/hqdefault.jpg",
       "video_count": 8
     }
   ]
