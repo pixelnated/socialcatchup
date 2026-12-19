@@ -2,10 +2,28 @@
   "platform": "youtube",
   "query": "\"dinosaur jr\" OR mascis OR \"j mascis\" OR \"jmascis\" OR sebadoh OR \"lou Barlow\" OR \"dinosaurjr\"",
   "max_results": 300,
-  "fetched_at_utc": "2026-12-19 00:07 UTC",
-  "fetched_at_iso": "2026-12-19T00:07:57Z",
+  "fetched_at_utc": "2026-12-19 12:01 UTC",
+  "fetched_at_iso": "2026-12-19T12:01:16Z",
   "result_count": 300,
   "videos": [
+    {
+      "video_id": "m5jgby2NH1c",
+      "title": "Get Me - Dinosaur Jr (vocals and acoustic guitar)",
+      "description": "J Mascis - vocals and acoustic guitar.",
+      "published_at": "2026-12-19T11:01:47Z",
+      "channel_title": "Rob Elvin",
+      "channel_id": "UC5D3F6v8lYUNXdkgWci7uMA",
+      "thumbnail_url": "https://i.ytimg.com/vi/m5jgby2NH1c/hqdefault.jpg"
+    },
+    {
+      "video_id": "LIIT91DS7tU",
+      "title": "Dinosaur jr / Green mind",
+      "description": "00:00 Whatever's cool with me 04:32 Thumb 08:28 The wagon.",
+      "published_at": "2026-12-19T10:03:36Z",
+      "channel_title": "POP ONE",
+      "channel_id": "UCbnntwG6eYVAkigIeqAtYvA",
+      "thumbnail_url": "https://i.ytimg.com/vi/LIIT91DS7tU/hqdefault.jpg"
+    },
     {
       "video_id": "HVCQWOERKVs",
       "title": "Did You Watch This More Than Once - Interesting Hobbies Club",
@@ -134,21 +152,12 @@
     },
     {
       "video_id": "jFLuPeQEB0w",
-      "title": "Reacting to Blink-182&#39;s cover of Dinosaur Jr. - &quot;Freak Scene&quot;",
+      "title": "garrrr Reacts to Blink-182&#39;s cover of Dinosaur Jr. - &quot;Freak Scene&quot;",
       "description": "Reacting to Blink-182's cover of Dinosaur Jr. - \"Freak Scene\" Full Video Here: https://www.youtube.com/watch?v=vXWImXEYx9Q ...",
       "published_at": "2026-12-16T16:12:25Z",
       "channel_title": "Alku2ezio",
       "channel_id": "UCRMlfxX-jesYf01EmLhg-Cg",
       "thumbnail_url": "https://i.ytimg.com/vi/jFLuPeQEB0w/hqdefault.jpg"
-    },
-    {
-      "video_id": "HJ0WGbH7SQM",
-      "title": "Sebadoh - Ocean (cover) ",
-      "description": "Sunee Holland doing a cover of Ocean by Sebadoh.",
-      "published_at": "2026-12-16T11:09:46Z",
-      "channel_title": "Sunee Holland",
-      "channel_id": "UCZqWclSrUOJ8WH6mPP1j7RQ",
-      "thumbnail_url": "https://i.ytimg.com/vi/HJ0WGbH7SQM/hqdefault.jpg"
     },
     {
       "video_id": "Uh5SrHk673g",
@@ -331,24 +340,6 @@
       "thumbnail_url": "https://i.ytimg.com/vi/IhquJ83c9wQ/hqdefault.jpg"
     },
     {
-      "video_id": "dLUracF23fg",
-      "title": "Happy 61st Birthday, J Mascis! Celebrating the Dinosaur Jr. guitar legend! \ud83c\udfb8",
-      "description": "Happy 61st Birthday to J Mascis! Born December 10, 1965, J Mascis is the legendary vocalist, songwriter and guitarist of ...",
-      "published_at": "2026-12-10T11:22:50Z",
-      "channel_title": "LeviXSound",
-      "channel_id": "UCBJ1lvBj7VYIkL8w9Jmn8mQ",
-      "thumbnail_url": "https://i.ytimg.com/vi/dLUracF23fg/hqdefault.jpg"
-    },
-    {
-      "video_id": "8G_Mj0ylqHg",
-      "title": "Yo La Tengo perform \u201cHeroin\u201d with guest J Mascis at Bowery Ballroom - night 6 of 2026 Hanukkah run",
-      "description": "Yo La Tengo is joined by J Mascis of Dinosaur Jr for a cover of The Velvet Underground's \u201cHeroin\u201d at Night 6 of YLT's Hanukkah ...",
-      "published_at": "2026-12-10T08:22:21Z",
-      "channel_title": "mt252525",
-      "channel_id": "UCwcrOn835pd2GPcF7i-o1QQ",
-      "thumbnail_url": "https://i.ytimg.com/vi/8G_Mj0ylqHg/hqdefault.jpg"
-    },
-    {
       "video_id": "gt1JHEIzHYU",
       "title": "December 10 in Music History: Beach Boys, Otis Redding, CBGB &amp; Led Zeppelin! \ud83c\udfb6",
       "description": "Explore what happened on December 10 in music history with The Daily Music Vault! Major Milestones: 1966: The Beach Boys hit ...",
@@ -365,15 +356,6 @@
       "channel_title": "Smashed Vinyl",
       "channel_id": "UCV9MNJWQdF_qHx_nJKiWDnQ",
       "thumbnail_url": "https://i.ytimg.com/vi/2Hq2z0qftco/hqdefault.jpg"
-    },
-    {
-      "video_id": "ZMBtzEy7N_Y",
-      "title": "ABC\u2019s with a cute dinosaur! #fyp #dinosaur #dinosaurs #abc #abcsong #abckidtv",
-      "description": "ABC's with a cute dinosaur! #fyp #dinosaur #dinosaurs #abc #abcsong #abckidtv #dinosaurjr #giantdinosaur #dinosaurtrain ...",
-      "published_at": "2026-12-09T19:52:04Z",
-      "channel_title": "Family Friendly Videos Fun",
-      "channel_id": "UCtEWhLe10CK23fu20n-Mn5A",
-      "thumbnail_url": "https://i.ytimg.com/vi/ZMBtzEy7N_Y/hqdefault.jpg"
     },
     {
       "video_id": "EYHc_vgzMD0",
@@ -520,6 +502,15 @@
       "thumbnail_url": "https://i.ytimg.com/vi/Z1zFsbXpjjs/hqdefault.jpg"
     },
     {
+      "video_id": "DTrUzR4KZsc",
+      "title": "garrrr Reacts to Dinosaur Jr. - &quot;Dinosaur&quot;",
+      "description": "Listening to Dinosaur Jr.'s first album from 1985 all great songs from start to finish! 00:00:30 - 1. Forget the Swan 00:05:44 - 2.",
+      "published_at": "2026-11-29T20:17:14Z",
+      "channel_title": "Alku2ezio",
+      "channel_id": "UCRMlfxX-jesYf01EmLhg-Cg",
+      "thumbnail_url": "https://i.ytimg.com/vi/DTrUzR4KZsc/hqdefault.jpg"
+    },
+    {
       "video_id": "h7vh4UkDVsk",
       "title": "Dinosaur Jr.\u2019s Bouncing Off The Walls - The Green Mind Tour 1991 - New 4CD &amp; vinyl  #vinyl",
       "description": "Dinosaur Jr.'s Bouncing Off The Walls - The Green Mind Tour 1991 is a new 4CD & vinyl release that marks the 35th anniversary ...",
@@ -626,15 +617,6 @@
       "channel_title": "Tiago Laranjo",
       "channel_id": "UC_93eEhH7FZRoXviOe63ASw",
       "thumbnail_url": "https://i.ytimg.com/vi/oHw9c6sE2FE/hqdefault.jpg"
-    },
-    {
-      "video_id": "q8LAv9P-pCE",
-      "title": "Dinosaur Jr. Stage Prep &amp; Open act - Severed Lips. LIVE. Front row at The Bellwether, LA. 16/11/2026",
-      "description": "\"Severed Lips\" Live performance J Mascis opens the show with towering Marshall stack feedback and raw 1985 college-rock ...",
-      "published_at": "2026-11-18T23:47:44Z",
-      "channel_title": "Yan Foss",
-      "channel_id": "UCUc42dR1Q8IMgyyJ3QBXtvw",
-      "thumbnail_url": "https://i.ytimg.com/vi/q8LAv9P-pCE/hqdefault.jpg"
     },
     {
       "video_id": "qnu_PiVFfeQ",
@@ -905,6 +887,15 @@
       "channel_title": "Create Destroy Enjoy",
       "channel_id": "UCNuvcqQ5MOaxjXiCThNP2GA",
       "thumbnail_url": "https://i.ytimg.com/vi/e60GjnFW9dY/hqdefault.jpg"
+    },
+    {
+      "video_id": "8DjiBdwLmTM",
+      "title": "Dinosaur Jr&#39;s Brief BRUSH With Fame",
+      "description": "The story behind Dinosaur's Brief Brush with fame in the mid 90's with without a sound. Podcast on Apple Podcasts ...",
+      "published_at": "2026-08-01T14:00:23Z",
+      "channel_title": "Rock N' Roll True Stories",
+      "channel_id": "UCeYuZB53ge-tdHWUDF87xQw",
+      "thumbnail_url": "https://i.ytimg.com/vi/8DjiBdwLmTM/hqdefault.jpg"
     },
     {
       "video_id": "7N3B5XeP4mw",
@@ -2705,6 +2696,15 @@
       "channel_title": "Radial by The Orchard",
       "channel_id": "UChCDNXr_7WGYGcVsk6JuboQ",
       "thumbnail_url": "https://i.ytimg.com/vi/37H4LxE9v3E/hqdefault.jpg"
+    },
+    {
+      "video_id": "EuuKxgkz2pc",
+      "title": "Dinosaur Jr  -  2016-06-04 This Is Not a Love Song, N\u00eemes, FR",
+      "description": "Dinosaur Jr. This Is Not a Love Song La Paloma N\u00eemes, France June 4, 2016 Setlist: The Lung Goin Down Back to Your Heart ...",
+      "published_at": "2020-05-15T13:01:43Z",
+      "channel_title": "FreakSceneNet",
+      "channel_id": "UC1uTU8Qf20g7zzbc9NJyp2A",
+      "thumbnail_url": "https://i.ytimg.com/vi/EuuKxgkz2pc/hqdefault.jpg"
     }
   ]
 }

@@ -2,10 +2,20 @@
   "platform": "youtube_playlists",
   "query": "\"dinosaur jr\" OR mascis OR \"j mascis\" OR \"jmascis\" OR sebadoh OR \"lou Barlow\" OR \"dinosaurjr\"",
   "max_results": 300,
-  "fetched_at_utc": "2026-12-19 00:07 UTC",
-  "fetched_at_iso": "2026-12-19T00:07:57Z",
+  "fetched_at_utc": "2026-12-19 12:01 UTC",
+  "fetched_at_iso": "2026-12-19T12:01:16Z",
   "result_count": 300,
   "playlists": [
+    {
+      "playlist_id": "PLZXyj2DPrNBs",
+      "title": "Sebadoh",
+      "description": "",
+      "published_at": "2026-12-19T10:32:28Z",
+      "channel_title": "Morgan Leighty",
+      "channel_id": "UC6txoL_c2FvuJD-ThVCkaVA",
+      "thumbnail_url": "https://i.ytimg.com/vi/SX4xKY-MrDo/hqdefault.jpg",
+      "video_count": 15
+    },
     {
       "playlist_id": "PLU0SZbGIVBfg",
       "title": "dinosaur Jr",
@@ -325,16 +335,6 @@
       "channel_id": "UCe6nZkRyydfJXVfeZRFWuhw",
       "thumbnail_url": "https://i.ytimg.com/vi/aTbKFdMBTzI/hqdefault.jpg",
       "video_count": 29
-    },
-    {
-      "playlist_id": "PLCZwcAbmnqDY",
-      "title": "DINOSAUR JR THERE NEAR TOUR",
-      "description": "",
-      "published_at": "2026-11-03T21:31:56Z",
-      "channel_title": "Afonso Scherer",
-      "channel_id": "UCp6SwQuwkhl4BYgJqoS2Hkw",
-      "thumbnail_url": "https://i.ytimg.com/vi/aTbKFdMBTzI/hqdefault.jpg",
-      "video_count": 17
     },
     {
       "playlist_id": "PLYquaonRSsXQ",
