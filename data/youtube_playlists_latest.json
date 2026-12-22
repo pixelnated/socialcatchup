@@ -2,8 +2,8 @@
   "platform": "youtube_playlists",
   "query": "\"dinosaur jr\" OR mascis OR \"j mascis\" OR \"jmascis\" OR sebadoh OR \"lou Barlow\" OR \"dinosaurjr\"",
   "max_results": 300,
-  "fetched_at_utc": "2026-12-21 12:01 UTC",
-  "fetched_at_iso": "2026-12-21T12:01:26Z",
+  "fetched_at_utc": "2026-12-22 00:03 UTC",
+  "fetched_at_iso": "2026-12-22T00:03:21Z",
   "result_count": 300,
   "playlists": [
     {
@@ -275,16 +275,6 @@
       "channel_id": "UCNm0zIQmyyN9Om5K0J4VmAw",
       "thumbnail_url": "https://i.ytimg.com/vi/4WAFdBU88bg/hqdefault.jpg",
       "video_count": 8
-    },
-    {
-      "playlist_id": "PLDMLkwIqvPjM",
-      "title": "Sebadoh Harmacy 30 Anniversary",
-      "description": "",
-      "published_at": "2026-11-20T21:26:26Z",
-      "channel_title": "Fabio S.",
-      "channel_id": "UCC0BpI5cAycwIIQM0bKuvDw",
-      "thumbnail_url": "https://i.ytimg.com/vi/J78wZ5lW-Vg/hqdefault.jpg",
-      "video_count": 35
     },
     {
       "playlist_id": "PLdrcOupCQtuY",
@@ -717,6 +707,16 @@
       "video_count": 11
     },
     {
+      "playlist_id": "PLFtuC9oprFnw",
+      "title": "Dinosaur Jr",
+      "description": "",
+      "published_at": "2026-07-10T06:20:06Z",
+      "channel_title": "Adrian Adrian",
+      "channel_id": "UCxRFnB-dFCiiewemr4tQEIg",
+      "thumbnail_url": "https://i.ytimg.com/vi/9lN8we7ErgA/hqdefault.jpg",
+      "video_count": 46
+    },
+    {
       "playlist_id": "PLVjxwOmXlKaA",
       "title": "Dinosaur Jr Mix",
       "description": "",
@@ -955,6 +955,16 @@
       "channel_id": "UCJbnLqQgkErkAhlQj12h7lw",
       "thumbnail_url": "https://i.ytimg.com/vi/Y06QUxV6-IY/hqdefault.jpg",
       "video_count": 6
+    },
+    {
+      "playlist_id": "PLusBLLZkF9PqI3x-E0uV43RGCfm3BEzVQ",
+      "title": "Dinosaur Jr",
+      "description": "",
+      "published_at": "2026-04-22T14:17:39Z",
+      "channel_title": "Edward Paris",
+      "channel_id": "UCfPiikQMv_RsV1MUyqa9sHg",
+      "thumbnail_url": "https://i.ytimg.com/vi/Ek7-X8s8YFQ/hqdefault.jpg",
+      "video_count": 147
     },
     {
       "playlist_id": "PLJ5j9pR3MaL3HtNVKJLDQP2IKUyWM9WAi",
@@ -1695,6 +1705,16 @@
       "channel_id": "UC_93eEhH7FZRoXviOe63ASw",
       "thumbnail_url": "https://i.ytimg.com/vi/K6qPocCekJE/hqdefault.jpg",
       "video_count": 31
+    },
+    {
+      "playlist_id": "PLG-idShYpDGhzG8AX_t5RrtSrBQRYcj-5",
+      "title": "#3 - Mind Playing Tricks with J Mascis",
+      "description": "J Mascis has joined Double J for April and is digging deep into his record collection to bring you an unmissable two hours of killer ...",
+      "published_at": "2025-07-26T11:59:33Z",
+      "channel_title": "Tiago Laranjo",
+      "channel_id": "UC_93eEhH7FZRoXviOe63ASw",
+      "thumbnail_url": "https://i.ytimg.com/vi/n7SXX4ZXXFE/hqdefault.jpg",
+      "video_count": 25
     },
     {
       "playlist_id": "PLG-idShYpDGg1CKm3LFdI0bVVoBhdVGl1",
@@ -2485,26 +2505,6 @@
       "channel_id": "UCdIjcBBshMRFFuTOwGhRNyg",
       "thumbnail_url": "https://i.ytimg.com/vi/KszIc9uA9nA/hqdefault.jpg",
       "video_count": 23
-    },
-    {
-      "playlist_id": "PLsdJnVRGY5pH-CvAaDX4fj5BURgaLcVs0",
-      "title": "Dinosaur jr",
-      "description": "",
-      "published_at": "2023-06-16T15:29:28Z",
-      "channel_title": "Anderson Oliveira (AndersonFFreestyle)",
-      "channel_id": "UC7NWh13qYNoWa9EU_dCyUtg",
-      "thumbnail_url": "https://i.ytimg.com/vi/8IRxy_ebBNk/hqdefault.jpg",
-      "video_count": 22
-    },
-    {
-      "playlist_id": "PLPyvZNFhwb36-IrL3WdusHMGP4nfkoLMV",
-      "title": "Dinosaur Jr - You&#39;re Lying All Over Me",
-      "description": "",
-      "published_at": "2023-06-04T01:07:16Z",
-      "channel_title": "zer0ffline",
-      "channel_id": "UCLDUo-sCkdY9Vzab1jNZZMg",
-      "thumbnail_url": "https://i.ytimg.com/vi/4WAFdBU88bg/hqdefault.jpg",
-      "video_count": 9
     },
     {
       "playlist_id": "PLz6fYeROpAx7TEeas0gaPJY8W6ZJCGzTh",
