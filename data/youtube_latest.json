@@ -2,10 +2,19 @@
   "platform": "youtube",
   "query": "\"dinosaur jr\" OR mascis OR \"j mascis\" OR \"jmascis\" OR sebadoh OR \"lou Barlow\" OR \"dinosaurjr\"",
   "max_results": 300,
-  "fetched_at_utc": "2026-12-22 00:03 UTC",
-  "fetched_at_iso": "2026-12-22T00:03:21Z",
+  "fetched_at_utc": "2026-12-22 12:01 UTC",
+  "fetched_at_iso": "2026-12-22T12:01:20Z",
   "result_count": 300,
   "videos": [
+    {
+      "video_id": "EBsQuTMzhYM",
+      "title": "Dinosaur Jr. - Forget The Swan (vocals backing track)",
+      "description": "This video features \"Forget The Swan\" by Dinosaur Jr.. My sincere appreciation to these musicians. Copyright Notice: All rights to ...",
+      "published_at": "2026-12-22T03:15:04Z",
+      "channel_title": "Vocal Resonance Solo Tracks",
+      "channel_id": "UCCybhvRf3id1IE_IAv_WHGw",
+      "thumbnail_url": "https://i.ytimg.com/vi/EBsQuTMzhYM/hqdefault.jpg"
+    },
     {
       "video_id": "8vhJAEsAPb8",
       "title": "Just Like Heaven (Dinosaur Jr.\u2019s Cover of The Cure) - Covered by Dead End Youth ",
@@ -61,15 +70,6 @@
       "thumbnail_url": "https://i.ytimg.com/vi/KnR8qDOYGkk/hqdefault.jpg"
     },
     {
-      "video_id": "m5jgby2NH1c",
-      "title": "Get Me - Dinosaur Jr (vocals and acoustic guitar)",
-      "description": "J Mascis - vocals and acoustic guitar.",
-      "published_at": "2026-12-19T11:01:47Z",
-      "channel_title": "Rob Elvin",
-      "channel_id": "UC5D3F6v8lYUNXdkgWci7uMA",
-      "thumbnail_url": "https://i.ytimg.com/vi/m5jgby2NH1c/hqdefault.jpg"
-    },
-    {
       "video_id": "LIIT91DS7tU",
       "title": "Dinosaur jr / Green mind",
       "description": "00:00 Whatever's cool with me 04:32 Thumb 08:28 The wagon.",
@@ -104,15 +104,6 @@
       "channel_title": "Fridge Buzz",
       "channel_id": "UCskJX56Ihe-QUcqhrZHOp8Q",
       "thumbnail_url": "https://i.ytimg.com/vi/Wh_PG20IW8g/hqdefault.jpg"
-    },
-    {
-      "video_id": "MpnZ_Mi9d0I",
-      "title": "Sebadon  Weird - Flame",
-      "description": "Sebadoh performing Weird, followed by Flame from the album The Sebadoh (1999 ). February 20, 2014, Louisville, Kentucky at ...",
-      "published_at": "2026-12-17T20:25:19Z",
-      "channel_title": "jamegumm",
-      "channel_id": "UCSGmp4boNR3DzUr-0Nh2T2Q",
-      "thumbnail_url": "https://i.ytimg.com/vi/MpnZ_Mi9d0I/hqdefault.jpg"
     },
     {
       "video_id": "WD65WcMZqNc",
@@ -178,15 +169,6 @@
       "thumbnail_url": "https://i.ytimg.com/vi/dNWYaclHVbo/hqdefault.jpg"
     },
     {
-      "video_id": "Do_rAweilr4",
-      "title": "14 December 2026",
-      "description": "band #music #dinosaurjr #newsong #newband #pieses.",
-      "published_at": "2026-12-14T08:24:22Z",
-      "channel_title": "ALTERSTATE",
-      "channel_id": "UCsuqfYnWNam__kDe7hcMnOQ",
-      "thumbnail_url": "https://i.ytimg.com/vi/Do_rAweilr4/hqdefault.jpg"
-    },
-    {
       "video_id": "3NpxZ5d3lss",
       "title": "Pieces by Dinosaur Jr. cover by starting band Alterstate",
       "description": "dinosaurjr #music #band #newsong #newband.",
@@ -194,15 +176,6 @@
       "channel_title": "ALTERSTATE",
       "channel_id": "UCsuqfYnWNam__kDe7hcMnOQ",
       "thumbnail_url": "https://i.ytimg.com/vi/3NpxZ5d3lss/hqdefault.jpg"
-    },
-    {
-      "video_id": "JUS_2IpNiew",
-      "title": "Roskilde 2027 29 Artis Baru",
-      "description": "Roskilde Festival 2027 menambah 29 nama baru! Ada Thundercat, The Avalanches, Dinosaur Jr. (pertama kali sejak 1989), ...",
-      "published_at": "2026-12-14T03:55:40Z",
-      "channel_title": "AUDIX | Music Media",
-      "channel_id": "UCJmZm_oyWWv67WXzoeAi7UQ",
-      "thumbnail_url": "https://i.ytimg.com/vi/JUS_2IpNiew/hqdefault.jpg"
     },
     {
       "video_id": "qwU28HouMC0",
@@ -241,31 +214,22 @@
       "thumbnail_url": "https://i.ytimg.com/vi/YFbU1TKEgyk/hqdefault.jpg"
     },
     {
-      "video_id": "mmCPYXyt3Pk",
-      "title": "Dinosaur Jr.- Feel the Pain, 2026 YLT Hanukkah Night 6, Bowery Ballroom, NYC (12.09.26)",
-      "description": "Dinosaur Jr. Song: Feel the Pain 2026 YLT Hanukkah Night 6 Bowery Ballroom 12.09.26.",
-      "published_at": "2026-12-10T14:34:02Z",
-      "channel_title": "Mark Riley",
-      "channel_id": "UCxYKX91zLcDxk8VTtZOBcKA",
-      "thumbnail_url": "https://i.ytimg.com/vi/mmCPYXyt3Pk/hqdefault.jpg"
+      "video_id": "8G_Mj0ylqHg",
+      "title": "Yo La Tengo perform \u201cHeroin\u201d with guest J Mascis at Bowery Ballroom - night 6 of 2026 Hanukkah run",
+      "description": "Yo La Tengo is joined by J Mascis of Dinosaur Jr for a cover of The Velvet Underground's \u201cHeroin\u201d at Night 6 of YLT's Hanukkah ...",
+      "published_at": "2026-12-10T08:22:21Z",
+      "channel_title": "mt252525",
+      "channel_id": "UCwcrOn835pd2GPcF7i-o1QQ",
+      "thumbnail_url": "https://i.ytimg.com/vi/8G_Mj0ylqHg/hqdefault.jpg"
     },
     {
-      "video_id": "IhquJ83c9wQ",
-      "title": "Today is J Mascis\u2019 birthday! Let\u2019s Talk About J Mascis!",
-      "description": "Today is J Mascis' birthday! Let's Talk About J Mascis! #happybirthday #jmascis #dinosaurjr #music #alternativerock #punk ...",
-      "published_at": "2026-12-10T13:58:02Z",
-      "channel_title": "Babyface Blitz",
-      "channel_id": "UCrp_-0Gqbpb30xaM81IJYNA",
-      "thumbnail_url": "https://i.ytimg.com/vi/IhquJ83c9wQ/hqdefault.jpg"
-    },
-    {
-      "video_id": "gt1JHEIzHYU",
-      "title": "December 10 in Music History: Beach Boys, Otis Redding, CBGB &amp; Led Zeppelin! \ud83c\udfb6",
-      "description": "Explore what happened on December 10 in music history with The Daily Music Vault! Major Milestones: 1966: The Beach Boys hit ...",
-      "published_at": "2026-12-10T08:00:39Z",
-      "channel_title": "The Daily Music Vault",
-      "channel_id": "UCtLM9Wmhv93BSMghn1_Kvqw",
-      "thumbnail_url": "https://i.ytimg.com/vi/gt1JHEIzHYU/hqdefault.jpg"
+      "video_id": "jMuwXQLfpQ8",
+      "title": "Yo La Tengo ft. J Mascis - \u201cHeroin\u201d",
+      "description": "Night 6 of their 2026 Hanukkah run.",
+      "published_at": "2026-12-10T06:55:28Z",
+      "channel_title": "Andrew Murrell",
+      "channel_id": "UCYh6XUCSqXf5ky7ZJKq-prQ",
+      "thumbnail_url": "https://i.ytimg.com/vi/jMuwXQLfpQ8/hqdefault.jpg"
     },
     {
       "video_id": "2Hq2z0qftco",
@@ -358,6 +322,15 @@
       "thumbnail_url": "https://i.ytimg.com/vi/DZT0f6hZ7Y8/hqdefault.jpg"
     },
     {
+      "video_id": "9uHpneQ1VkM",
+      "title": "Dinosaur Jr. - Several Got Away( NEW song). Live. Front row. The Bellwether, LA. 16/10/2026",
+      "description": "\"Several Got Away\" Live performance The brand-new album opener kicks off with a bright, bittersweet riff that feels like a ...",
+      "published_at": "2026-12-03T02:40:09Z",
+      "channel_title": "Yan Foss",
+      "channel_id": "UCUc42dR1Q8IMgyyJ3QBXtvw",
+      "thumbnail_url": "https://i.ytimg.com/vi/9uHpneQ1VkM/hqdefault.jpg"
+    },
+    {
       "video_id": "SzJE3WQ4lAQ",
       "title": "Dinosaur Jr. L. Barlow on Vocals - Blowin&#39; Up (NEW SONG). Live. Front row. Bellwether, LA.16/10/2026",
       "description": "\"Blowin' Up\" (Live performance \u2014 Front row) Bassist Lou Barlow steps up to the mic to lead a melodic, R.E.M.-tinged protest ...",
@@ -439,6 +412,15 @@
       "thumbnail_url": "https://i.ytimg.com/vi/xG4ce49xMlo/hqdefault.jpg"
     },
     {
+      "video_id": "eYNpONlEvF8",
+      "title": "Squier J Mascis Jazzmaster Mods | Gotoh 510 Tuners &amp; Rewiring [ASMR]",
+      "description": "Follow this Squier J Mascis Jazzmaster modification, from fitting Gotoh 510 Series tuners to rebuilding the wiring under the gold ...",
+      "published_at": "2026-11-28T13:30:19Z",
+      "channel_title": "Eom Works",
+      "channel_id": "UCAE9WMM8iIETpIfpUDLPGFA",
+      "thumbnail_url": "https://i.ytimg.com/vi/eYNpONlEvF8/hqdefault.jpg"
+    },
+    {
       "video_id": "DvTSEaEm2Qg",
       "title": "Dinosaur Jr - Pieces | Reaction",
       "description": "dinosaurjr #pieces #farm #alternativerock #grunge #jmascis #loubarlow #murph #musicreaction #songreaction TODAY'S VIDEO: ...",
@@ -446,15 +428,6 @@
       "channel_title": "The Audiophiles",
       "channel_id": "UCKkrLa6Ljn9J3CxI47GRNSQ",
       "thumbnail_url": "https://i.ytimg.com/vi/DvTSEaEm2Qg/hqdefault.jpg"
-    },
-    {
-      "video_id": "bjYFR4dZg3c",
-      "title": "Not the Same (Dinosaur Jr. cover) \u2013 Luluc (Official Visualizer)",
-      "description": "Luluc cover Dinosaur Jr.'s \u201cNot the Same,\u201d celebrating the 60th birthday of longtime friend and collaborator J Mascis. Artwork by ...",
-      "published_at": "2026-11-22T22:00:08Z",
-      "channel_title": "Luluc",
-      "channel_id": "UCLcJdPzZwSLaE9T033ey0Tw",
-      "thumbnail_url": "https://i.ytimg.com/vi/bjYFR4dZg3c/hqdefault.jpg"
     },
     {
       "video_id": "ZNqbh9oTvmY",
@@ -475,6 +448,15 @@
       "thumbnail_url": "https://i.ytimg.com/vi/oGO4c2touGI/hqdefault.jpg"
     },
     {
+      "video_id": "oHw9c6sE2FE",
+      "title": "WTF with Marc Maron - #338 J Mascis",
+      "description": "Originally released on November 25, 2012 From WTF's website: Dinosaur Jr. frontman J Mascis makes a trip to the garage for a ...",
+      "published_at": "2026-11-19T15:16:53Z",
+      "channel_title": "Tiago Laranjo",
+      "channel_id": "UC_93eEhH7FZRoXviOe63ASw",
+      "thumbnail_url": "https://i.ytimg.com/vi/oHw9c6sE2FE/hqdefault.jpg"
+    },
+    {
       "video_id": "XtMGaGxFXZg",
       "title": "It\u2019s Gonna Be Loud (BBC Live Version, Radio 1)",
       "description": "Provided to YouTube by Sub Pop Records It's Gonna Be Loud (BBC Live Version, Radio 1) \u00b7 Sebadoh Harmacy \u2117 2026 BBC, ...",
@@ -482,6 +464,15 @@
       "channel_title": "Sebadoh - Topic",
       "channel_id": "UCju-EvozsD8gGa6ggnmwbkg",
       "thumbnail_url": "https://i.ytimg.com/vi/XtMGaGxFXZg/hqdefault.jpg"
+    },
+    {
+      "video_id": "DK3NJsu0S64",
+      "title": "Crest (BBC Live Version, John Peel)",
+      "description": "Provided to YouTube by Sub Pop Records Crest (BBC Live Version, John Peel) \u00b7 Sebadoh Harmacy \u2117 2026 BBC, under license ...",
+      "published_at": "2026-11-19T10:28:42Z",
+      "channel_title": "Sebadoh - Topic",
+      "channel_id": "UCju-EvozsD8gGa6ggnmwbkg",
+      "thumbnail_url": "https://i.ytimg.com/vi/DK3NJsu0S64/hqdefault.jpg"
     },
     {
       "video_id": "Lq-yVeYciXU",
@@ -500,6 +491,15 @@
       "channel_title": "Sebadoh - Topic",
       "channel_id": "UCju-EvozsD8gGa6ggnmwbkg",
       "thumbnail_url": "https://i.ytimg.com/vi/QUMlEvGgcR8/hqdefault.jpg"
+    },
+    {
+      "video_id": "0UCO4JVBbTo",
+      "title": "Crystal Gypsy",
+      "description": "Provided to YouTube by Sub Pop Records Crystal Gypsy \u00b7 Sebadoh Harmacy \u2117 1996 Sub Pop Records Released on: ...",
+      "published_at": "2026-11-19T10:28:38Z",
+      "channel_title": "Sebadoh - Topic",
+      "channel_id": "UCju-EvozsD8gGa6ggnmwbkg",
+      "thumbnail_url": "https://i.ytimg.com/vi/0UCO4JVBbTo/hqdefault.jpg"
     },
     {
       "video_id": "J78wZ5lW-Vg",
@@ -2158,6 +2158,15 @@
       "thumbnail_url": "https://i.ytimg.com/vi/wUtVu3iKAZU/hqdefault.jpg"
     },
     {
+      "video_id": "3omVurAT_4Q",
+      "title": "J Mascis | Cardboard Sessions #10",
+      "description": "http://cardboardsessions.com What do alt, indie, punk and hardcore rock have in common? It starts with a J. And ends with Mascis.",
+      "published_at": "2022-12-21T18:48:13Z",
+      "channel_title": "Signal",
+      "channel_id": "UCPUzPuHVn1rrUW7p1REfUhg",
+      "thumbnail_url": "https://i.ytimg.com/vi/3omVurAT_4Q/hqdefault.jpg"
+    },
+    {
       "video_id": "sIJYvkejS9A",
       "title": "How Good Are The NEW J Mascis Pickups?(Fender) | Working Class Music",
       "description": "LET'S PLAY A GAME! We've install new pickups in one of these guitars, and it's up to you to figure out which one is the correct one ...",
@@ -2246,6 +2255,15 @@
       "channel_title": "Premier Guitar",
       "channel_id": "UC5J-hZ4wNf7OlkzIn49LHoQ",
       "thumbnail_url": "https://i.ytimg.com/vi/5Y16c-GdqyU/hqdefault.jpg"
+    },
+    {
+      "video_id": "4rQcAl2zZYk",
+      "title": "Dinosaur Jr legend J Mascis shows off his new signature Big Muff. #shorts #bigmuff #effectspedals",
+      "description": "Find the new J Mascis Signature EHX Ram's Head Big Muff \u03c0 on Reverb now: https://bit.ly/3w789ss.",
+      "published_at": "2022-08-16T17:33:55Z",
+      "channel_title": "Reverb",
+      "channel_id": "UCHP-KQAJgXu4Wo2Xq4-eNow",
+      "thumbnail_url": "https://i.ytimg.com/vi/4rQcAl2zZYk/hqdefault.jpg"
     },
     {
       "video_id": "Nhl0t5EpNnw",
@@ -2671,33 +2689,6 @@
       "thumbnail_url": "https://i.ytimg.com/vi/EuuKxgkz2pc/hqdefault.jpg"
     },
     {
-      "video_id": "YPpg6FKCBeA",
-      "title": "Pixies and J Mascis   Gigantic 1988 (Rare)",
-      "description": "The Pixies with J Mascis - \u201cGigantic\u201d live in 1988 \u201cPixiesaurus or Dixie\u201d? :)",
-      "published_at": "2020-05-11T22:13:33Z",
-      "channel_title": "FreakSceneNet Audio",
-      "channel_id": "UC5vTL1GKo0Ek_VmnB9KHh4A",
-      "thumbnail_url": "https://i.ytimg.com/vi/YPpg6FKCBeA/hqdefault.jpg"
-    },
-    {
-      "video_id": "MWHmTMCnxdU",
-      "title": "Dinosaur Jr. - Get Me guitar cover (lead part)",
-      "description": "very fun to play cheers.",
-      "published_at": "2020-05-09T07:04:56Z",
-      "channel_title": "adrian gonz",
-      "channel_id": "UCtdI2x0y2Qii0QqI4_gKOjA",
-      "thumbnail_url": "https://i.ytimg.com/vi/MWHmTMCnxdU/hqdefault.jpg"
-    },
-    {
-      "video_id": "3y4buBmVtjQ",
-      "title": "The Fantastic Squier J. Mascis Jazzmaster Neck",
-      "description": "I have the same Squier J. Mascis Jazzmaster model neck on three of my guitars. I think they're great, and this video talks about ...",
-      "published_at": "2020-05-03T22:51:19Z",
-      "channel_title": "Avi Bortnick",
-      "channel_id": "UCAxDBLKwSltXT3czp2I12fw",
-      "thumbnail_url": "https://i.ytimg.com/vi/3y4buBmVtjQ/hqdefault.jpg"
-    },
-    {
       "video_id": "OjQ3wiF66vk",
       "title": "Dinosaur Jr.- Watch A Concert A Day #WithMe #StayHome #Discover #Rock #Live #Music",
       "description": "WATCH WEDNESDAY at 1PM (PT): Don't miss Dinosaur Jr.'s mesozoic wall of sound in their 2017 Mt. Hood Stage performance ...",
@@ -2705,6 +2696,15 @@
       "channel_title": "Pickathon",
       "channel_id": "UCT8Fp9DVEu-jYSRJzZo5qUw",
       "thumbnail_url": "https://i.ytimg.com/vi/OjQ3wiF66vk/hqdefault.jpg"
+    },
+    {
+      "video_id": "dY4tusoviYg",
+      "title": "Dinosaur Jr. Said The People guitar cover (with solos)",
+      "description": "awesome licks cheers.",
+      "published_at": "2020-04-11T07:34:06Z",
+      "channel_title": "adrian gonz",
+      "channel_id": "UCtdI2x0y2Qii0QqI4_gKOjA",
+      "thumbnail_url": "https://i.ytimg.com/vi/dY4tusoviYg/hqdefault.jpg"
     }
   ]
 }
