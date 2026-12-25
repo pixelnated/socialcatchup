@@ -2,8 +2,8 @@
   "platform": "youtube_playlists",
   "query": "\"dinosaur jr\" OR mascis OR \"j mascis\" OR \"jmascis\" OR sebadoh OR \"lou Barlow\" OR \"dinosaurjr\"",
   "max_results": 300,
-  "fetched_at_utc": "2026-12-25 00:02 UTC",
-  "fetched_at_iso": "2026-12-25T00:02:57Z",
+  "fetched_at_utc": "2026-12-25 12:01 UTC",
+  "fetched_at_iso": "2026-12-25T12:01:27Z",
   "result_count": 300,
   "playlists": [
     {
@@ -357,16 +357,6 @@
       "video_count": 10
     },
     {
-      "playlist_id": "PLQIK39RWuRQ8",
-      "title": "dinosaur jr 2026 final playlist",
-      "description": "",
-      "published_at": "2026-10-20T21:52:32Z",
-      "channel_title": "Jive Turkey (Jive Turkey)",
-      "channel_id": "UC2SFGtVuODOa_319eeTqWZQ",
-      "thumbnail_url": "https://i.ytimg.com/vi/Es8elGpszxI/hqdefault.jpg",
-      "video_count": 17
-    },
-    {
       "playlist_id": "PLAvy9UNh1nxs",
       "title": "Dinosaur Jr. 2026 Setlist",
       "description": "",
@@ -555,16 +545,6 @@
       "channel_id": "UCVStYRw5XXPLkc048ShRpeg",
       "thumbnail_url": "https://i.ytimg.com/vi/byIxn1HpT_o/hqdefault.jpg",
       "video_count": 9
-    },
-    {
-      "playlist_id": "PLWUSl8UGdZ3Q",
-      "title": "DINOSAUR JR. Playlist",
-      "description": "",
-      "published_at": "2026-08-29T02:12:54Z",
-      "channel_title": "AGE OF  DECAY MUSIC",
-      "channel_id": "UCGZAMBVmtVghknhQRKnV_5g",
-      "thumbnail_url": "https://i.ytimg.com/vi/ItkZHJwmeN4/hqdefault.jpg",
-      "video_count": 48
     },
     {
       "playlist_id": "PLExTb4HQKJ8A",
@@ -1025,16 +1005,6 @@
       "channel_id": "UCHgXzbSDMBnV-BW9N6rMPhQ",
       "thumbnail_url": "https://i.ytimg.com/vi/bvFkoJfk2jc/hqdefault.jpg",
       "video_count": 13
-    },
-    {
-      "playlist_id": "PLxFJvCKlgl-8LB_XlZuWl3TOWbo1Q3co6",
-      "title": "set Dinosaur Jr",
-      "description": "",
-      "published_at": "2026-03-13T23:08:53Z",
-      "channel_title": "Leonardo Camargo",
-      "channel_id": "UCt0Y1rueZvE9QpYWnhcabuw",
-      "thumbnail_url": "https://i.ytimg.com/vi/MwmkErJ35O4/hqdefault.jpg",
-      "video_count": 15
     },
     {
       "playlist_id": "PLwINv1PEjP2l6BGPWbAdh7Vf_5oglS4-j",
@@ -2507,6 +2477,16 @@
       "video_count": 9
     },
     {
+      "playlist_id": "PLz6fYeROpAx7TEeas0gaPJY8W6ZJCGzTh",
+      "title": "Dinosaur Jr. - Roadrunner Boston 5.13.2023",
+      "description": "",
+      "published_at": "2023-05-17T12:31:06Z",
+      "channel_title": "FreakSceneNet",
+      "channel_id": "UC1uTU8Qf20g7zzbc9NJyp2A",
+      "thumbnail_url": "https://i.ytimg.com/vi/mfaAdDOh8kE/hqdefault.jpg",
+      "video_count": 12
+    },
+    {
       "playlist_id": "PL0AnIb2v_cdY9ZvDlq22V2TE1dD7M5B7V",
       "title": "Dinosaur Jr live",
       "description": "",
@@ -3005,6 +2985,26 @@
       "channel_id": "UCo6w9EvJBfPSwthU0fLZm_Q",
       "thumbnail_url": "https://i.ytimg.com/vi/qf7DF0qeRdY/hqdefault.jpg",
       "video_count": 118
+    },
+    {
+      "playlist_id": "PLoB11Z8A5Nz-9skO3QXfzoWe-dav69BgQ",
+      "title": "Lou Barlow - Reason to Live",
+      "description": "",
+      "published_at": "2021-03-29T15:04:11Z",
+      "channel_title": "Joyful Noise Recordings",
+      "channel_id": "UCVqqooL0OLCftRt3s_6BBlQ",
+      "thumbnail_url": "https://i.ytimg.com/vi/j9JhVQv-_E4/hqdefault.jpg",
+      "video_count": 17
+    },
+    {
+      "playlist_id": "PLHtWhfLVOoRGxlvC2jCyFwJ4odjm2f0rQ",
+      "title": "J\u30fbmascis",
+      "description": "",
+      "published_at": "2021-03-13T23:31:53Z",
+      "channel_title": "\u6e05\u6c34\u88d5\u4e45",
+      "channel_id": "UCxpNFOJVd1juBZTBekRUElQ",
+      "thumbnail_url": "https://i.ytimg.com/vi/51WW3vUKF5Q/hqdefault.jpg",
+      "video_count": 19
     }
   ]
 }
