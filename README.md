@@ -2,7 +2,28 @@
 
 Social Catchup is a Python-powered, static-site project that collects the latest social posts for keyword queries and publishes them to GitHub Pages.
 
-The first platform implemented is YouTube.
+The implemented platforms are YouTube and Instagram.
+
+## What It Does (Instagram)
+
+- Uses Meta's Instagram Hashtag Search API to find recent public posts for the hashtags in `config/searches.json`.
+- Merges results into `data/instagram_latest.json`, deduplicates by post ID, and sorts newest first.
+- Keeps posts published within the last 30 days, up to 3,000 posts; these limits are configurable.
+- Generates `docs/instagram.html` with embeds, captions, and links to Instagram.
+- Runs every 12 hours when explicitly enabled, and preserves the existing archive if any hashtag fetch fails.
+
+Instagram's recent-media endpoint only returns posts published within the preceding 24 hours, excludes Stories and promoted posts, and may not return every matching post. Long outages can leave gaps. It does not search arbitrary `@mentions` or return post usernames. Embeds can become unavailable if a post is removed or its owner disables embedding.
+
+Archive pruning happens on successful runs. The JSON and generated HTML are committed, so **older copies remain in Git history** even after posts roll off the current site. Confirm that Meta's terms, your approved use case, and your deletion obligations allow this storage and publication before enabling the workflow. Removing a post from the current files does not remove it from Git history.
+
+### Instagram setup
+
+1. Create a Meta app and connect an Instagram Business or Creator account to a Facebook Page. The recent-media endpoint requires Instagram API with Facebook Login, an authorized Facebook user access token, `instagram_basic`, and approved Instagram Public Content Access. Meta requires App Review and business verification; approval for a fan aggregation use case is not guaranteed. See [Meta's hashtag search documentation](https://developers.facebook.com/documentation/instagram-platform/instagram-api-with-facebook-login/hashtag-search.md/) and [recent-media requirements](https://developers.facebook.com/documentation/instagram-platform/instagram-graph-api/reference/ig-hashtag/recent-media.md/).
+2. Add repository secrets `INSTAGRAM_ACCESS_TOKEN` and `INSTAGRAM_USER_ID` (the numeric professional account ID). Keep the token valid and renew it as required by Meta. For local runs, put them in the ignored `.env` file instead.
+3. Configure hashtags without `#` in `config/searches.json`. Meta limits each professional account to 30 unique hashtags in a rolling seven-day period, including searches by other apps.
+4. After confirming the permitted use and storage requirements, set the repository Actions variable `INSTAGRAM_ENABLED` to `true`. The Instagram workflow runs on schedule and supports manual dispatch; without that variable it is skipped.
+
+Run locally with `python scripts/update_instagram.py`. It updates the Instagram archive, Instagram page, and shared landing page. Credentials are never written to those files.
 
 ## What It Does (YouTube)
 
@@ -26,13 +47,17 @@ The default query is configured in [config/searches.json](config/searches.json):
 ## Repository Structure
 
 - [scripts/update_youtube.py](scripts/update_youtube.py): Fetches YouTube API results and builds static HTML pages.
+- [scripts/update_instagram.py](scripts/update_instagram.py): Fetches Instagram hashtag posts and maintains the archive and page.
 - [config/searches.json](config/searches.json): Query and max-results configuration.
 - [data/youtube_latest.json](data/youtube_latest.json): Most recent normalized fetch output.
 - [data/youtube_playlists_latest.json](data/youtube_playlists_latest.json): Most recent playlist fetch output.
 - [docs/index.html](docs/index.html): Landing page for platform sections.
 - [docs/youtube.html](docs/youtube.html): YouTube results page.
 - [docs/playlists.html](docs/playlists.html): YouTube playlist results page.
+- [docs/instagram.html](docs/instagram.html): Instagram archive page.
+- [docs/privacy.html](docs/privacy.html): Site privacy policy; review it whenever data practices change.
 - [.github/workflows/update-youtube.yml](.github/workflows/update-youtube.yml): Scheduled workflow (every 12 hours) and manual run support.
+- [.github/workflows/update-instagram.yml](.github/workflows/update-instagram.yml): Opt-in Instagram workflow (every 12 hours) and manual run support.
 
 ## Setup
 
@@ -101,7 +126,6 @@ The site is structured for one page/section per platform.
 
 Next platforms you mentioned (future work):
 
-- Instagram
 - Flickr
 - Reddit
 - Facebook public posts

@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Instagram | Social Catchup</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <main class="wrap">
+    <p><a href="index.html">Back to all platforms</a></p>
+    <header class="hero">
+      <p class="eyebrow">Instagram</p>
+      <h1>Latest Posts</h1>
+      <p class="lede">Public posts matching the configured hashtags, newest first.</p>
+      <p class="meta">Latest successful fetch: <span class="js-time" data-time-iso="">No successful run yet</span> | Total posts: 0</p>
+    </header>
+    <section class="video-grid" data-page-size="25">
+      <p>No Instagram posts archived yet.</p>
+    </section>
+  </main>
+  <script>
+(() => {
+    const formatRelative = (targetDate) => {
+        const deltaMs = Date.now() - targetDate.getTime();
+        const absMs = Math.abs(deltaMs);
+        const minute = 60 * 1000;
+        const hour = 60 * minute;
+        const day = 24 * hour;
+
+        const suffix = deltaMs >= 0 ? "ago" : "from now";
+        if (absMs < minute) {
+            return deltaMs >= 0 ? "just now" : "in under a minute";
+        }
+        if (absMs < hour) {
+            const value = Math.round(absMs / minute);
+            return `${value} minute${value === 1 ? "" : "s"} ${suffix}`;
+        }
+        if (absMs < day) {
+            const value = Math.round(absMs / hour);
+            return `${value} hour${value === 1 ? "" : "s"} ${suffix}`;
+        }
+
+        const value = Math.round(absMs / day);
+        return `${value} day${value === 1 ? "" : "s"} ${suffix}`;
+    };
+
+    const localFormatter = new Intl.DateTimeFormat(undefined, {
+        year: "numeric",
+        month: "short",
+        day: "2-digit",
+        hour: "numeric",
+        minute: "2-digit",
+    });
+
+    for (const element of document.querySelectorAll(".js-time[data-time-iso]")) {
+        const isoValue = element.getAttribute("data-time-iso");
+        if (!isoValue) {
+            continue;
+        }
+
+        const parsed = new Date(isoValue);
+        if (Number.isNaN(parsed.getTime())) {
+            continue;
+        }
+
+        element.textContent = `${localFormatter.format(parsed)} (${formatRelative(parsed)})`;
+    }
+})();
+</script>
+  <script>
+(() => {
+    for (const grid of document.querySelectorAll(".video-grid[data-page-size]")) {
+        const pageSize = Number.parseInt(grid.getAttribute("data-page-size") || "25", 10);
+        const cards = [...grid.querySelectorAll(".video-card")];
+        if (!Number.isFinite(pageSize) || pageSize < 1 || cards.length <= pageSize) {
+            continue;
+        }
+
+        const pageParam = grid.getAttribute("data-page-param") || "page";
+        const pageCount = Math.ceil(cards.length / pageSize);
+        let page = 1;
+
+        const controls = document.createElement("nav");
+        controls.className = "pagination-controls";
+        controls.setAttribute("aria-label", "Pagination");
+
+        const prev = document.createElement("button");
+        prev.type = "button";
+        prev.className = "pagination-button";
+        prev.textContent = "Previous";
+
+        const summary = document.createElement("p");
+        summary.className = "pagination-summary";
+
+        const next = document.createElement("button");
+        next.type = "button";
+        next.className = "pagination-button";
+        next.textContent = "Next";
+
+        const pages = document.createElement("div");
+        pages.className = "pagination-pages";
+
+        const pageButtons = [];
+        for (let index = 1; index <= pageCount; index += 1) {
+            const pageButton = document.createElement("button");
+            pageButton.type = "button";
+            pageButton.className = "pagination-page-button";
+            pageButton.textContent = String(index);
+            pageButton.setAttribute("aria-label", `Go to page ${index}`);
+            pageButton.addEventListener("click", () => {
+                setPage(index, { scroll: true, updateUrl: true });
+            });
+            pages.append(pageButton);
+            pageButtons.push(pageButton);
+        }
+
+        controls.append(prev, summary, next, pages);
+        grid.insertAdjacentElement("afterend", controls);
+
+        const readPageFromUrl = () => {
+            const raw = new URLSearchParams(window.location.search).get(pageParam);
+            const parsed = Number.parseInt(raw || "1", 10);
+            if (!Number.isFinite(parsed)) {
+                return 1;
+            }
+            return Math.min(Math.max(parsed, 1), pageCount);
+        };
+
+        const writePageToUrl = () => {
+            const url = new URL(window.location.href);
+            if (page <= 1) {
+                url.searchParams.delete(pageParam);
+            } else {
+                url.searchParams.set(pageParam, String(page));
+            }
+            window.history.replaceState(null, "", url.toString());
+        };
+
+        const renderPage = () => {
+            const start = (page - 1) * pageSize;
+            const end = start + pageSize;
+
+            cards.forEach((card, index) => {
+                card.hidden = index < start || index >= end;
+            });
+
+            const first = start + 1;
+            const last = Math.min(end, cards.length);
+            summary.textContent = `Page ${page} of ${pageCount} • Showing ${first}-${last} of ${cards.length}`;
+
+            prev.disabled = page <= 1;
+            next.disabled = page >= pageCount;
+
+            pageButtons.forEach((button, index) => {
+                const isCurrent = index + 1 === page;
+                button.disabled = isCurrent;
+                if (isCurrent) {
+                    button.setAttribute("aria-current", "page");
+                } else {
+                    button.removeAttribute("aria-current");
+                }
+            });
+        };
+
+        const setPage = (nextPage, options = { scroll: false, updateUrl: false }) => {
+            const bounded = Math.min(Math.max(nextPage, 1), pageCount);
+            if (bounded === page) {
+                return;
+            }
+            page = bounded;
+            renderPage();
+            if (options.updateUrl) {
+                writePageToUrl();
+            }
+            if (options.scroll) {
+                grid.scrollIntoView({ behavior: "smooth", block: "start" });
+            }
+        };
+
+        prev.addEventListener("click", () => {
+            setPage(page - 1, { scroll: true, updateUrl: true });
+        });
+
+        next.addEventListener("click", () => {
+            setPage(page + 1, { scroll: true, updateUrl: true });
+        });
+
+        window.addEventListener("popstate", () => {
+            setPage(readPageFromUrl(), { scroll: false, updateUrl: false });
+        });
+
+        page = readPageFromUrl();
+        renderPage();
+    }
+})();
+</script>
+</body>
+</html>

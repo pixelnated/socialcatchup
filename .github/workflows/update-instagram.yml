@@ -1,0 +1,46 @@
+name: Update Instagram Results
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "15 */12 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-social-results
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: ${{ vars.INSTAGRAM_ENABLED == 'true' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v5
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Fetch Instagram posts and build pages
+        env:
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
+          LOG_LEVEL: INFO
+          PYTHONUNBUFFERED: "1"
+        run: python -u scripts/update_instagram.py
+
+      - name: Commit and push if changed
+        run: |
+          if [[ -n "$(git status --porcelain data/instagram_latest.json docs/instagram.html docs/index.html)" ]]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/instagram_latest.json docs/instagram.html docs/index.html
+            git commit -m "chore: refresh Instagram results"
+            git push
+          else
+            echo "No changes to commit"
+          fi

@@ -462,6 +462,19 @@ def fetch_latest_playlists(api_key: str, query: str, target_count: int) -> list[
     return playlists_with_counts
 
 
+def instagram_index_metadata(path: Path) -> dict[str, Any]:
+    """Read the Instagram archive's metadata for the shared landing page."""
+
+    if not path.exists():
+        return {}
+    payload = read_json(path)
+    return {
+        "instagram_fetch_utc": payload["fetched_at_utc"],
+        "instagram_fetch_iso": payload["fetched_at_iso"],
+        "instagram_count": len(payload["posts"]),
+    }
+
+
 def render_index_html(
     videos_fetch_utc: str | None,
     videos_fetch_iso: str | None,
@@ -469,6 +482,9 @@ def render_index_html(
     playlists_fetch_iso: str | None,
     videos_count: int,
     playlists_count: int,
+    instagram_fetch_utc: str | None = None,
+    instagram_fetch_iso: str | None = None,
+    instagram_count: int = 0,
 ) -> str:
     """Render the landing page with per-platform freshness metadata."""
 
@@ -493,7 +509,7 @@ def render_index_html(
     <header class=\"hero\">
       <p class=\"eyebrow\">socialcatchup</p>
       <h1>Latest Posts Across Platforms</h1>
-      <p class=\"lede\">Start with YouTube now, then expand to Instagram, Reddit, Bluesky, and more.</p>
+      <p class=\"lede\">Catch up on the latest YouTube and Instagram posts.</p>
             <p class="meta">Each card shows its own latest successful fetch time.</p>
     </header>
 
@@ -508,7 +524,13 @@ def render_index_html(
         <p>Newest playlists matching your keyword query, shown with embedded playlist players and descriptions.</p>
                 <p class="card-meta">Latest fetch: <span class="js-time" data-time-iso="{playlists_fetch_iso_attr}">{escape(playlists_fetch_label)}</span> | Results: {playlists_count}</p>
       </a>
+      <a class=\"card\" href=\"instagram.html\">
+        <h2>Instagram</h2>
+        <p>Recent public posts matching your configured hashtags, newest first.</p>
+        <p class="card-meta">Latest fetch: <span class="js-time" data-time-iso="{escape(instagram_fetch_iso or '')}">{escape(instagram_fetch_utc or 'No successful run yet')}</span> | Results: {instagram_count}</p>
+      </a>
     </section>
+    <footer><p><a href="privacy.html">Privacy Policy</a></p></footer>
   </main>
     {render_time_localization_script()}
 </body>
@@ -1031,6 +1053,7 @@ def main() -> int:
         playlists_fetch_iso=playlists_payload.get("fetched_at_iso"),
         videos_count=len(videos),
         playlists_count=len(playlists),
+        **instagram_index_metadata(root / "data" / "instagram_latest.json"),
     )
     youtube_html = render_youtube_html(
         query=query,
