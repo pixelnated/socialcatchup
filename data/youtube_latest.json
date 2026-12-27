@@ -2,10 +2,37 @@
   "platform": "youtube",
   "query": "\"dinosaur jr\" OR mascis OR \"j mascis\" OR \"jmascis\" OR sebadoh OR \"lou Barlow\" OR \"dinosaurjr\"",
   "max_results": 300,
-  "fetched_at_utc": "2026-12-27 00:03 UTC",
-  "fetched_at_iso": "2026-12-27T00:03:10Z",
+  "fetched_at_utc": "2026-12-27 12:01 UTC",
+  "fetched_at_iso": "2026-12-27T12:01:10Z",
   "result_count": 300,
   "videos": [
+    {
+      "video_id": "hVERvWGt9bQ",
+      "title": "Everything At Once - Dinosaur Jr. | One Man Band Cover",
+      "description": "Full version on my channel @Piccari Please subscribe to the channel.   #EverythingAtOnce #dinosaurjr #cover #Piccari.",
+      "published_at": "2026-12-27T02:09:19Z",
+      "channel_title": "Piccari",
+      "channel_id": "UCBJHwjUgXfSljxwZSgIpUew",
+      "thumbnail_url": "https://i.ytimg.com/vi/hVERvWGt9bQ/hqdefault.jpg"
+    },
+    {
+      "video_id": "NEN-hU3X4PU",
+      "title": "Dinosaur Jr. - Bug [2026 Remaster]",
+      "description": "THIS IS AN UNOFFICIAL FAN-MADE REMASTER OF THE COMMERCIALLY RELEASED RECORDING, DEMONSTRATING ...",
+      "published_at": "2026-12-27T02:01:15Z",
+      "channel_title": "AILM Audio",
+      "channel_id": "UCsO5UqpcU0Pppm2OlF-mtfQ",
+      "thumbnail_url": "https://i.ytimg.com/vi/NEN-hU3X4PU/hqdefault.jpg"
+    },
+    {
+      "video_id": "IQhqCbdvRME",
+      "title": "Found a Fender J Mascis Jazzmaster #fingerpicking",
+      "description": "",
+      "published_at": "2026-12-27T01:08:45Z",
+      "channel_title": "Evan McGinnis",
+      "channel_id": "UCuaAcO1FSAN_zJqX-98hUiw",
+      "thumbnail_url": "https://i.ytimg.com/vi/IQhqCbdvRME/hqdefault.jpg"
+    },
     {
       "video_id": "XHKzFSPX1K0",
       "title": "\ud83c\udfb8\ud83e\udd96 #dinosaurjr #newmusic #concert #jmascis #loubarlow video by Gwen",
@@ -95,15 +122,6 @@
       "channel_title": "Kuro's Daily Music",
       "channel_id": "UCP8msvsjQmPYsyiUqWG9HXw",
       "thumbnail_url": "https://i.ytimg.com/vi/QNLNNmu44-c/hqdefault.jpg"
-    },
-    {
-      "video_id": "526Gmqqy7k0",
-      "title": "J Mascis &amp; thee MAGIK MARKERS - live at Flywheel - December 28, 2005 - Easthampton, MA",
-      "description": "another holiday classic from the old Flywheel in Easthampton, MA, this footage is the complete MASCIS MARKERS set featuring ...",
-      "published_at": "2026-12-24T00:45:18Z",
-      "channel_title": "Imaginal Component",
-      "channel_id": "UCMKG3XieggbAC10WJVXyWrw",
-      "thumbnail_url": "https://i.ytimg.com/vi/526Gmqqy7k0/hqdefault.jpg"
     },
     {
       "video_id": "_-TZrhvrYuU",
@@ -493,15 +511,6 @@
       "thumbnail_url": "https://i.ytimg.com/vi/a9i73_ENzro/hqdefault.jpg"
     },
     {
-      "video_id": "Q-82jutblVs",
-      "title": "Love to Fight",
-      "description": "Provided to YouTube by Sub Pop Records Love to Fight \u00b7 Sebadoh Harmacy \u2117 1996 Sub Pop Records Released on: 2026-11-20 ...",
-      "published_at": "2026-11-19T10:28:39Z",
-      "channel_title": "Sebadoh - Topic",
-      "channel_id": "UCju-EvozsD8gGa6ggnmwbkg",
-      "thumbnail_url": "https://i.ytimg.com/vi/Q-82jutblVs/hqdefault.jpg"
-    },
-    {
       "video_id": "VA-RFStwlJM",
       "title": "Beauty of the Ride",
       "description": "Provided to YouTube by Sub Pop Records Beauty of the Ride \u00b7 Sebadoh Harmacy \u2117 1996 Sub Pop Records Released on: ...",
@@ -511,13 +520,13 @@
       "thumbnail_url": "https://i.ytimg.com/vi/VA-RFStwlJM/hqdefault.jpg"
     },
     {
-      "video_id": "Qz0RYqCwcm0",
-      "title": "Willing to Wait",
-      "description": "Provided to YouTube by Sub Pop Records Willing to Wait \u00b7 Sebadoh Harmacy \u2117 1996 Sub Pop Records Released on: ...",
+      "video_id": "tHKJycIleIg",
+      "title": "Zone Doubt",
+      "description": "Provided to YouTube by Sub Pop Records Zone Doubt \u00b7 Sebadoh Harmacy \u2117 1996 Sub Pop Records Released on: 2026-11-20 ...",
       "published_at": "2026-11-19T10:28:38Z",
       "channel_title": "Sebadoh - Topic",
       "channel_id": "UCju-EvozsD8gGa6ggnmwbkg",
-      "thumbnail_url": "https://i.ytimg.com/vi/Qz0RYqCwcm0/hqdefault.jpg"
+      "thumbnail_url": "https://i.ytimg.com/vi/tHKJycIleIg/hqdefault.jpg"
     },
     {
       "video_id": "qnu_PiVFfeQ",
@@ -635,6 +644,15 @@
       "channel_title": "Normans Rare Guitars",
       "channel_id": "UCf3r1JdYf6scuGaI0YRkyNg",
       "thumbnail_url": "https://i.ytimg.com/vi/Q1ihv-O-NP8/hqdefault.jpg"
+    },
+    {
+      "video_id": "usw5lpThMeY",
+      "title": "Dinosaur Jr -Fall Tour- Live (10/16/26)",
+      "description": "",
+      "published_at": "2026-10-17T15:19:36Z",
+      "channel_title": "H Dellamorte",
+      "channel_id": "UCukNDmBV273eL3rm5yV_Vxg",
+      "thumbnail_url": "https://i.ytimg.com/vi/usw5lpThMeY/hqdefault.jpg"
     },
     {
       "video_id": "E8HsMHohb6Q",
@@ -1015,15 +1033,6 @@
       "thumbnail_url": "https://i.ytimg.com/vi/avE19dy1a24/hqdefault.jpg"
     },
     {
-      "video_id": "B0Me5I6j_f0",
-      "title": "Wilco, with J Mascis, \u201cCortez the Killer\u201d (Neil Young cover), 1/18/26, Riviera Maya, Mexico ",
-      "description": "Wilco, with J Mascis of Dinosaur Jr., perform Neil Young's \u201cCortez the Killer\u201d, on the final night of Wilco's Sky Blue Sky Festival.",
-      "published_at": "2026-01-19T05:37:07Z",
-      "channel_title": "Oliver Yun",
-      "channel_id": "UCRnPhKo3xoWNz4auRxfq4dA",
-      "thumbnail_url": "https://i.ytimg.com/vi/B0Me5I6j_f0/hqdefault.jpg"
-    },
-    {
       "video_id": "slgi23gRoPM",
       "title": "J Mascis Guitar Tone Evolution | Dinosaur Jr Legend #jmascis #dinosaurjr #alternativerock",
       "description": "",
@@ -1321,6 +1330,15 @@
       "thumbnail_url": "https://i.ytimg.com/vi/sDIzwe3ZtWw/hqdefault.jpg"
     },
     {
+      "video_id": "y2wkULCksNU",
+      "title": "Dinosaur Jr - Gargoyle - Live @Westlake Center, Seattle, WA 8/25/24",
+      "description": "Dinosaur Jr plays their track 'Gargoyle' from their debut album Dinosaur at a free show in Seattle. Note: This is not an official ...",
+      "published_at": "2024-11-20T03:55:19Z",
+      "channel_title": "Family Friendly Meme Studios",
+      "channel_id": "UCHibsTCjEzpNk355cIR4UWw",
+      "thumbnail_url": "https://i.ytimg.com/vi/y2wkULCksNU/hqdefault.jpg"
+    },
+    {
       "video_id": "_rhxEVEsB2o",
       "title": "Dinosaur Jr. - Little Fury Things (Guitar Tutorial with tabs)",
       "description": "Here is another awesome song from Dinosaur Jr for us to look at. A song called Little Fury Things. Haven't seen many tutorials of ...",
@@ -1382,15 +1400,6 @@
       "channel_title": "Roman Guitarist",
       "channel_id": "UCTMbS9kLKzgjRQoPuW1MaFQ",
       "thumbnail_url": "https://i.ytimg.com/vi/CkAHCMtQzIk/hqdefault.jpg"
-    },
-    {
-      "video_id": "P5duUjGP_us",
-      "title": "Drawerings",
-      "description": "Provided to YouTube by Cherry Red Records Drawerings \u00b7 Dinosaur Jr Where You Been \u2117 1993 Warner Music UK Ltd Producer: ...",
-      "published_at": "2024-08-29T13:01:50Z",
-      "channel_title": "Dinosaur Jr - Topic",
-      "channel_id": "UCIhZQ-Z3wMKtMVJ7k9gc-gA",
-      "thumbnail_url": "https://i.ytimg.com/vi/P5duUjGP_us/hqdefault.jpg"
     },
     {
       "video_id": "Erk_Ss-iAn0",
@@ -1492,6 +1501,15 @@
       "thumbnail_url": "https://i.ytimg.com/vi/Es8elGpszxI/hqdefault.jpg"
     },
     {
+      "video_id": "86JvaWOeUgw",
+      "title": "The Wagon",
+      "description": "Provided to YouTube by Cherry Red Records The Wagon \u00b7 Dinosaur Jr. Green Mind \u2117 1991 Warner Music UK Ltd Producer: J.",
+      "published_at": "2024-08-29T12:57:57Z",
+      "channel_title": "Dinosaur Jr - Topic",
+      "channel_id": "UCIhZQ-Z3wMKtMVJ7k9gc-gA",
+      "thumbnail_url": "https://i.ytimg.com/vi/86JvaWOeUgw/hqdefault.jpg"
+    },
+    {
       "video_id": "aCI3OX7Zv4w",
       "title": "Muck",
       "description": "Provided to YouTube by Cherry Red Records Muck \u00b7 Dinosaur Jr. Green Mind \u2117 1991 Warner Music UK Ltd Producer: J. Mascis ...",
@@ -1499,15 +1517,6 @@
       "channel_title": "Dinosaur Jr - Topic",
       "channel_id": "UCIhZQ-Z3wMKtMVJ7k9gc-gA",
       "thumbnail_url": "https://i.ytimg.com/vi/aCI3OX7Zv4w/hqdefault.jpg"
-    },
-    {
-      "video_id": "hHd7smChIh8",
-      "title": "Lou Barlow (Dinosaur Jr / Sebadoh) on Songwriting, Lo-Fi Recording &amp; Indie Culture | Full Interview",
-      "description": "Lou Barlow interview August 2nd 2024 - Peeling The Onion Ep. 7 Hello good people and welcome to Episode #7 of Peeling The ...",
-      "published_at": "2024-08-04T01:00:18Z",
-      "channel_title": "Peeling The Onion",
-      "channel_id": "UCaBIwvJnjFKBNZIxg7rYLNw",
-      "thumbnail_url": "https://i.ytimg.com/vi/hHd7smChIh8/hqdefault.jpg"
     },
     {
       "video_id": "WFgVwxDmPlM",
@@ -1546,6 +1555,15 @@
       "thumbnail_url": "https://i.ytimg.com/vi/QNwsPd36bX4/hqdefault.jpg"
     },
     {
+      "video_id": "U9wzmLTfhbk",
+      "title": "Dinosaur Jr - Feel the Pain with Tabs #guitartabs",
+      "description": "",
+      "published_at": "2024-06-30T02:25:39Z",
+      "channel_title": "Roman Guitarist",
+      "channel_id": "UCTMbS9kLKzgjRQoPuW1MaFQ",
+      "thumbnail_url": "https://i.ytimg.com/vi/U9wzmLTfhbk/hqdefault.jpg"
+    },
+    {
       "video_id": "vE6xcnAIK_4",
       "title": "The Long Haired Businessmen are forced to let go of Jay (Mascis)",
       "description": "",
@@ -1562,6 +1580,15 @@
       "channel_title": "East Village Guitar Method",
       "channel_id": "UCwsWbyUgY6C_HLmxbGj3oWw",
       "thumbnail_url": "https://i.ytimg.com/vi/fpapyNhr0mE/hqdefault.jpg"
+    },
+    {
+      "video_id": "YNMhTFiWfbA",
+      "title": "Dinosaur Jr. - Feel The Pain\u3010 guitar cover \u3011#guitar #guitarcover",
+      "description": "",
+      "published_at": "2024-05-21T12:28:54Z",
+      "channel_title": "SUPER CHANNEL (\ud83c\uddef\ud83c\uddf5\u30b9\u30fc\u30d1\u30fc\u3061\u3083\u3093\u306d\u308b)",
+      "channel_id": "UCwwbBMWTKf-iJ6mEcuU3j3A",
+      "thumbnail_url": "https://i.ytimg.com/vi/YNMhTFiWfbA/hqdefault.jpg"
     },
     {
       "video_id": "5YOLJnSe_jg",
@@ -1600,24 +1627,6 @@
       "thumbnail_url": "https://i.ytimg.com/vi/fovASvrYiww/hqdefault.jpg"
     },
     {
-      "video_id": "rUtGNIQsqH8",
-      "title": "\u201cSet Me Down\u201d off J\u2019s new album \u201cWhat Do We Do Now\u201d out now on #subpop #jmascis",
-      "description": "New single and video out now for \u201cSet Me Down\u201d off J's new album \u201cWhat Do We Do Now\u201d out now on @subpop Check it out at ...",
-      "published_at": "2024-04-05T17:45:52Z",
-      "channel_title": "J Mascis",
-      "channel_id": "UCNHL4feEEfVFpUaSYpLHlkw",
-      "thumbnail_url": "https://i.ytimg.com/vi/rUtGNIQsqH8/hqdefault.jpg"
-    },
-    {
-      "video_id": "umhwdzh83Bc",
-      "title": "Out now! Dinosaur Jr\u2019s The Black Session #dinosaurjr #jmascis #rock #alternativerock #shorts",
-      "description": "",
-      "published_at": "2024-04-04T15:26:01Z",
-      "channel_title": "Cherry Red Records",
-      "channel_id": "UCxR7i_S5yMuTKkzEwRXdb9A",
-      "thumbnail_url": "https://i.ytimg.com/vi/umhwdzh83Bc/hqdefault.jpg"
-    },
-    {
       "video_id": "SmlAiXazx8Q",
       "title": "Squier J Mascis Signature Jazzmaster Electric Guitar Unboxing + Review\u2026 Wait, Me? A Guitar??",
       "description": "I'm a bassist, let's get that out of the way. But I feel compelled to own a guitar too, and I felt especially compelled to own this ...",
@@ -1625,15 +1634,6 @@
       "channel_title": "Room 34 / Scott Anderson",
       "channel_id": "UCilfNsHexGKsl-hspELd_vQ",
       "thumbnail_url": "https://i.ytimg.com/vi/SmlAiXazx8Q/hqdefault.jpg"
-    },
-    {
-      "video_id": "XLreWxax5eA",
-      "title": "Catch J touring Europe right now. Two shows sold out in Amsterdam and Berlin. #jmascis #subpop",
-      "description": "",
-      "published_at": "2024-04-03T19:04:57Z",
-      "channel_title": "J Mascis",
-      "channel_id": "UCNHL4feEEfVFpUaSYpLHlkw",
-      "thumbnail_url": "https://i.ytimg.com/vi/XLreWxax5eA/hqdefault.jpg"
     },
     {
       "video_id": "WNFnBqXo8wA",
@@ -1706,87 +1706,6 @@
       "channel_title": "Doctor Rock",
       "channel_id": "UC0rC1zmIhRxGfEJXChPbl9g",
       "thumbnail_url": "https://i.ytimg.com/vi/dGfbKS2Je74/hqdefault.jpg"
-    },
-    {
-      "video_id": "ISVESVHdu28",
-      "title": "J Mascis of Dinosaur Jr. | Guitar Moves Interview",
-      "description": "J Mascis\u2014who's fronted Dinosaur Jr. since the band's 1984 inception and has directed the group through brilliant 11 studio ...",
-      "published_at": "2024-01-18T17:00:09Z",
-      "channel_title": "Guitar Moves",
-      "channel_id": "UCJtWL4Quvg20xrR_C19jAow",
-      "thumbnail_url": "https://i.ytimg.com/vi/ISVESVHdu28/hqdefault.jpg"
-    },
-    {
-      "video_id": "urqEdEM3snI",
-      "title": "J Mascis - Right Behind You (Official Video)",
-      "description": "\"Right Behind You\" by J Mascis From the album, 'What Do We Do Now,' out now on @subpop. Order/Stream: ...",
-      "published_at": "2024-01-11T05:00:34Z",
-      "channel_title": "J Mascis",
-      "channel_id": "UCNHL4feEEfVFpUaSYpLHlkw",
-      "thumbnail_url": "https://i.ytimg.com/vi/urqEdEM3snI/hqdefault.jpg"
-    },
-    {
-      "video_id": "kEQNG7OyOCE",
-      "title": "J Mascis - Set Me Down (Official Video)",
-      "description": "\"Set Me Down\" by J Mascis From the album, 'What Do We Do Now,' out now on @subpop. Order/Stream: ...",
-      "published_at": "2023-12-12T05:00:31Z",
-      "channel_title": "J Mascis",
-      "channel_id": "UCNHL4feEEfVFpUaSYpLHlkw",
-      "thumbnail_url": "https://i.ytimg.com/vi/kEQNG7OyOCE/hqdefault.jpg"
-    },
-    {
-      "video_id": "yYDQtSD8XIw",
-      "title": "Dinosaur Jr. with guest Jason Isbell - Cortez the Killer - Brooklyn, NY - 12/6/23",
-      "description": "Jason Isbell joins Dinosaur Jr. at their residency celebrating 30 years of \u201cWhere You Been\u201d at Music Hall of Williamsburg in ...",
-      "published_at": "2023-12-07T06:28:56Z",
-      "channel_title": "mt252525",
-      "channel_id": "UCwcrOn835pd2GPcF7i-o1QQ",
-      "thumbnail_url": "https://i.ytimg.com/vi/yYDQtSD8XIw/hqdefault.jpg"
-    },
-    {
-      "video_id": "v0L2Cq-3XC0",
-      "title": "Dinosaur Jr.- Warren Haynes / Cortez The Killer (Neil Young)/ Music Hall Of Williamsburg / 12-2-23",
-      "description": "Dinosaur Jr. - Warren Haynes / Cortez The Killer ( Neil Young ) / Music Hall Of Williamsburg / 12-2-23.",
-      "published_at": "2023-12-03T23:54:23Z",
-      "channel_title": "WaltzingPedicle",
-      "channel_id": "UCYPU2CHJ_QWas0TzUfzH0rA",
-      "thumbnail_url": "https://i.ytimg.com/vi/v0L2Cq-3XC0/hqdefault.jpg"
-    },
-    {
-      "video_id": "s8pUy9NQzEw",
-      "title": "New video for &quot;Can&#39;t Believe We&#39;re Here&quot; is out now! #jmascis #subpop #davidcross #fredarmisen",
-      "description": "New single and video out now for \"Can't Believe We're Here\" off J's new album \"What Do We Do Now\" out Feb 2, 2024 on ...",
-      "published_at": "2023-11-14T16:04:35Z",
-      "channel_title": "J Mascis",
-      "channel_id": "UCNHL4feEEfVFpUaSYpLHlkw",
-      "thumbnail_url": "https://i.ytimg.com/vi/s8pUy9NQzEw/hqdefault.jpg"
-    },
-    {
-      "video_id": "SOgibRJxp8g",
-      "title": "J Mascis - Can\u2019t Believe We&#39;re Here (Official Video)",
-      "description": "\"Can't Believe We're Here\" by J Mascis From the album, 'What Do We Do Now,' out now on @subpop. Order/Stream: ...",
-      "published_at": "2023-11-14T15:00:09Z",
-      "channel_title": "J Mascis",
-      "channel_id": "UCNHL4feEEfVFpUaSYpLHlkw",
-      "thumbnail_url": "https://i.ytimg.com/vi/SOgibRJxp8g/hqdefault.jpg"
-    },
-    {
-      "video_id": "JRj0jcfZs7Q",
-      "title": "5 Things I Love About Squier J Mascis Jazzmaster",
-      "description": "Specs & Prices: \u27a1\ufe0f Thomann: https://thmn.to/thoprod/435927?offid=1&affid=1593 \u27a1\ufe0f Amazon: https://amzn.to/45kWi9I ...",
-      "published_at": "2023-11-04T17:16:48Z",
-      "channel_title": "Best Guitars Now",
-      "channel_id": "UC9fzA3SyL0ZxQXByPH1AZdg",
-      "thumbnail_url": "https://i.ytimg.com/vi/JRj0jcfZs7Q/hqdefault.jpg"
-    },
-    {
-      "video_id": "-evY1uxt6Vg",
-      "title": "Squier J MASCIS modified / IN DEPTH review!",
-      "description": "We are looking at another monster from Squier. A phrase I would not have said freely 20 years ago, however.... the proofs right ...",
-      "published_at": "2023-10-10T03:00:00Z",
-      "channel_title": "BReilly66",
-      "channel_id": "UCFK-kOvIG8oUHqc6cYoZ0Rg",
-      "thumbnail_url": "https://i.ytimg.com/vi/-evY1uxt6Vg/hqdefault.jpg"
     },
     {
       "video_id": "PL7_8ZUECkg",
@@ -2230,6 +2149,15 @@
       "thumbnail_url": "https://i.ytimg.com/vi/O3GCog9Nmsk/hqdefault.jpg"
     },
     {
+      "video_id": "Iz7YCol8GKc",
+      "title": "J Mascis - Live bass solo \u201cGarden\u201d #shorts #dinosaurjr #jmascis",
+      "description": "shorts with J Mascis.",
+      "published_at": "2022-04-21T17:31:21Z",
+      "channel_title": "TV by me",
+      "channel_id": "UCGKVzwvy7hlV00do4CAvnTg",
+      "thumbnail_url": "https://i.ytimg.com/vi/Iz7YCol8GKc/hqdefault.jpg"
+    },
+    {
       "video_id": "nkUMsIZ0b_M",
       "title": "How to Play &quot;Feel The Pain&quot; by Dinosaur Jr | Guitar Lesson",
       "description": "In this guitar lesson I'll show you how to play \"Feel The Pain\" by Dinosaur Jr. Enjoy! Guitar used - Seth Baccus Shoreline T ...",
@@ -2237,6 +2165,15 @@
       "channel_title": "Let's Play All",
       "channel_id": "UCSRHRTHzLmrXzkFXRF5KQFQ",
       "thumbnail_url": "https://i.ytimg.com/vi/nkUMsIZ0b_M/hqdefault.jpg"
+    },
+    {
+      "video_id": "mupSB_X0YrU",
+      "title": "\u039a\u03c5\u03bd\u03b7\u03b3\u03bf\u03b9 \u03c4\u03b7\u03c2 \u03c7\u03b1\u03bc\u03b5\u03bd\u03b7\u03c2 \u03b1\u03b8\u03c9\u03bf\u03c4\u03b7\u03c4\u03b1\u03c2 10 11 1993-\u0391\u03c6\u03b9\u03b5\u03c1\u03c9\u03bc\u03b1 Dinosaur Jr",
+      "description": "\u039a\u03c5\u03bd\u03b7\u03b3\u03bf\u03b9 \u03c4\u03b7\u03c2 \u03c7\u03b1\u03bc\u03b5\u03bd\u03b7\u03c2 \u03b1\u03b8\u03c9\u03bf\u03c4\u03b7\u03c4\u03b1\u03c2 10 11 1993-\u0391\u03c6\u03b9\u03b5\u03c1\u03c9\u03bc\u03b1 Dinosaur Jr ...",
+      "published_at": "2022-03-22T10:45:59Z",
+      "channel_title": "Underground Music Scene",
+      "channel_id": "UCTbS6U5Mi1xWzm2ykzPg4ug",
+      "thumbnail_url": "https://i.ytimg.com/vi/mupSB_X0YrU/hqdefault.jpg"
     },
     {
       "video_id": "agoqLUm7AIM",
@@ -2482,15 +2419,6 @@
       "thumbnail_url": "https://i.ytimg.com/vi/yqBU4R8-zUU/hqdefault.jpg"
     },
     {
-      "video_id": "tFp7xfrsPYs",
-      "title": "J Mascis - Get Me [Official Lyric Video]",
-      "description": "Order your copy of Martin + Me on Yellow Vinyl, and Fed Up and Feeling Strange, the live album here ...",
-      "published_at": "2021-01-13T14:38:23Z",
-      "channel_title": "Cherry Red Records",
-      "channel_id": "UCxR7i_S5yMuTKkzEwRXdb9A",
-      "thumbnail_url": "https://i.ytimg.com/vi/tFp7xfrsPYs/hqdefault.jpg"
-    },
-    {
       "video_id": "J8TmuFe3W3o",
       "title": "Kennedy interviews J Mascis for MTV Alternative Nation 1993",
       "description": "Taken from freakscene.net All rights to respective owners yada yada.",
@@ -2662,24 +2590,6 @@
       "thumbnail_url": "https://i.ytimg.com/vi/bAdf10sGkYs/hqdefault.jpg"
     },
     {
-      "video_id": "j_DzOZTS_jA",
-      "title": "Just Like Heaven",
-      "description": "Provided to YouTube by BWSCD Inc Just Like Heaven \u00b7 Dinosaur Jr. You're Living All Over Me \u2117 1987 Dinosaur Jr. Inc. Released ...",
-      "published_at": "2020-01-25T18:24:27Z",
-      "channel_title": "Dinosaur Jr - Topic",
-      "channel_id": "UCIhZQ-Z3wMKtMVJ7k9gc-gA",
-      "thumbnail_url": "https://i.ytimg.com/vi/j_DzOZTS_jA/hqdefault.jpg"
-    },
-    {
-      "video_id": "kme6s0-84KU",
-      "title": "Tarpit",
-      "description": "Provided to YouTube by BWSCD Inc Tarpit \u00b7 Dinosaur Jr. You're Living All Over Me \u2117 1987 Dinosaur Jr. Inc. Released on: ...",
-      "published_at": "2020-01-25T18:24:27Z",
-      "channel_title": "Dinosaur Jr - Topic",
-      "channel_id": "UCIhZQ-Z3wMKtMVJ7k9gc-gA",
-      "thumbnail_url": "https://i.ytimg.com/vi/kme6s0-84KU/hqdefault.jpg"
-    },
-    {
       "video_id": "1av6Xrh2SNE",
       "title": "In a Jar",
       "description": "Provided to YouTube by BWSCD Inc In a Jar \u00b7 Dinosaur Jr. You're Living All Over Me \u2117 1987 Dinosaur Jr. Inc. Released on: ...",
@@ -2705,6 +2615,96 @@
       "channel_title": "Dinosaur Jr - Topic",
       "channel_id": "UCIhZQ-Z3wMKtMVJ7k9gc-gA",
       "thumbnail_url": "https://i.ytimg.com/vi/5QTcJ6TylSk/hqdefault.jpg"
+    },
+    {
+      "video_id": "d1ISJmz0dZI",
+      "title": "Raisans",
+      "description": "Provided to YouTube by BWSCD Inc Raisans \u00b7 Dinosaur Jr. You're Living All Over Me \u2117 1987 Dinosaur Jr. Inc. Released on: ...",
+      "published_at": "2020-01-25T18:24:26Z",
+      "channel_title": "Dinosaur Jr - Topic",
+      "channel_id": "UCIhZQ-Z3wMKtMVJ7k9gc-gA",
+      "thumbnail_url": "https://i.ytimg.com/vi/d1ISJmz0dZI/hqdefault.jpg"
+    },
+    {
+      "video_id": "6v2B9VPWUz8",
+      "title": "Squier J Mascis || The worst kept secret...",
+      "description": "For my Presets visit: https://johnnathancordy.gumroad.com/ No doubt you will have seen these, but there have been rumours ...",
+      "published_at": "2020-01-23T12:00:41Z",
+      "channel_title": "John Nathan Cordy",
+      "channel_id": "UCkL4v-tohdDZX7kzmL9b2UA",
+      "thumbnail_url": "https://i.ytimg.com/vi/6v2B9VPWUz8/hqdefault.jpg"
+    },
+    {
+      "video_id": "U_lhn3hD4bo",
+      "title": "J Mascis - Full Concert | Twenty  Summers Season 6",
+      "description": "Best known as the frontman of the influential indie rock trio Dinosaur Jr., J Mascis has also been a solo artist, producer, and film ...",
+      "published_at": "2019-11-19T16:24:58Z",
+      "channel_title": "Twenty Summers",
+      "channel_id": "UCZNU3gbPYGyJHTZsZfSs1mw",
+      "thumbnail_url": "https://i.ytimg.com/vi/U_lhn3hD4bo/hqdefault.jpg"
+    },
+    {
+      "video_id": "XFrZYaoDF-A",
+      "title": "Dinosaur Jr. &quot;Pieces&quot; | FishCenter | adult swim",
+      "description": "Dinosaur Jr. performs \"Pieces\" on FishCenter Live. Watch FishCenter Live weekdays @ 4P ET: ...",
+      "published_at": "2019-11-14T15:41:59Z",
+      "channel_title": "Adult Swim",
+      "channel_id": "UCgPClNr5VSYC3syrDUIlzLw",
+      "thumbnail_url": "https://i.ytimg.com/vi/XFrZYaoDF-A/hqdefault.jpg"
+    },
+    {
+      "video_id": "ZQpDyeLBllo",
+      "title": "The Get Up Kids - Lou Barlow [OFFICIAL MUSIC VIDEO]",
+      "description": "Listen/Buy: https://thegetupkids.ffm.to/problems \"Lou Barlow\" is taken from The Get Up Kids' new full length album, Problems, out ...",
+      "published_at": "2019-11-13T16:00:10Z",
+      "channel_title": "Polyvinyl Records",
+      "channel_id": "UCrEKPrJOkTbaOxeZJ8q6Dew",
+      "thumbnail_url": "https://i.ytimg.com/vi/ZQpDyeLBllo/hqdefault.jpg"
+    },
+    {
+      "video_id": "Oa23-N7iR9I",
+      "title": "Dinosaur Jr. live at Tipitina&#39;s 11/12/19",
+      "description": "WEBCAST ALERT | Watch LIVE TONIGHT from Tipitina's exclusively on nugs.tv! Enjoy the full show live from New Orleans: ...",
+      "published_at": "2019-11-13T06:07:51Z",
+      "channel_title": "dinosaurjnr",
+      "channel_id": "UCfo74Lcf9bcQJd2MMq-XBzw",
+      "thumbnail_url": "https://i.ytimg.com/vi/Oa23-N7iR9I/hqdefault.jpg"
+    },
+    {
+      "video_id": "ie9vymWC7oE",
+      "title": "Mark Lanegan, Mike Johnson and J Mascis - House a Home - 120 minutes House A Home - Feb 13, 1994",
+      "description": "Mark Lanegan, Mike Johnson and J Mascis performing \"House a Home\" from Mark's Whisky For The Holy Ghost Album on 120 ...",
+      "published_at": "2019-10-21T21:32:16Z",
+      "channel_title": "FreakSceneNet",
+      "channel_id": "UC1uTU8Qf20g7zzbc9NJyp2A",
+      "thumbnail_url": "https://i.ytimg.com/vi/ie9vymWC7oE/hqdefault.jpg"
+    },
+    {
+      "video_id": "drVJzWIhtWs",
+      "title": "Forget The Swan",
+      "description": "Provided to YouTube by BWSCD Inc Forget The Swan \u00b7 Dinosaur Jr. Dinosaur \u2117 1985 Dinosaur Jr Inc Released on: 1985-12-25 ...",
+      "published_at": "2019-10-10T10:00:42Z",
+      "channel_title": "Dinosaur Jr - Topic",
+      "channel_id": "UCIhZQ-Z3wMKtMVJ7k9gc-gA",
+      "thumbnail_url": "https://i.ytimg.com/vi/drVJzWIhtWs/hqdefault.jpg"
+    },
+    {
+      "video_id": "t7oyC736Gv4",
+      "title": "The Leper",
+      "description": "Provided to YouTube by BWSCD Inc The Leper \u00b7 Dinosaur Jr. Dinosaur \u2117 1985 Dinosaur Jr Inc Released on: 1985-12-25 Main ...",
+      "published_at": "2019-10-10T10:00:13Z",
+      "channel_title": "Dinosaur Jr - Topic",
+      "channel_id": "UCIhZQ-Z3wMKtMVJ7k9gc-gA",
+      "thumbnail_url": "https://i.ytimg.com/vi/t7oyC736Gv4/hqdefault.jpg"
+    },
+    {
+      "video_id": "kpwpvvmDPDM",
+      "title": "No Bones",
+      "description": "Provided to YouTube by BWSCD Inc No Bones \u00b7 Dinosaur Jr. Bug \u2117 1988 Dinosaur Jr. Inc Released on: 1988-10-31 Main Artist: ...",
+      "published_at": "2019-10-10T10:00:11Z",
+      "channel_title": "Dinosaur Jr - Topic",
+      "channel_id": "UCIhZQ-Z3wMKtMVJ7k9gc-gA",
+      "thumbnail_url": "https://i.ytimg.com/vi/kpwpvvmDPDM/hqdefault.jpg"
     }
   ]
 }
