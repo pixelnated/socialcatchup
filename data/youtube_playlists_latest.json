@@ -3,9 +3,9 @@
   "query": "\"dinosaur jr\" OR mascis OR \"j mascis\" OR \"jmascis\" OR sebadoh OR \"lou Barlow\" OR \"dinosaurjr\"",
   "max_results": 500,
   "retention_days": 365,
-  "fetched_at_utc": "2026-12-28 16:06 UTC",
-  "fetched_at_iso": "2026-12-28T16:06:59Z",
-  "result_count": 115,
+  "fetched_at_utc": "2026-12-28 18:06 UTC",
+  "fetched_at_iso": "2026-12-28T18:06:42Z",
+  "result_count": 114,
   "playlists": [
     {
       "playlist_id": "PLKwtjGKpgZ4I",
@@ -1146,16 +1146,6 @@
       "channel_id": "UCAkY0c7jXds3LHnpDd9POgA",
       "thumbnail_url": "https://i.ytimg.com/vi/FLknODB7Fuc/hqdefault.jpg",
       "video_count": 38
-    },
-    {
-      "playlist_id": "PLuy0bmScRXkHNfzfJsPrq1t2JEuTpj5ID",
-      "title": "Dinosaur Jr.",
-      "description": "",
-      "published_at": "2026-01-08T00:33:41Z",
-      "channel_title": "Bridgett De Leon",
-      "channel_id": "UCKuvTMT9OrCx7m5YJcFTqaw",
-      "thumbnail_url": "https://i.ytimg.com/vi/JXkN3nJyWEA/hqdefault.jpg",
-      "video_count": 53
     }
   ]
 }
