@@ -203,6 +203,25 @@ h2 {
   aspect-ratio: auto;
   min-height: 400px;
   background: #fff;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.embed-wrap.bluesky-embed iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  box-sizing: border-box;
+}
+
+/* Override Bluesky embed script styles */
+.embed-wrap.bluesky-embed blockquote[class*="bsky"],
+.embed-wrap.bluesky-embed > * {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
 }
 
 /* Instagram-specific container */
