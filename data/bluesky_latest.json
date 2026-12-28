@@ -14,10 +14,28 @@
   ],
   "retention_days": 180,
   "max_results": 500,
-  "fetched_at_utc": "2026-12-28 16:07 UTC",
-  "fetched_at_iso": "2026-12-28T16:07:59Z",
+  "fetched_at_utc": "2026-12-28 18:33 UTC",
+  "fetched_at_iso": "2026-12-28T18:33:08Z",
   "result_count": 500,
   "posts": [
+    {
+      "uri": "at://did:plc:cx7kbyucscfvbknmwr6lhk4r/app.bsky.feed.post/3n5qplfjr4s2e",
+      "handle": "lively.bsky.social",
+      "text": "What about Dinosaur Jr.",
+      "timestamp": "2026-12-28T17:55:56.710000Z"
+    },
+    {
+      "uri": "at://did:plc:aliiordpbsl27f7ug2izutm5/app.bsky.feed.post/3n5qnwkc3zk2k",
+      "handle": "snilttroll.bsky.social",
+      "text": "it gets three stars for the rachel mcadams dinosaur jr shirt",
+      "timestamp": "2026-12-28T17:26:23.318000Z"
+    },
+    {
+      "uri": "at://did:plc:4djfp3b27soxcfkxhirydi6d/app.bsky.feed.post/3n5qldblqal2q",
+      "handle": "standplaatskrk.pl",
+      "text": "\ud83c\udfb5 Now playing: Dinosaur Jr. - Sludgefeast\n\n#standplaatsmusic",
+      "timestamp": "2026-12-28T16:39:48.627512Z"
+    },
     {
       "uri": "at://did:plc:fmmclg4jdgstaykyftdpxmqb/app.bsky.feed.post/3n5qiqwgihc2r",
       "handle": "ineeddirection.bsky.social",
@@ -2999,24 +3017,6 @@
       "handle": "teenagephlebotomy.bsky.social",
       "text": "The J. Mascis line, \u201cI got no advice \u2018bout anything, just fuck it up yourself\u201d has long been how I operate.",
       "timestamp": "2026-12-10T20:43:56.004000Z"
-    },
-    {
-      "uri": "at://did:plc:aevkvrsydb7bcvssxg6qybqd/app.bsky.feed.post/3n4dptjxu422u",
-      "handle": "prof-ash.bsky.social",
-      "text": "They played so many of my faves.\nwww.setlist.fm/setlist/dino...",
-      "timestamp": "2026-12-10T20:30:41.575000Z"
-    },
-    {
-      "uri": "at://did:plc:aevkvrsydb7bcvssxg6qybqd/app.bsky.feed.post/3n4dpoioous2u",
-      "handle": "prof-ash.bsky.social",
-      "text": "\ud83e\udd2f\nyoutu.be/8G_Mj0ylqHg?...",
-      "timestamp": "2026-12-10T20:27:52.456000Z"
-    },
-    {
-      "uri": "at://did:plc:aevkvrsydb7bcvssxg6qybqd/app.bsky.feed.post/3n4dpnmnvmc2u",
-      "handle": "prof-ash.bsky.social",
-      "text": "Speaking of shows I would have killed to see: Dino Jr. opening at night six of Yo La Tengo's Hanukkah shows?!\nwww.jambase.com/article/yo-l...",
-      "timestamp": "2026-12-10T20:27:23.070000Z"
     }
   ]
 }
