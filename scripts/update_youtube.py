@@ -700,6 +700,66 @@ def render_time_localization_script() -> str:
 </script>"""
 
 
+def render_carousel_script() -> str:
+    """Render script for carousel navigation (currently styled but not functional for Instagram embeds)."""
+    
+    return """<script>
+(() => {
+    // Carousel indicator counter updates (placeholder)
+    // Instagram embedded posts don't allow carousel manipulation
+    // This script initializes carousel UI for future enhancement
+    for (const carousel of document.querySelectorAll(".carousel")) {
+        const items = carousel.querySelectorAll(".carousel-item");
+        if (items.length === 0) continue;
+        
+        const indicators = carousel.querySelectorAll(".carousel-indicator");
+        const buttons = carousel.querySelectorAll(".carousel-btn");
+        let currentIndex = 0;
+        
+        const showItem = (index) => {
+            if (index < 0 || index >= items.length) return;
+            currentIndex = index;
+            items.forEach((item, i) => {
+                item.classList.toggle("active", i === index);
+            });
+            indicators.forEach((indicator, i) => {
+                indicator.classList.toggle("active", i === index);
+            });
+            // Update counter if present
+            const counter = carousel.querySelector(".carousel-indicator");
+            if (counter) {
+                counter.textContent = `${index + 1}/${items.length}`;
+            }
+            // Update button disabled states
+            buttons.forEach((btn) => {
+                if (btn.classList.contains("carousel-btn")) {
+                    if (btn.getAttribute("aria-label").includes("Previous")) {
+                        btn.disabled = index === 0;
+                    } else if (btn.getAttribute("aria-label").includes("Next")) {
+                        btn.disabled = index === items.length - 1;
+                    }
+                }
+            });
+        };
+        
+        // Add click handlers to previous/next buttons
+        buttons.forEach((button) => {
+            if (button.getAttribute("aria-label").includes("Previous")) {
+                button.addEventListener("click", () => showItem(currentIndex - 1));
+            } else if (button.getAttribute("aria-label").includes("Next")) {
+                button.addEventListener("click", () => showItem(currentIndex + 1));
+            }
+        });
+        
+        // Show first item by default
+        if (items.length > 0) {
+            showItem(0);
+        }
+    }
+})();
+</script>"""
+
+
 def render_pagination_script() -> str:
     """Render script that paginates video cards client-side for static pages."""
 

@@ -21,6 +21,7 @@ from update_youtube import (
     format_timestamp,
     load_env_file,
     read_json,
+    render_carousel_script,
     render_index_html,
     render_pagination_script,
     render_time_localization_script,
@@ -75,7 +76,7 @@ def fetch_hashtag(hashtag: str, user_id: str, token: str) -> list[dict[str, Any]
     hashtag_id = str(data[0]["id"])
     params = {
         "user_id": user_id,
-        "fields": "id,caption,media_type,permalink,timestamp",
+        "fields": "id,caption,media_type,permalink,timestamp,media_count",
         "limit": 50,
     }
     url = f"{GRAPH_API}/{hashtag_id}/recent_media?{urlencode(params)}"
@@ -125,12 +126,19 @@ def normalize_post(item: dict[str, Any], hashtag: str) -> dict[str, Any]:
     caption = item.get("caption", "")
     if not isinstance(caption, str):
         raise ValueError(f"Instagram post {post_id} has an invalid caption")
+    media_type = item.get("media_type", "")
+    media_count = item.get("media_count", 1)
+    if not isinstance(media_count, (int, str)):
+        media_count = 1
+    else:
+        media_count = int(media_count) if media_count else 1
     return {
         "id": post_id,
         "permalink": f"https://www.instagram.com{url.path.rstrip('/')}/",
         "timestamp": published,
         "caption": caption,
-        "media_type": item.get("media_type", ""),
+        "media_type": media_type,
+        "media_count": media_count,
         "hashtags": [hashtag],
     }
 
@@ -162,8 +170,22 @@ def render_instagram_html(payload: dict[str, Any]) -> str:
         timestamp = escape(post["timestamp"])
         caption = escape(post["caption"]).replace("\n", "<br>")
         tags = " ".join(f"#{escape(tag)}" for tag in post["hashtags"])
+        media_count = post.get("media_count", 1)
+        
+        # Build carousel indicator if multi-item post
+        carousel_html = ""
+        if media_count > 1:
+            carousel_html = f'<div class="carousel-indicator"><i class="fas fa-images"></i> 1/{media_count}</div>'
+            carousel_html += f'''<div class="carousel-controls">
+    <button class="carousel-btn" aria-label="Previous item" disabled><i class="fas fa-chevron-left"></i></button>
+    <button class="carousel-btn" aria-label="Next item"><i class="fas fa-chevron-right"></i></button>
+  </div>'''
+        
         cards.append(f"""<article class="video-card">
-  <div class="instagram-embed"><iframe src="{permalink}embed/" title="Instagram post" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+  <div class="instagram-embed-container">
+    {carousel_html}
+    <iframe src="{permalink}embed/" title="Instagram post" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+  </div>
   <div class="video-content">
     <h2><a href="{permalink}" target="_blank" rel="noopener noreferrer"><i class="fas fa-external-link-alt"></i> View on Instagram</a></h2>
     <p class="video-meta"><span class="js-time" data-time-iso="{timestamp}">{escape(format_timestamp(post["timestamp"]))}</span> | {tags}</p>
@@ -199,6 +221,7 @@ def render_instagram_html(payload: dict[str, Any]) -> str:
     </section>
   </main>
   {render_time_localization_script()}
+  {render_carousel_script()}
   {render_pagination_script()}
 </body>
 </html>
