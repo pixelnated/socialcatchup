@@ -4,6 +4,19 @@ Social Catchup is a Python-powered, static-site project that collects the latest
 
 The implemented platforms are YouTube, Instagram, and Bluesky.
 
+## Analytics
+
+This site uses **Google Tag Manager** (GTM) for analytics and tracking. The GTM container (`GTM-MR6L7NXT`) is automatically included in all generated pages and provides:
+
+- **Page view tracking**: Monitor which pages users visit
+- **Referrer information**: See which sites send traffic to Social Catchup
+- **Geographic data**: Analyze visitor locations
+- **Device and browser info**: Understand visitor technical profiles
+
+For more details, see [GTM_INTEGRATION.md](./GTM_INTEGRATION.md) and [GTM_SETUP_NOTES.md](./GTM_SETUP_NOTES.md).
+
+Google Analytics 4 data is available at: https://analytics.google.com (requires owner access)
+
 ## What It Does (Bluesky)
 
 - Searches public posts for the phrases in `config/searches.json`, newest first, and displays posts with Bluesky embeds where available.

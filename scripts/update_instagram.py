@@ -22,6 +22,7 @@ from update_youtube import (
     load_env_file,
     read_json,
     render_carousel_script,
+    render_gtm_script,
     render_index_html,
     render_pagination_script,
     render_time_localization_script,
@@ -201,6 +202,7 @@ def render_instagram_html(payload: dict[str, Any]) -> str:
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Instagram | Social Catchup</title>
+  {render_gtm_script()}
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600&display=swap" rel="stylesheet">

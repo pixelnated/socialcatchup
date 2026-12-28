@@ -25,6 +25,7 @@ from urllib.request import urlopen
 
 YOUTUBE_SEARCH_ENDPOINT = "https://www.googleapis.com/youtube/v3/search"
 YOUTUBE_PLAYLISTS_ENDPOINT = "https://www.googleapis.com/youtube/v3/playlists"
+GTM_ID = "GTM-MR6L7NXT"  # Google Tag Manager container ID
 LOGGER = logging.getLogger("socialcatchup.youtube")
 
 
@@ -558,6 +559,22 @@ def bluesky_index_metadata(path: Path) -> dict[str, Any]:
     }
 
 
+def render_gtm_script(gtm_id: str = GTM_ID) -> str:
+    """Render Google Tag Manager script for analytics and tracking.
+    
+    This script should be placed in the <head> section of HTML pages.
+    It enables GTM-based analytics, conversion tracking, and other features.
+    """
+    return f"""<!-- Google Tag Manager -->
+<script async src="https://www.googletagmanager.com/gtm.js?id={gtm_id}"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){{dataLayer.push(arguments);}}
+  gtag('js', new Date());
+</script>
+<!-- End Google Tag Manager -->"""
+
+
 def render_index_html(
     videos_fetch_utc: str | None,
     videos_fetch_iso: str | None,
@@ -585,6 +602,7 @@ def render_index_html(
   <meta charset=\"utf-8\">
   <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">
   <title>Social Catchup</title>
+  {render_gtm_script()}
   <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">
   <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>
   <link href=\"https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600&display=swap\" rel=\"stylesheet\">
@@ -1014,6 +1032,7 @@ def render_youtube_html(
   <meta charset=\"utf-8\">
   <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">
   <title>YouTube Results | Social Catchup</title>
+  {render_gtm_script()}
   <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">
   <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>
   <link href=\"https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600&display=swap\" rel=\"stylesheet\">
@@ -1096,6 +1115,7 @@ def render_playlists_html(
   <meta charset=\"utf-8\">
   <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">
   <title>YouTube Playlists | Social Catchup</title>
+  {render_gtm_script()}
   <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">
   <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>
   <link href=\"https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600&display=swap\" rel=\"stylesheet\">

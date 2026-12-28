@@ -157,8 +157,8 @@ h2 {
 /* Video/Content Grid */
 .video-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 2rem;
   margin-bottom: 2rem;
 }
 
@@ -170,11 +170,12 @@ h2 {
   transition: transform 200ms ease, box-shadow 200ms ease;
   display: flex;
   flex-direction: column;
+  height: 100%;
 }
 
 .video-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 8px 16px rgba(107, 70, 193, 0.1);
+  box-shadow: 0 12px 24px rgba(107, 70, 193, 0.15);
 }
 
 .video-card[hidden] {
@@ -211,16 +212,19 @@ h2 {
   display: flex;
   align-items: center;
   justify-content: center;
-  min-height: 480px;
   width: 100%;
+  min-height: 500px;
+  background: #f5f5f5;
+  flex-shrink: 0;
 }
 
 .instagram-embed-container iframe {
   border: 0;
   width: 100%;
   height: 100%;
-  min-height: 480px;
+  min-height: 500px;
   display: block;
+  max-width: 100%;
 }
 
 /* Carousel indicator */
@@ -286,31 +290,43 @@ h2 {
 }
 
 .video-content {
-  padding: 1.5rem;
+  padding: 1.25rem 1.5rem;
   flex-grow: 1;
   display: flex;
   flex-direction: column;
+  justify-content: flex-start;
 }
 
 .video-content h2 {
-  margin-top: 0;
+  margin: 0 0 0.75rem 0;
   color: var(--primary-purple);
+  font-size: 1.1rem;
+  line-height: 1.4;
+}
+
+.video-content h2 a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
 }
 
 .video-meta {
   color: var(--ink-soft);
-  margin: 0 0 0.75rem;
-  font-size: 0.9rem;
+  margin: 0 0 1rem;
+  font-size: 0.85rem;
+  line-height: 1.5;
 }
 
 .related-playlists {
-  margin: 0.75rem 0;
+  margin: 1rem 0 0 0;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
 }
 
 .related-playlists-label {
-  margin: 0 0 0.35rem;
+  margin: 0 0 0.5rem;
   color: var(--primary-green);
-  font-size: 0.9rem;
+  font-size: 0.8rem;
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -319,11 +335,11 @@ h2 {
 .related-playlists-list {
   margin: 0;
   padding-left: 1.1rem;
-  font-size: 0.9rem;
+  font-size: 0.85rem;
 }
 
 .related-playlists-list li {
-  margin: 0.25rem 0;
+  margin: 0.35rem 0;
   color: var(--ink-soft);
 }
 
@@ -446,12 +462,7 @@ a:hover {
 }
 
 @media (min-width: 1200px) {
-  .video-card {
-    display: grid;
-    grid-template-columns: 1fr 1.3fr;
-  }
-
-  .video-card .embed-wrap {
-    order: -1;
+  .video-grid {
+    grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
   }
 }
