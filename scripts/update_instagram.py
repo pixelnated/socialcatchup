@@ -246,12 +246,22 @@ def main() -> None:
         "posts": posts,
     }
     page = render_instagram_html(payload)
-    videos = read_json(root / "data" / "youtube_latest.json")
-    playlists = read_json(root / "data" / "youtube_playlists_latest.json")
+    
+    # Load YouTube data for index, with safe fallbacks if files are missing
+    try:
+        videos = read_json(root / "data" / "youtube_latest.json")
+    except (FileNotFoundError, json.JSONDecodeError):
+        videos = {"fetched_at_utc": None, "fetched_at_iso": None, "videos": []}
+    
+    try:
+        playlists = read_json(root / "data" / "youtube_playlists_latest.json")
+    except (FileNotFoundError, json.JSONDecodeError):
+        playlists = {"fetched_at_utc": None, "fetched_at_iso": None, "playlists": []}
+    
     index = render_index_html(
         videos.get("fetched_at_utc"), videos.get("fetched_at_iso"),
         playlists.get("fetched_at_utc"), playlists.get("fetched_at_iso"),
-        len(videos["videos"]), len(playlists["playlists"]),
+        len(videos.get("videos", [])), len(playlists.get("playlists", [])),
         payload["fetched_at_utc"], payload["fetched_at_iso"], len(posts),
         **bluesky_index_metadata(root / "data" / "bluesky_latest.json"),
     )
