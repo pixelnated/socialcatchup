@@ -14,10 +14,28 @@
   ],
   "retention_days": 180,
   "max_results": 500,
-  "fetched_at_utc": "2026-12-28 18:33 UTC",
-  "fetched_at_iso": "2026-12-28T18:33:08Z",
+  "fetched_at_utc": "2026-12-28 19:07 UTC",
+  "fetched_at_iso": "2026-12-28T19:07:32Z",
   "result_count": 500,
   "posts": [
+    {
+      "uri": "at://did:plc:af6nnu6c35tiqaveseurozle/app.bsky.feed.post/3n5qslmmbr32h",
+      "handle": "kexp-playlist.bsky.social",
+      "text": "The Midday Show with Kennady Quille\nSong: Feel the Pain\nArtist: Dinosaur Jr.\nAlbum: Without a Sound (1994)\nLabel: Sire Records\nTime: 10:48 am",
+      "timestamp": "2026-12-28T18:49:45.206000Z"
+    },
+    {
+      "uri": "at://did:plc:br5ljqijmfbqzssqnihdbbmq/app.bsky.feed.post/3n5qskbyaps2r",
+      "handle": "kexp-feed.nvm2u.com",
+      "text": "\u201cFeel the Pain\u201d Dinosaur Jr. \u2014 Without a Sound (1994)",
+      "timestamp": "2026-12-28T18:49:00.623000Z"
+    },
+    {
+      "uri": "at://did:plc:egnjc5efxt6fqx6nglynha77/app.bsky.feed.post/3n5qs5wdzd22d",
+      "handle": "psychpunk.bsky.social",
+      "text": "Some honorable mentions. So much good music this year",
+      "timestamp": "2026-12-28T18:42:05.794000Z"
+    },
     {
       "uri": "at://did:plc:cx7kbyucscfvbknmwr6lhk4r/app.bsky.feed.post/3n5qplfjr4s2e",
       "handle": "lively.bsky.social",
@@ -2999,24 +3017,6 @@
       "handle": "carlosggrimal.bsky.social",
       "text": "Felicidades #DinosaurJr \ud83c\udf82 \n\n#J.Mascis cumple hoy, 10 de diciembre de 2026, 61 a\u00f1os.\n\nyoutu.be/PBsfuN7kefE?...",
       "timestamp": "2026-12-10T21:14:25.484000Z"
-    },
-    {
-      "uri": "at://did:plc:34w6p2nygxpqkiqbkrnq56ip/app.bsky.feed.post/3n4ds5ujscs2m",
-      "handle": "double.jplays.au",
-      "text": "#NowPlaying\n\ud83d\udd57 8:11 am\n\n\ud83c\udfb5 Tiny\n\ud83e\uddd1\u200d\ud83c\udfa4 Dinosaur Jr.\n\ud83d\udcbf Give A Glimpse Of What Yer Not\n\n\ud83c\udfa7 Apple Music / YouTube Music\n\n\ud83d\udcdd Lyrics",
-      "timestamp": "2026-12-10T21:11:32Z"
-    },
-    {
-      "uri": "at://did:plc:jmvixb63l2aixziy6oybtawo/app.bsky.feed.post/3n4dqyrgewk2i",
-      "handle": "babrahamse.bsky.social",
-      "text": "hard to imagine Pavement happening without Dinosaur Jr happening first",
-      "timestamp": "2026-12-10T20:51:30.904000Z"
-    },
-    {
-      "uri": "at://did:plc:kze5u7as7ajsjogngdadwvjw/app.bsky.feed.post/3n4dql7lvoc22",
-      "handle": "teenagephlebotomy.bsky.social",
-      "text": "The J. Mascis line, \u201cI got no advice \u2018bout anything, just fuck it up yourself\u201d has long been how I operate.",
-      "timestamp": "2026-12-10T20:43:56.004000Z"
     }
   ]
 }
