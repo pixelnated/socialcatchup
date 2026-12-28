@@ -2,15 +2,31 @@
 
 Social Catchup is a Python-powered, static-site project that collects the latest social posts for keyword queries and publishes them to GitHub Pages.
 
-The implemented platforms are YouTube and Instagram.
+The implemented platforms are YouTube, Instagram, and Bluesky.
+
+## What It Does (Bluesky)
+
+- Searches public posts for the phrases in `config/searches.json`, newest first, and displays posts with Bluesky embeds where available.
+- Deduplicates posts by AT URI and keeps posts from the last 30 days, up to 3,000, in `data/bluesky_latest.json`. The limits and queries are configurable.
+- Runs every 3 hours when enabled. A failed search leaves the previous archive unchanged. Search results are not guaranteed to include every matching post; embeds may be unavailable.
+- Archives and generated pages are public and committed to Git. Older versions can remain in Git history even after pruning or removal; review Bluesky's terms and deletion obligations.
+
+### Bluesky setup
+
+1. In Bluesky, create an **app password** under Settings > Privacy and security > App passwords. Do not use your main account password.
+2. Add GitHub Actions repository secrets `BLUESKY_HANDLE` (your Bluesky handle) and `BLUESKY_APP_PASSWORD`. For local use, put them in the ignored `.env` file.
+3. Configure `bluesky.queries` in `config/searches.json`. Each string is a separate search; phrases can be enclosed in escaped double quotes.
+4. Set the repository Actions variable `BLUESKY_ENABLED` to `true`. Run the Bluesky workflow manually or wait for its three-hour schedule.
+
+Run locally with `python scripts/update_bluesky.py`. The first run searches within the configured retention window. Later runs overlap the previous fetch by a day, deduplicate against the archive, and search the full window again if queries or retention change. Credentials are not written to the generated files.
 
 ## What It Does (Instagram)
 
 - Uses Meta's Instagram Hashtag Search API to find recent public posts for the hashtags in `config/searches.json`.
 - Merges results into `data/instagram_latest.json`, deduplicates by post ID, and sorts newest first.
-- Keeps posts published within the last 30 days, up to 3,000 posts; these limits are configurable.
+- Keeps posts published within the configured retention window (currently 90 days), up to 3,000 posts; these limits are configurable.
 - Generates `docs/instagram.html` with embeds, captions, and links to Instagram.
-- Runs every 12 hours when explicitly enabled, and preserves the existing archive if any hashtag fetch fails.
+- Runs every 3 hours when explicitly enabled, and preserves the existing archive if any hashtag fetch fails.
 
 Instagram's recent-media endpoint only returns posts published within the preceding 24 hours, excludes Stories and promoted posts, and may not return every matching post. Long outages can leave gaps. It does not search arbitrary `@mentions` or return post usernames. Embeds can become unavailable if a post is removed or its owner disables embedding.
 
@@ -48,6 +64,7 @@ The default query is configured in [config/searches.json](config/searches.json):
 
 - [scripts/update_youtube.py](scripts/update_youtube.py): Fetches YouTube API results and builds static HTML pages.
 - [scripts/update_instagram.py](scripts/update_instagram.py): Fetches Instagram hashtag posts and maintains the archive and page.
+- [scripts/update_bluesky.py](scripts/update_bluesky.py): Fetches Bluesky search results and maintains the archive and page.
 - [config/searches.json](config/searches.json): Query and max-results configuration.
 - [data/youtube_latest.json](data/youtube_latest.json): Most recent normalized fetch output.
 - [data/youtube_playlists_latest.json](data/youtube_playlists_latest.json): Most recent playlist fetch output.
@@ -55,9 +72,11 @@ The default query is configured in [config/searches.json](config/searches.json):
 - [docs/youtube.html](docs/youtube.html): YouTube results page.
 - [docs/playlists.html](docs/playlists.html): YouTube playlist results page.
 - [docs/instagram.html](docs/instagram.html): Instagram archive page.
+- [docs/bluesky.html](docs/bluesky.html): Bluesky archive page.
 - [docs/privacy.html](docs/privacy.html): Site privacy policy; review it whenever data practices change.
-- [.github/workflows/update-youtube.yml](.github/workflows/update-youtube.yml): Scheduled workflow (every 12 hours) and manual run support.
-- [.github/workflows/update-instagram.yml](.github/workflows/update-instagram.yml): Opt-in Instagram workflow (every 12 hours) and manual run support.
+- [.github/workflows/update-youtube.yml](.github/workflows/update-youtube.yml): Scheduled workflow (every 3 hours) and manual run support.
+- [.github/workflows/update-instagram.yml](.github/workflows/update-instagram.yml): Opt-in Instagram workflow (every 3 hours) and manual run support.
+- [.github/workflows/update-bluesky.yml](.github/workflows/update-bluesky.yml): Opt-in Bluesky workflow (every 3 hours) and manual run support.
 
 ## Setup
 
@@ -116,9 +135,9 @@ This updates:
 
 ## Scheduling
 
-The workflow is configured to run every 12 hours and on manual dispatch.
+All three workflows are configured to run every 3 hours and on manual dispatch. Instagram and Bluesky are scheduled 15 and 30 minutes after YouTube; GitHub may delay scheduled runs. Instagram and Bluesky remain conditional on their respective enable variables.
 
-To change frequency, edit the cron expression in [update-youtube.yml](.github/workflows/update-youtube.yml#L6).
+To change frequency, edit the cron expressions in [update-youtube.yml](.github/workflows/update-youtube.yml#L6) and [update-instagram.yml](.github/workflows/update-instagram.yml#L6). More frequent runs use more API quota; each page of YouTube search results counts as a separate search request. With the default 300 videos and 300 playlists, eight daily runs can use about 96 search requests before retries or extra pages, close to the [default 100-search daily limit](https://developers.google.com/youtube/data/determine_quota_cost).
 
 ## Extending to Other Platforms
 
@@ -131,7 +150,6 @@ Next platforms you mentioned (future work):
 - Facebook public posts
 - X
 - Threads
-- Bluesky
 
 A typical extension pattern is:
 

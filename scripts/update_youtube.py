@@ -14,7 +14,7 @@ import json
 import logging
 import os
 from dataclasses import dataclass
-from datetime import UTC, datetime
+from datetime import UTC, datetime, timedelta
 from html import escape
 import re
 from pathlib import Path
@@ -274,6 +274,76 @@ def normalize_playlist_result(item: dict[str, Any], video_count: int | None = No
     )
 
 
+def parse_youtube_timestamp(value: str) -> datetime:
+    """Parse ISO 8601 timestamp from YouTube API."""
+    parsed = datetime.fromisoformat(value.replace("Z", "+00:00"))
+    if parsed.tzinfo is None:
+        raise ValueError("YouTube timestamp must include a timezone")
+    return parsed.astimezone(UTC)
+
+
+def merge_videos(
+    existing: list[dict[str, Any]],
+    incoming: list[VideoResult],
+    now: datetime,
+    retention_days: int,
+    max_results: int,
+) -> list[dict[str, Any]]:
+    """Merge existing video archive with new videos, maintaining retention window and deduplication."""
+    cutoff = now - timedelta(days=retention_days)
+    merged: dict[str, dict[str, Any]] = {}
+
+    # Deserialize existing videos
+    for video in existing:
+        video_id = video.get("video_id")
+        if video_id:
+            merged[video_id] = video
+
+    # Add incoming videos, keeping existing metadata if already present
+    for video in incoming:
+        video_id = video.video_id
+        if video_id not in merged:
+            merged[video_id] = video.__dict__
+
+    # Filter by retention window and sort
+    retained = [
+        video for video in merged.values()
+        if cutoff <= parse_youtube_timestamp(video["published_at"]) <= now
+    ]
+    return sorted(retained, key=lambda v: (parse_youtube_timestamp(v["published_at"]), v["video_id"]), reverse=True)[:max_results]
+
+
+def merge_playlists(
+    existing: list[dict[str, Any]],
+    incoming: list[PlaylistResult],
+    now: datetime,
+    retention_days: int,
+    max_results: int,
+) -> list[dict[str, Any]]:
+    """Merge existing playlist archive with new playlists, maintaining retention window and deduplication."""
+    cutoff = now - timedelta(days=retention_days)
+    merged: dict[str, dict[str, Any]] = {}
+
+    # Deserialize existing playlists
+    for playlist in existing:
+        playlist_id = playlist.get("playlist_id")
+        if playlist_id:
+            merged[playlist_id] = playlist
+
+    # Add incoming playlists, keeping existing metadata if already present
+    for playlist in incoming:
+        playlist_id = playlist.playlist_id
+        if playlist_id not in merged:
+            merged[playlist_id] = playlist.__dict__
+
+    # Filter by retention window and sort
+    retained = [
+        playlist for playlist in merged.values()
+        if cutoff <= parse_youtube_timestamp(playlist["published_at"]) <= now
+    ]
+    return sorted(retained, key=lambda p: (parse_youtube_timestamp(p["published_at"]), p["playlist_id"]), reverse=True)[:max_results]
+
+
 def fetch_playlist_video_counts(api_key: str, playlist_ids: list[str]) -> dict[str, int]:
     """Fetch per-playlist video counts using batched playlist details calls."""
 
@@ -475,6 +545,19 @@ def instagram_index_metadata(path: Path) -> dict[str, Any]:
     }
 
 
+def bluesky_index_metadata(path: Path) -> dict[str, Any]:
+    """Read the Bluesky archive's metadata for the shared landing page."""
+
+    if not path.exists():
+        return {}
+    payload = read_json(path)
+    return {
+        "bluesky_fetch_utc": payload["fetched_at_utc"],
+        "bluesky_fetch_iso": payload["fetched_at_iso"],
+        "bluesky_count": len(payload["posts"]),
+    }
+
+
 def render_index_html(
     videos_fetch_utc: str | None,
     videos_fetch_iso: str | None,
@@ -485,6 +568,9 @@ def render_index_html(
     instagram_fetch_utc: str | None = None,
     instagram_fetch_iso: str | None = None,
     instagram_count: int = 0,
+    bluesky_fetch_utc: str | None = None,
+    bluesky_fetch_iso: str | None = None,
+    bluesky_count: int = 0,
 ) -> str:
     """Render the landing page with per-platform freshness metadata."""
 
@@ -509,7 +595,7 @@ def render_index_html(
     <header class=\"hero\">
       <p class=\"eyebrow\">socialcatchup</p>
       <h1>Latest Posts Across Platforms</h1>
-      <p class=\"lede\">Catch up on the latest YouTube and Instagram posts.</p>
+      <p class=\"lede\">Catch up on the latest YouTube, Instagram, and Bluesky posts.</p>
             <p class="meta">Each card shows its own latest successful fetch time.</p>
     </header>
 
@@ -528,6 +614,11 @@ def render_index_html(
         <h2>Instagram</h2>
         <p>Recent public posts matching your configured hashtags, newest first.</p>
         <p class="card-meta">Latest fetch: <span class="js-time" data-time-iso="{escape(instagram_fetch_iso or '')}">{escape(instagram_fetch_utc or 'No successful run yet')}</span> | Results: {instagram_count}</p>
+      </a>
+      <a class=\"card\" href=\"bluesky.html\">
+        <h2>Bluesky</h2>
+        <p>Recent public posts matching your configured searches, newest first.</p>
+        <p class="card-meta">Latest fetch: <span class="js-time" data-time-iso="{escape(bluesky_fetch_iso or '')}">{escape(bluesky_fetch_utc or 'No successful run yet')}</span> | Results: {bluesky_count}</p>
       </a>
     </section>
     <footer><p><a href="privacy.html">Privacy Policy</a></p></footer>
@@ -980,7 +1071,9 @@ def main() -> int:
     load_env_file(root / ".env")
     config_path = root / "config" / "searches.json"
     videos_data_path = root / "data" / "youtube_latest.json"
+    videos_archive_path = root / "data" / "youtube_archive.json"
     playlists_data_path = root / "data" / "youtube_playlists_latest.json"
+    playlists_archive_path = root / "data" / "youtube_playlists_archive.json"
     docs_dir = root / "docs"
 
     LOGGER.info("Starting YouTube sync")
@@ -997,24 +1090,33 @@ def main() -> int:
 
     query = str(youtube_cfg.get("query", "")).strip()
     max_results = int(youtube_cfg.get("max_results", 100))
+    retention_days = int(youtube_cfg.get("retention_days", 365))
     playlists_query = str(playlists_cfg.get("query", query)).strip()
     playlists_max_results = int(playlists_cfg.get("max_results", 50))
+    playlists_retention_days = int(playlists_cfg.get("retention_days", 365))
 
     if not query:
         raise SystemExit("YouTube query is empty in config/searches.json.")
     if max_results < 1:
         raise SystemExit("youtube.max_results must be at least 1.")
+    if retention_days < 1:
+        raise SystemExit("youtube.retention_days must be at least 1.")
     if not playlists_query:
         raise SystemExit("YouTube playlists query is empty in config/searches.json.")
     if playlists_max_results < 1:
         raise SystemExit("youtube_playlists.max_results must be at least 1.")
+    if playlists_retention_days < 1:
+        raise SystemExit("youtube_playlists.retention_days must be at least 1.")
 
     fetched_at_now = datetime.now(UTC)
     fetched_at_utc = fetched_at_now.strftime("%Y-%m-%d %H:%M UTC")
     fetched_at_iso = fetched_at_now.replace(microsecond=0).isoformat().replace("+00:00", "Z")
     LOGGER.info("Requested video query: %s", query)
     LOGGER.info("Requested playlist query: %s", playlists_query)
-    LOGGER.info("Target counts -> videos=%s playlists=%s", max_results, playlists_max_results)
+    LOGGER.info("Target counts -> videos=%s (retention %s days) playlists=%s (retention %s days)", 
+                max_results, retention_days, playlists_max_results, playlists_retention_days)
+    
+    # Fetch new results
     videos = fetch_latest_videos(api_key=api_key, query=query, target_count=max_results)
     playlists = fetch_latest_playlists(
         api_key=api_key,
@@ -1022,51 +1124,113 @@ def main() -> int:
         target_count=playlists_max_results,
     )
 
+    # Load existing archive
+    existing_videos = read_json(videos_archive_path)["videos"] if videos_archive_path.exists() else []
+    existing_playlists = read_json(playlists_archive_path)["playlists"] if playlists_archive_path.exists() else []
+
+    # Merge with archive to build full history
+    merged_videos_dicts = merge_videos(existing_videos, videos, fetched_at_now, retention_days, max_results)
+    merged_playlists_dicts = merge_playlists(existing_playlists, playlists, fetched_at_now, playlists_retention_days, playlists_max_results)
+
+    # Reconstruct VideoResult/PlaylistResult objects from merged dicts for rendering
+    merged_videos_objs: list[VideoResult] = []
+    for v in merged_videos_dicts:
+        merged_videos_objs.append(VideoResult(
+            video_id=v["video_id"],
+            title=v["title"],
+            description=v["description"],
+            published_at=v["published_at"],
+            channel_title=v["channel_title"],
+            channel_id=v["channel_id"],
+            thumbnail_url=v["thumbnail_url"],
+        ))
+
+    merged_playlists_objs: list[PlaylistResult] = []
+    for p in merged_playlists_dicts:
+        merged_playlists_objs.append(PlaylistResult(
+            playlist_id=p["playlist_id"],
+            title=p["title"],
+            description=p["description"],
+            published_at=p["published_at"],
+            channel_title=p["channel_title"],
+            channel_id=p["channel_id"],
+            thumbnail_url=p["thumbnail_url"],
+            video_count=p.get("video_count"),
+        ))
+
+    # Write archives (full history within retention window)
+    videos_archive_payload = {
+        "platform": "youtube",
+        "query": query,
+        "retention_days": retention_days,
+        "max_results": max_results,
+        "fetched_at_utc": fetched_at_utc,
+        "fetched_at_iso": fetched_at_iso,
+        "total_archived": len(merged_videos_dicts),
+        "videos": merged_videos_dicts,
+    }
+    playlists_archive_payload = {
+        "platform": "youtube_playlists",
+        "query": playlists_query,
+        "retention_days": playlists_retention_days,
+        "max_results": playlists_max_results,
+        "fetched_at_utc": fetched_at_utc,
+        "fetched_at_iso": fetched_at_iso,
+        "total_archived": len(merged_playlists_dicts),
+        "playlists": merged_playlists_dicts,
+    }
+
+    # Write latest (for display, using merged archive for comprehensive history)
     videos_payload = {
         "platform": "youtube",
         "query": query,
         "max_results": max_results,
+        "retention_days": retention_days,
         "fetched_at_utc": fetched_at_utc,
         "fetched_at_iso": fetched_at_iso,
-        "result_count": len(videos),
-        "videos": [video.__dict__ for video in videos],
+        "result_count": len(merged_videos_objs),
+        "videos": [video.__dict__ for video in merged_videos_objs],
     }
     playlists_payload = {
         "platform": "youtube_playlists",
         "query": playlists_query,
         "max_results": playlists_max_results,
+        "retention_days": playlists_retention_days,
         "fetched_at_utc": fetched_at_utc,
         "fetched_at_iso": fetched_at_iso,
-        "result_count": len(playlists),
-        "playlists": [playlist.__dict__ for playlist in playlists],
+        "result_count": len(merged_playlists_objs),
+        "playlists": [playlist.__dict__ for playlist in merged_playlists_objs],
     }
 
+    write_json(videos_archive_path, videos_archive_payload)
+    write_json(playlists_archive_path, playlists_archive_payload)
     write_json(videos_data_path, videos_payload)
     write_json(playlists_data_path, playlists_payload)
     ensure_static_files(docs_dir)
-    LOGGER.info("Wrote JSON payloads")
+    LOGGER.info("Wrote JSON payloads and archives")
 
     index_html = render_index_html(
         videos_fetch_utc=videos_payload.get("fetched_at_utc"),
         videos_fetch_iso=videos_payload.get("fetched_at_iso"),
         playlists_fetch_utc=playlists_payload.get("fetched_at_utc"),
         playlists_fetch_iso=playlists_payload.get("fetched_at_iso"),
-        videos_count=len(videos),
-        playlists_count=len(playlists),
+        videos_count=len(merged_videos_objs),
+        playlists_count=len(merged_playlists_objs),
         **instagram_index_metadata(root / "data" / "instagram_latest.json"),
+        **bluesky_index_metadata(root / "data" / "bluesky_latest.json"),
     )
     youtube_html = render_youtube_html(
         query=query,
         fetched_at_utc=fetched_at_utc,
         fetched_at_iso=fetched_at_iso,
-        videos=videos,
-        playlists=playlists,
+        videos=merged_videos_objs,
+        playlists=merged_playlists_objs,
     )
     playlists_html = render_playlists_html(
         query=playlists_query,
         fetched_at_utc=fetched_at_utc,
         fetched_at_iso=fetched_at_iso,
-        playlists=playlists,
+        playlists=merged_playlists_objs,
     )
 
     (docs_dir / "index.html").write_text(index_html, encoding="utf-8")

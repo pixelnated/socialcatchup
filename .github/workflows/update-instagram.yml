@@ -3,7 +3,7 @@ name: Update Instagram Results
 on:
   workflow_dispatch:
   schedule:
-    - cron: "15 */12 * * *"
+    - cron: "15 */3 * * *"
 
 permissions:
   contents: write

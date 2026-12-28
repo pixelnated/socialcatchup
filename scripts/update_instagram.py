@@ -16,6 +16,7 @@ from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 from urllib.request import Request, urlopen
 
 from update_youtube import (
+    bluesky_index_metadata,
     configure_logging,
     format_timestamp,
     load_env_file,
@@ -253,6 +254,7 @@ def main() -> None:
         playlists.get("fetched_at_utc"), playlists.get("fetched_at_iso"),
         len(videos["videos"]), len(playlists["playlists"]),
         payload["fetched_at_utc"], payload["fetched_at_iso"], len(posts),
+        **bluesky_index_metadata(root / "data" / "bluesky_latest.json"),
     )
     write_json(archive_path, payload)
     (root / "docs" / "instagram.html").write_text(page, encoding="utf-8")
