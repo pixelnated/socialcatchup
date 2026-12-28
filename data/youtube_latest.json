@@ -1,12 +1,21 @@
 {
   "platform": "youtube",
   "query": "\"dinosaur jr\" OR mascis OR \"j mascis\" OR \"jmascis\" OR sebadoh OR \"lou Barlow\" OR \"dinosaurjr\"",
-  "max_results": 300,
+  "max_results": 500,
   "retention_days": 365,
-  "fetched_at_utc": "2026-12-28 15:56 UTC",
-  "fetched_at_iso": "2026-12-28T15:56:20Z",
-  "result_count": 119,
+  "fetched_at_utc": "2026-12-28 18:06 UTC",
+  "fetched_at_iso": "2026-12-28T18:06:42Z",
+  "result_count": 120,
   "videos": [
+    {
+      "video_id": "qQs1MXUIa9k",
+      "title": "always hold my breath when we drive through tunnels #dinosaurjr #thenational #bigthief #newmusic #uk",
+      "description": "",
+      "published_at": "2026-12-28T17:05:07Z",
+      "channel_title": "Yaz Le\u00f3n",
+      "channel_id": "UCJvUf9xoD143T4034mGTVkw",
+      "thumbnail_url": "https://i.ytimg.com/vi/qQs1MXUIa9k/hqdefault.jpg"
+    },
     {
       "video_id": "8fbKfbeuFoo",
       "title": "\u30c0\u30a4\u30ca\u30bd\u30fcJr. J\u00b7\u30de\u30af\u30b7\u30b9\u304c\u8a9e\u308b\u30cb\u30eb\u30f4\u30a1\u30fc\u30ca\u3068\u306e\u601d\u3044\u51fa #Dinosaur Jr. #nirvana",
@@ -231,15 +240,6 @@
       "channel_title": "Sonic Acrylic",
       "channel_id": "UCwwk1oiRuKOWE6rgidXs3-g",
       "thumbnail_url": "https://i.ytimg.com/vi/Ysu6n9-V6JU/hqdefault.jpg"
-    },
-    {
-      "video_id": "KnR8qDOYGkk",
-      "title": "driving #musicshorts #dinosaurjr #texas #food #cruising",
-      "description": "",
-      "published_at": "2026-12-19T19:11:49Z",
-      "channel_title": "DANERSACROSS",
-      "channel_id": "UCC1MqthccJZJzdmyz56avXQ",
-      "thumbnail_url": "https://i.ytimg.com/vi/KnR8qDOYGkk/hqdefault.jpg"
     },
     {
       "video_id": "uw5gh2IvbT4",
@@ -555,6 +555,15 @@
       "channel_title": "Sebadoh - Topic",
       "channel_id": "UCju-EvozsD8gGa6ggnmwbkg",
       "thumbnail_url": "https://i.ytimg.com/vi/s1GYI27Ht8U/hqdefault.jpg"
+    },
+    {
+      "video_id": "tsjlSda0WLQ",
+      "title": "Prince-S",
+      "description": "Provided to YouTube by Sub Pop Records Prince-S \u00b7 Sebadoh Harmacy \u2117 1996 Sub Pop Records Released on: 2026-11-20 ...",
+      "published_at": "2026-11-19T10:28:38Z",
+      "channel_title": "Sebadoh - Topic",
+      "channel_id": "UCju-EvozsD8gGa6ggnmwbkg",
+      "thumbnail_url": "https://i.ytimg.com/vi/tsjlSda0WLQ/hqdefault.jpg"
     },
     {
       "video_id": "tHKJycIleIg",
