@@ -1,24 +1,24 @@
 {
   "youtube": {
     "query": "\"dinosaur jr\" OR mascis OR \"j mascis\" OR \"jmascis\" OR sebadoh OR \"lou Barlow\" OR \"dinosaurjr\"",
-    "max_results": 300,
+    "max_results": 500,
     "retention_days": 365,
     "archive_name": "youtube"
   },
   "youtube_playlists": {
     "query": "\"dinosaur jr\" OR mascis OR \"j mascis\" OR \"jmascis\" OR sebadoh OR \"lou Barlow\" OR \"dinosaurjr\"",
-    "max_results": 300,
+    "max_results": 500,
     "retention_days": 365,
     "archive_name": "youtube_playlists"
   },
   "instagram": {
     "hashtags": ["jmascis", "dinosaurjr", "mascis", "sebadoh", "loubarlow", "folkimplosion", "dinojr", "jaymascis", "freakscene"],
-    "retention_days": 90,
-    "max_results": 3000
+    "retention_days": 180,
+    "max_results": 500
   },
   "bluesky": {
     "queries": ["\"j mascis\"", "\"dinosaur jr\"", "\"lou barlow\"", "sebadoh", "mascis", "dinosaurjr", "jmascis", "dinosaurjr.com", "freakscene.net", "jmascis.com"],
-    "retention_days": 30,
-    "max_results": 3000
+    "retention_days": 180,
+    "max_results": 500
   }
 }

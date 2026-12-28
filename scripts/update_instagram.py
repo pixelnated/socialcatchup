@@ -165,7 +165,7 @@ def render_instagram_html(payload: dict[str, Any]) -> str:
         cards.append(f"""<article class="video-card">
   <div class="instagram-embed"><iframe src="{permalink}embed/" title="Instagram post" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
   <div class="video-content">
-    <h2><a href="{permalink}" target="_blank" rel="noopener noreferrer">View on Instagram</a></h2>
+    <h2><a href="{permalink}" target="_blank" rel="noopener noreferrer"><i class="fas fa-external-link-alt"></i> View on Instagram</a></h2>
     <p class="video-meta"><span class="js-time" data-time-iso="{timestamp}">{escape(format_timestamp(post["timestamp"]))}</span> | {tags}</p>
     <p>{caption}</p>
   </div>
@@ -182,13 +182,14 @@ def render_instagram_html(payload: dict[str, Any]) -> str:
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
   <main class="wrap">
-    <p><a href="index.html">Back to all platforms</a></p>
+    <p><a href="index.html"><i class="fas fa-arrow-left"></i> Back to all platforms</a></p>
     <header class="hero">
-      <p class="eyebrow">Instagram</p>
+      <p class="eyebrow"><i class="fab fa-instagram"></i> Instagram</p>
       <h1>Latest Posts</h1>
       <p class="lede">Public posts matching the configured hashtags, newest first.</p>
       <p class="meta">Latest successful fetch: <span class="js-time" data-time-iso="{escape(fetched)}">{escape(label)}</span> | Total posts: {len(payload["posts"])}</p>

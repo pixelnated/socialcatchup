@@ -588,6 +588,7 @@ def render_index_html(
   <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">
   <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>
   <link href=\"https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600&display=swap\" rel=\"stylesheet\">
+  <link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css\">
   <link rel=\"stylesheet\" href=\"assets/style.css\">
 </head>
 <body>
@@ -601,21 +602,25 @@ def render_index_html(
 
     <section class=\"cards\">
       <a class=\"card\" href=\"youtube.html\">
+        <div class=\"card-icon\"><i class=\"fab fa-youtube\"></i></div>
         <h2>YouTube Videos</h2>
         <p>Newest uploads for your configured keyword query, embedded and sorted newest to oldest.</p>
                 <p class="card-meta">Latest fetch: <span class="js-time" data-time-iso="{videos_fetch_iso_attr}">{escape(videos_fetch_label)}</span> | Results: {videos_count}</p>
       </a>
       <a class=\"card\" href=\"playlists.html\">
+        <div class=\"card-icon\"><i class=\"fas fa-list\"></i></div>
         <h2>YouTube Playlists</h2>
         <p>Newest playlists matching your keyword query, shown with embedded playlist players and descriptions.</p>
                 <p class="card-meta">Latest fetch: <span class="js-time" data-time-iso="{playlists_fetch_iso_attr}">{escape(playlists_fetch_label)}</span> | Results: {playlists_count}</p>
       </a>
       <a class=\"card\" href=\"instagram.html\">
+        <div class=\"card-icon\"><i class=\"fab fa-instagram\"></i></div>
         <h2>Instagram</h2>
         <p>Recent public posts matching your configured hashtags, newest first.</p>
         <p class="card-meta">Latest fetch: <span class="js-time" data-time-iso="{escape(instagram_fetch_iso or '')}">{escape(instagram_fetch_utc or 'No successful run yet')}</span> | Results: {instagram_count}</p>
       </a>
       <a class=\"card\" href=\"bluesky.html\">
+        <div class=\"card-icon\"><i class=\"fas fa-cloud\"></i></div>
         <h2>Bluesky</h2>
         <p>Recent public posts matching your configured searches, newest first.</p>
         <p class="card-meta">Latest fetch: <span class="js-time" data-time-iso="{escape(bluesky_fetch_iso or '')}">{escape(bluesky_fetch_utc or 'No successful run yet')}</span> | Results: {bluesky_count}</p>
@@ -952,13 +957,14 @@ def render_youtube_html(
   <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">
   <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>
   <link href=\"https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600&display=swap\" rel=\"stylesheet\">
+  <link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css\">
   <link rel=\"stylesheet\" href=\"assets/style.css\">
 </head>
 <body>
   <main class=\"wrap\">
-    <p><a href=\"index.html\">Back to all platforms</a></p>
+    <p><a href=\"index.html\"><i class=\"fas fa-arrow-left\"></i> Back to all platforms</a></p>
     <header class=\"hero\">
-      <p class=\"eyebrow\">YouTube</p>
+      <p class=\"eyebrow\"><i class=\"fab fa-youtube\"></i> YouTube</p>
       <h1>Latest Uploads</h1>
             <p class="lede">Query: <a href="{search_url}" target="_blank" rel="noopener noreferrer">{escape(query)}</a></p>
             <p class=\"meta\">Latest successful fetch: <span class=\"js-time\" data-time-iso=\"{escape(fetched_at_iso)}\">{escape(fetched_at_utc)}</span> | Total videos: {len(videos)}</p>
@@ -1033,13 +1039,14 @@ def render_playlists_html(
   <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">
   <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>
   <link href=\"https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600&display=swap\" rel=\"stylesheet\">
+  <link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css\">
   <link rel=\"stylesheet\" href=\"assets/style.css\">
 </head>
 <body>
   <main class=\"wrap\">
-    <p><a href=\"index.html\">Back to all platforms</a></p>
+    <p><a href=\"index.html\"><i class=\"fas fa-arrow-left\"></i> Back to all platforms</a></p>
     <header class=\"hero\">
-      <p class=\"eyebrow\">YouTube Playlists</p>
+      <p class=\"eyebrow\"><i class=\"fas fa-list\"></i> YouTube Playlists</p>
       <h1>Latest Playlists</h1>
             <p class="lede">Query: <a href="{search_url}" target="_blank" rel="noopener noreferrer">{escape(query)}</a></p>
             <p class=\"meta\">Latest successful fetch: <span class=\"js-time\" data-time-iso=\"{escape(fetched_at_iso)}\">{escape(fetched_at_utc)}</span> | Total playlists: {len(playlists)}</p>
