@@ -39,6 +39,20 @@ Archive pruning happens on successful runs. The JSON and generated HTML are comm
 3. Configure hashtags without `#` in `config/searches.json`. Meta limits each professional account to 30 unique hashtags in a rolling seven-day period, including searches by other apps.
 4. After confirming the permitted use and storage requirements, set the repository Actions variable `INSTAGRAM_ENABLED` to `true`. The Instagram workflow runs on schedule and supports manual dispatch; without that variable it is skipped.
 
+#### Instagram Token Renewal
+
+Instagram user access tokens expire every ~60 days. When workflows fail with `HTTP 401, Meta error 190`, the token has expired and needs renewal:
+
+1. Go to https://developers.facebook.com/tools/explorer
+2. Select your app from the dropdown
+3. Generate a new access token (Graph API Explorer generates short-lived tokens by default)
+4. Click the **i** (info) icon next to the token to extend it to a **long-lived token** (60 days)
+5. Copy the extended token
+6. Update the GitHub repository secret `INSTAGRAM_ACCESS_TOKEN` with the new token
+7. Manually run the Instagram workflow to verify it works, or wait for the next scheduled run
+
+**Important:** Short-lived tokens expire in ~1 hour, so always extend to long-lived before storing in GitHub Actions.
+
 Run locally with `python scripts/update_instagram.py`. It updates the Instagram archive, Instagram page, and shared landing page. Credentials are never written to those files.
 
 ## What It Does (YouTube)
