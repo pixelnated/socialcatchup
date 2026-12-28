@@ -149,7 +149,9 @@ def render_bluesky_html(payload: dict[str, Any]) -> str:
         embed = f"https://embed.bsky.app/embed/{did_path}/app.bsky.feed.post/{rkey_path}"
         timestamp = escape(post["timestamp"])
         cards.append(f"""<article class="video-card">
-  <div class="instagram-embed"><iframe src="{escape(embed)}" title="Bluesky post" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+  <div class="embed-wrap bluesky-embed">
+    <iframe src="{escape(embed)}" title="Bluesky post" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+  </div>
   <div class="video-content">
     <h2><a href="{escape(permalink)}" target="_blank" rel="noopener noreferrer"><i class="fas fa-external-link-alt"></i> @{escape(post["handle"])}</a></h2>
     <p class="video-meta"><span class="js-time" data-time-iso="{timestamp}">{escape(format_timestamp(post["timestamp"]))}</span></p>

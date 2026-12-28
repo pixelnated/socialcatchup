@@ -198,6 +198,13 @@ h2 {
   display: block;
 }
 
+/* Bluesky-specific embed with flexible height */
+.embed-wrap.bluesky-embed {
+  aspect-ratio: auto;
+  min-height: 400px;
+  background: #fff;
+}
+
 /* Instagram-specific container */
 .instagram-embed {
   position: relative;
