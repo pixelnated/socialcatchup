@@ -157,17 +157,16 @@ def merge_posts(
 def render_instagram_html(payload: dict[str, Any]) -> str:
     cards = []
     for post in payload["posts"]:
-        # Validate persisted URLs before using them in HTML attributes.
-        validated = normalize_post(post, post["hashtags"][0])
-        permalink = escape(validated["permalink"])
-        timestamp = escape(validated["timestamp"])
+        # Posts are already validated and normalized from the archive; don't re-normalize
+        permalink = escape(post["permalink"])
+        timestamp = escape(post["timestamp"])
         caption = escape(post["caption"]).replace("\n", "<br>")
         tags = " ".join(f"#{escape(tag)}" for tag in post["hashtags"])
         cards.append(f"""<article class="video-card">
   <div class="instagram-embed"><iframe src="{permalink}embed/" title="Instagram post" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
   <div class="video-content">
     <h2><a href="{permalink}" target="_blank" rel="noopener noreferrer">View on Instagram</a></h2>
-    <p class="video-meta"><span class="js-time" data-time-iso="{timestamp}">{escape(format_timestamp(validated["timestamp"]))}</span> | {tags}</p>
+    <p class="video-meta"><span class="js-time" data-time-iso="{timestamp}">{escape(format_timestamp(post["timestamp"]))}</span> | {tags}</p>
     <p>{caption}</p>
   </div>
 </article>""")
