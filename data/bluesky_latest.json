@@ -14,10 +14,40 @@
   ],
   "retention_days": 180,
   "max_results": 500,
-  "fetched_at_utc": "2026-12-29 00:54 UTC",
-  "fetched_at_iso": "2026-12-29T00:54:53Z",
+  "fetched_at_utc": "2026-12-29 03:43 UTC",
+  "fetched_at_iso": "2026-12-29T03:43:04Z",
   "result_count": 500,
   "posts": [
+    {
+      "uri": "at://did:plc:4jvrgkf65mxh75lws3ckwb2x/app.bsky.feed.post/3n5rnk7cfs22m",
+      "handle": "radiok-playlist.bsky.social",
+      "text": "Song: Almost Ready\nArtist: Dinosaur Jr.\nAlbum: Beyond\nTime: 8:50 PM\nDJ: DJ Stomp Rocket",
+      "timestamp": "2026-12-29T02:52:08.729000Z"
+    },
+    {
+      "uri": "at://did:plc:taa2b65ia4jr4word52gtzrc/app.bsky.feed.post/3n5rkqivixs2c",
+      "handle": "realdeserto.bsky.social",
+      "text": "ouviu o \u00faltimo deles? t\u00e1 muito bom",
+      "timestamp": "2026-12-29T02:01:59.044000Z"
+    },
+    {
+      "uri": "at://did:plc:4jvrgkf65mxh75lws3ckwb2x/app.bsky.feed.post/3n5rkoyidqk2t",
+      "handle": "radiok-playlist.bsky.social",
+      "text": "Song: Crest (Bbc Live Version, John Peel)\nArtist: Sebadoh\nAlbum: Harmacy (30th Anniversary Expanded Edition)\nTime: 8:00 PM\nDJ: DJ Stomp Rocket",
+      "timestamp": "2026-12-29T02:01:08.121000Z"
+    },
+    {
+      "uri": "at://did:plc:toygzef2qti4m7a6fpjfjuff/app.bsky.feed.post/3n5rklle3rk2y",
+      "handle": "papoulasonifera.bsky.social",
+      "text": "Putz j\u00e1 gostei muito de Dinosaur Jr, agora acho sem peso suficiente pra expressar os dem\u00f4nios que moram em mi",
+      "timestamp": "2026-12-29T01:59:13.845000Z"
+    },
+    {
+      "uri": "at://did:plc:srcj6xa42ehnb3dl2lpc7ehs/app.bsky.feed.post/3n5rjfmcsm22j",
+      "handle": "jeffries.mu.social",
+      "text": "Recently revisited their next one (\u201cThe Sebadoh\u201d) \u2013 it\u2019s stronger than I recalled, I def prefer it to Harmacy.",
+      "timestamp": "2026-12-29T01:37:59.785000Z"
+    },
     {
       "uri": "at://did:plc:i267ig2ka5bojc6s4a6iupib/app.bsky.feed.post/3n5rcm7eglk2h",
       "handle": "didi.blog.br",
@@ -2987,36 +3017,6 @@
       "handle": "lif3asmaj.blacksky.app",
       "text": "Will also put Closing Time by Semisonic & Polyethylene by Radiohead on that list. \n\nAnd maybe something by Dinosaur Jr or Fugazi. What songs you ask? Pick one. You can\u2019t miss.",
       "timestamp": "2026-12-11T00:13:31.282000Z"
-    },
-    {
-      "uri": "at://did:plc:3hlni4ia5fow5vrzzcmfd2bx/app.bsky.feed.post/3n4e2fdekek2m",
-      "handle": "gustavgnahler.bsky.social",
-      "text": "Started smoking pot, thought things sounded better slow",
-      "timestamp": "2026-12-10T23:39:36.049000Z"
-    },
-    {
-      "uri": "at://did:plc:3os5koneqswvjz5xkzp52n5v/app.bsky.feed.post/3n4dypigywk2o",
-      "handle": "gojeffgo.com",
-      "text": "Happy birthday to every interviewer's worst nightmare, J Mascis!",
-      "timestamp": "2026-12-10T23:09:29.424000Z"
-    },
-    {
-      "uri": "at://did:plc:a6e73zoc3bvxf6pd7gd3ddqt/app.bsky.feed.post/3n4dyojnygc2d",
-      "handle": "s-w-s-l.bsky.social",
-      "text": "Both great - Harmacy especially (my first taste of Sebadoh). Other than Bakesale, I only have these two, though - really must listen to the earlier stuff...",
-      "timestamp": "2026-12-10T23:08:57.156000Z"
-    },
-    {
-      "uri": "at://did:plc:3hlni4ia5fow5vrzzcmfd2bx/app.bsky.feed.post/3n4dyksud422m",
-      "handle": "gustavgnahler.bsky.social",
-      "text": "Well how about another",
-      "timestamp": "2026-12-10T23:06:52.584000Z"
-    },
-    {
-      "uri": "at://did:plc:4zjsmxdxirm6ixy5w4lrqano/app.bsky.feed.post/3n4dwmppudj2l",
-      "handle": "albumartbot.bsky.social",
-      "text": "Dinosaur Jr. \u2014 Sweep It Into Space (2021)\nhttps://musicbrainz.org/release/f0840dd2-1e81-4ed7-9cc5-f0fd332d3afd",
-      "timestamp": "2026-12-10T22:32:08Z"
     }
   ]
 }
