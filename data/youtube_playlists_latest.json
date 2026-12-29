@@ -3,9 +3,9 @@
   "query": "\"dinosaur jr\" OR mascis OR \"j mascis\" OR \"jmascis\" OR sebadoh OR \"lou Barlow\" OR \"dinosaurjr\"",
   "max_results": 500,
   "retention_days": 365,
-  "fetched_at_utc": "2026-12-28 18:06 UTC",
-  "fetched_at_iso": "2026-12-28T18:06:42Z",
-  "result_count": 114,
+  "fetched_at_utc": "2026-12-29 12:03 UTC",
+  "fetched_at_iso": "2026-12-29T12:03:23Z",
+  "result_count": 113,
   "playlists": [
     {
       "playlist_id": "PLKwtjGKpgZ4I",
@@ -198,16 +198,6 @@
       "video_count": 88
     },
     {
-      "playlist_id": "PLYEdLDhzW-8Q",
-      "title": "j mascis &amp; dinosaur jr at cbgb&#39;s",
-      "description": "",
-      "published_at": "2026-11-27T08:34:15Z",
-      "channel_title": "Darin Donner",
-      "channel_id": "UCEiNSiN0D0PznZaupXjM6xA",
-      "thumbnail_url": "https://i.ytimg.com/vi/FvjvJB69NZM/hqdefault.jpg",
-      "video_count": 12
-    },
-    {
       "playlist_id": "PLBZwkaCUhuvs",
       "title": "j mascis martin and me",
       "description": "",
@@ -395,7 +385,7 @@
       "channel_title": "Christian Stanley",
       "channel_id": "UCVteHLKSR--GkHUSaERHTtA",
       "thumbnail_url": "https://i.ytimg.com/vi/ItkZHJwmeN4/hqdefault.jpg",
-      "video_count": 141
+      "video_count": 140
     },
     {
       "playlist_id": "PLe3upHO7KcoI",
@@ -556,16 +546,6 @@
       "channel_id": "UC7hJJh_rxFQaTESoirlHOeg",
       "thumbnail_url": "https://i.ytimg.com/vi/9lN8we7ErgA/hqdefault.jpg",
       "video_count": 176
-    },
-    {
-      "playlist_id": "PLDdDOaWmFEy0",
-      "title": "Dinosaur Jr. \u2013 There Near [2026]",
-      "description": "Dinosaur Jr. \u2013 There Near \u2117 & \u00a9 2026 Jagjaguwar TRACKLIST: \u2488 Several Got Away \u2489 No Friends \u248a Everything At Once \u248b ...",
-      "published_at": "2026-08-27T21:26:24Z",
-      "channel_title": "Nicko Lambropoulos",
-      "channel_id": "UCk9zPo1zdn3gwkKdcMPcgZA",
-      "thumbnail_url": "https://i.ytimg.com/vi/gEm7cqkV7eU/hqdefault.jpg",
-      "video_count": 14
     },
     {
       "playlist_id": "PLEDMrUmU6jGc",
@@ -1146,6 +1126,16 @@
       "channel_id": "UCAkY0c7jXds3LHnpDd9POgA",
       "thumbnail_url": "https://i.ytimg.com/vi/FLknODB7Fuc/hqdefault.jpg",
       "video_count": 38
+    },
+    {
+      "playlist_id": "PLuy0bmScRXkHNfzfJsPrq1t2JEuTpj5ID",
+      "title": "Dinosaur Jr.",
+      "description": "",
+      "published_at": "2026-01-08T00:33:41Z",
+      "channel_title": "Bridgett De Leon",
+      "channel_id": "UCKuvTMT9OrCx7m5YJcFTqaw",
+      "thumbnail_url": "https://i.ytimg.com/vi/JXkN3nJyWEA/hqdefault.jpg",
+      "video_count": 53
     }
   ]
 }

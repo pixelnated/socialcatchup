@@ -3,10 +3,37 @@
   "query": "\"dinosaur jr\" OR mascis OR \"j mascis\" OR \"jmascis\" OR sebadoh OR \"lou Barlow\" OR \"dinosaurjr\"",
   "max_results": 500,
   "retention_days": 365,
-  "fetched_at_utc": "2026-12-28 18:06 UTC",
-  "fetched_at_iso": "2026-12-28T18:06:42Z",
-  "result_count": 120,
+  "fetched_at_utc": "2026-12-29 12:03 UTC",
+  "fetched_at_iso": "2026-12-29T12:03:23Z",
+  "result_count": 118,
   "videos": [
+    {
+      "video_id": "Q1RW-ZFiwp8",
+      "title": "Pick Me Up- Dinosaur Jr (Drum-Along 42)",
+      "description": "",
+      "published_at": "2026-12-29T08:08:26Z",
+      "channel_title": "Colemans-Drumming",
+      "channel_id": "UCZr9_x_z0UkLt_SNKZMsbJQ",
+      "thumbnail_url": "https://i.ytimg.com/vi/Q1RW-ZFiwp8/hqdefault.jpg"
+    },
+    {
+      "video_id": "6SnjbTHlbA8",
+      "title": "Dinosaur Jr. - The Wagon (BassCover) Zen-on Roje Rickenbacker bass",
+      "description": "Dinosaur Jr. - The Wagon \u30b3\u30fc\u30c9\u30c1\u30a7\u30f3\u30b8\u304c\u6ca2\u5c71\u3042\u3063\u3066\u8033\u30b3\u30d4\u306b\u82e6\u6226\u3057\u305f\u3002 #\u5f3e\u3044\u3066\u307f\u305f #DinosaurJr ...",
+      "published_at": "2026-12-29T02:46:40Z",
+      "channel_title": "\u30db\u30f3\u30c0\u30cd\u30fc\u30b7\u30e7\u30f3(HondaNation)",
+      "channel_id": "UCw_NpR3z3DSvdeBGoPqLMyA",
+      "thumbnail_url": "https://i.ytimg.com/vi/6SnjbTHlbA8/hqdefault.jpg"
+    },
+    {
+      "video_id": "j_c72wN4nLo",
+      "title": "my favourite CDS! #60smusic #pinkfloyd #dinosaurjr #thelibertines",
+      "description": "",
+      "published_at": "2026-12-28T20:45:37Z",
+      "channel_title": "Indiemusic123",
+      "channel_id": "UCkhqKuLSp-AGdRAAjYSgT5Q",
+      "thumbnail_url": "https://i.ytimg.com/vi/j_c72wN4nLo/hqdefault.jpg"
+    },
     {
       "video_id": "qQs1MXUIa9k",
       "title": "always hold my breath when we drive through tunnels #dinosaurjr #thenational #bigthief #newmusic #uk",
@@ -132,42 +159,6 @@
       "channel_title": "dinosaurjnr",
       "channel_id": "UCfo74Lcf9bcQJd2MMq-XBzw",
       "thumbnail_url": "https://i.ytimg.com/vi/XHKzFSPX1K0/hqdefault.jpg"
-    },
-    {
-      "video_id": "eWOJato6t8I",
-      "title": "garrrr Reacts to Dinosaur Jr. - &quot;Sludgefeast&quot;",
-      "description": "Full Video Here: https://www.youtube.com/watch?v=CtmXWIJgaGc Listening and Reacting to Dinosaur Jr. - \"Sludgefeast\" ...",
-      "published_at": "2026-12-26T13:45:02Z",
-      "channel_title": "Alku2ezio",
-      "channel_id": "UCRMlfxX-jesYf01EmLhg-Cg",
-      "thumbnail_url": "https://i.ytimg.com/vi/eWOJato6t8I/hqdefault.jpg"
-    },
-    {
-      "video_id": "cJM3Ab5eZcA",
-      "title": "garrrr Reacts to Dinosaur Jr. - &quot;Raisans&quot;",
-      "description": "Full Video Here: https://www.youtube.com/watch?v=CtmXWIJgaGc Listening and Reacting to Dinosaur Jr. - \"Raisans\" ...",
-      "published_at": "2026-12-26T13:45:02Z",
-      "channel_title": "Alku2ezio",
-      "channel_id": "UCRMlfxX-jesYf01EmLhg-Cg",
-      "thumbnail_url": "https://i.ytimg.com/vi/cJM3Ab5eZcA/hqdefault.jpg"
-    },
-    {
-      "video_id": "o7cK68cyX9k",
-      "title": "\u30ed\u30b4\u306e\u8272\u3060\u3051\u3058\u3083\u306a\u3044\uff1fDINOSAUR Jr.\u300cGREEN MIND\u300d\u306e\u7d2b\u6587\u5b57\u3068\u7dd1\u6587\u5b57\u306e\u9055\u3044",
-      "description": "DINOSAUR Jr.\u306e\u540d\u4f5c\u300cGREEN MIND\u300d\u3002 \u7d2b\u6587\u5b57\u3068\u7dd1\u6587\u5b57\u3067\u306f\u3001\u30ed\u30b4\u306e\u8272\u3060\u3051\u3067\u306a\u304f\u5199\u771f\u306e\u30d7\u30ea\u30f3\u30c8\u306b\u3082\u9055\u3044\u304c\u3042\u308a\u307e\u3059\u3002 \u30d0\u30f3\u30c9 ...",
-      "published_at": "2026-12-26T10:00:13Z",
-      "channel_title": "Luxury&Vintage Kasacolle\u3010\u30ab\u30b5\u30b3\u30ec\u3011\u516c\u5f0f\u30c1\u30e3\u30f3\u30cd\u30eb",
-      "channel_id": "UC4dIZg1TVhgvkfllXfzkMKw",
-      "thumbnail_url": "https://i.ytimg.com/vi/o7cK68cyX9k/hqdefault.jpg"
-    },
-    {
-      "video_id": "ojkMJhGGkQo",
-      "title": "Sebadoh - Psyched to Die - Live from Harmacy (30th Anniversary Expanded Edition)",
-      "description": "Uploaded via PastGigs for Sebadoh \u2014 Harmacy (30th Anniversary Expanded Edition). Song: Psyched to Die - Live.",
-      "published_at": "2026-12-26T08:10:00Z",
-      "channel_title": "Nigel",
-      "channel_id": "UCLh7Hmae6c8hX2bEo_ja89g",
-      "thumbnail_url": "https://i.ytimg.com/vi/ojkMJhGGkQo/hqdefault.jpg"
     },
     {
       "video_id": "2eisVJDg6FQ",
@@ -303,15 +294,6 @@
       "channel_title": "ALTERSTATE",
       "channel_id": "UCsuqfYnWNam__kDe7hcMnOQ",
       "thumbnail_url": "https://i.ytimg.com/vi/3NpxZ5d3lss/hqdefault.jpg"
-    },
-    {
-      "video_id": "c_k0thOHw2E",
-      "title": "Winter by Jesse Malin with J Mascis at Irving Plaza, December 11, 2026",
-      "description": "",
-      "published_at": "2026-12-13T18:43:35Z",
-      "channel_title": "Henry's Rock 'n' Roll Room",
-      "channel_id": "UCrQSZ_c1Ojk2v-M0lJT7Bmg",
-      "thumbnail_url": "https://i.ytimg.com/vi/c_k0thOHw2E/hqdefault.jpg"
     },
     {
       "video_id": "qwU28HouMC0",
@@ -503,6 +485,15 @@
       "thumbnail_url": "https://i.ytimg.com/vi/JrrlK2yXj_Q/hqdefault.jpg"
     },
     {
+      "video_id": "ixLZCcPiSZU",
+      "title": "Green Mind (Live, Maxwell&#39;s, Hoboken, NJ, 17 January 1991)",
+      "description": "Provided to YouTube by Cherry Red Records Green Mind (Live, Maxwell's, Hoboken, NJ, 17 January 1991) \u00b7 Dinosaur Jr.",
+      "published_at": "2026-11-26T10:00:05Z",
+      "channel_title": "Dinosaur Jr - Topic",
+      "channel_id": "UCIhZQ-Z3wMKtMVJ7k9gc-gA",
+      "thumbnail_url": "https://i.ytimg.com/vi/ixLZCcPiSZU/hqdefault.jpg"
+    },
+    {
       "video_id": "ZNqbh9oTvmY",
       "title": "I Interviewed Indie Legend Lou Barlow (Dinosaur Jr. &amp; Sebadoh)",
       "description": "A conversation with Lou Barlow of Dinosaur Jr., Sebadoh, and The Folk Implosion fame about the new 30th anniversary reissue of ...",
@@ -690,15 +681,6 @@
       "channel_title": "Normans Rare Guitars",
       "channel_id": "UCf3r1JdYf6scuGaI0YRkyNg",
       "thumbnail_url": "https://i.ytimg.com/vi/Q1ihv-O-NP8/hqdefault.jpg"
-    },
-    {
-      "video_id": "usw5lpThMeY",
-      "title": "Dinosaur Jr -Fall Tour- Live (10/16/26)",
-      "description": "",
-      "published_at": "2026-10-17T15:19:36Z",
-      "channel_title": "H Dellamorte",
-      "channel_id": "UCukNDmBV273eL3rm5yV_Vxg",
-      "thumbnail_url": "https://i.ytimg.com/vi/usw5lpThMeY/hqdefault.jpg"
     },
     {
       "video_id": "E8HsMHohb6Q",
