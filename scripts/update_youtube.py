@@ -124,6 +124,7 @@ def youtube_search_request(
     max_results: int,
     page_token: str | None,
     result_type: str,
+    published_after: str | None = None,
 ) -> dict[str, Any]:
     """Send one request to YouTube search and return the decoded JSON payload."""
 
@@ -144,12 +145,16 @@ def youtube_search_request(
     if page_token:
         params["pageToken"] = page_token
 
+    if published_after:
+        params["publishedAfter"] = published_after
+
     url = f"{YOUTUBE_SEARCH_ENDPOINT}?{urlencode(params)}"
     LOGGER.debug(
-        "youtube.search request type=%s max_results=%s has_page_token=%s",
+        "youtube.search request type=%s max_results=%s has_page_token=%s published_after=%s",
         result_type,
         max_results,
         bool(page_token),
+        published_after or "none",
     )
 
     try:
@@ -374,8 +379,11 @@ def fetch_playlist_video_counts(api_key: str, playlist_ids: list[str]) -> dict[s
     return counts
 
 
-def fetch_latest_videos(api_key: str, query: str, target_count: int) -> list[VideoResult]:
-    """Fetch up to target_count videos in newest-first order, deduplicated by video ID."""
+def fetch_latest_videos(api_key: str, query: str, target_count: int, published_after: str | None = None) -> list[VideoResult]:
+    """Fetch up to target_count videos in newest-first order, deduplicated by video ID.
+    
+    If published_after is provided (ISO 8601 format), only videos published after that timestamp are returned.
+    """
 
     videos: list[VideoResult] = []
     seen_ids: set[str] = set()
@@ -403,6 +411,7 @@ def fetch_latest_videos(api_key: str, query: str, target_count: int) -> list[Vid
                 max_results=page_size,
                 page_token=page_token,
                 result_type="video",
+                published_after=published_after,
             )
         except RuntimeError:
             if page_token and videos:
@@ -1203,17 +1212,32 @@ def main() -> int:
     LOGGER.info("Target counts -> videos=%s (retention %s days) playlists=%s (retention %s days)", 
                 max_results, retention_days, playlists_max_results, playlists_retention_days)
     
+    # Load existing archive to calculate published_after for caching
+    existing_videos = read_json(videos_archive_path)["videos"] if videos_archive_path.exists() else []
+    existing_playlists = read_json(playlists_archive_path)["playlists"] if playlists_archive_path.exists() else []
+
+    # Calculate published_after based on the newest video in cache
+    published_after = None
+    if existing_videos:
+        # Sort by published_at to find the newest
+        sorted_videos = sorted(existing_videos, key=lambda v: v.get("published_at", ""), reverse=True)
+        newest_published = sorted_videos[0].get("published_at")
+        if newest_published:
+            # Search for videos published strictly after the newest cached video
+            published_after = newest_published
+            LOGGER.info("Caching enabled: searching for videos published after %s", published_after)
+        else:
+            LOGGER.info("Newest cached video has no published_at timestamp; fetching all recent videos")
+    else:
+        LOGGER.info("No cached videos found; fetching all recent videos")
+    
     # Fetch new results
-    videos = fetch_latest_videos(api_key=api_key, query=query, target_count=max_results)
+    videos = fetch_latest_videos(api_key=api_key, query=query, target_count=max_results, published_after=published_after)
     playlists = fetch_latest_playlists(
         api_key=api_key,
         query=playlists_query,
         target_count=playlists_max_results,
     )
-
-    # Load existing archive
-    existing_videos = read_json(videos_archive_path)["videos"] if videos_archive_path.exists() else []
-    existing_playlists = read_json(playlists_archive_path)["playlists"] if playlists_archive_path.exists() else []
 
     # Merge with archive to build full history
     merged_videos_dicts = merge_videos(existing_videos, videos, fetched_at_now, retention_days, max_results)
