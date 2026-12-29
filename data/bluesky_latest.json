@@ -14,10 +14,58 @@
   ],
   "retention_days": 180,
   "max_results": 500,
-  "fetched_at_utc": "2026-12-28 18:33 UTC",
-  "fetched_at_iso": "2026-12-28T18:33:08Z",
+  "fetched_at_utc": "2026-12-29 00:54 UTC",
+  "fetched_at_iso": "2026-12-29T00:54:53Z",
   "result_count": 500,
   "posts": [
+    {
+      "uri": "at://did:plc:i267ig2ka5bojc6s4a6iupib/app.bsky.feed.post/3n5rcm7eglk2h",
+      "handle": "didi.blog.br",
+      "text": "bandas favoritas de autistas\n- sonic youth\n- dinosaur jr",
+      "timestamp": "2026-12-28T23:36:24.891000Z"
+    },
+    {
+      "uri": "at://did:plc:ayprqltgtsnuk5rsdgpk4dpg/app.bsky.feed.post/3n5rbxpkru626",
+      "handle": "nowonfuzzy.bsky.social",
+      "text": "\ud83d\udcbf Yeah We Know\n\ud83c\udfb5 Dinosaur Jr\n\nOn air now, online and on DAB in East London and Essex (presenters wanted). If you like this kind of music then follow @fuzzyradio.co.uk\n\n#NowPlaying #FuzzyRadio\nfuzzyradio.co.uk/listen-live/",
+      "timestamp": "2026-12-28T23:24:55.951000Z"
+    },
+    {
+      "uri": "at://did:plc:l2dm5tve4v56jt7ivfysggkw/app.bsky.feed.post/3n5r6wyxqdk2j",
+      "handle": "modescene.bsky.social",
+      "text": "Something FREAKY is in the works",
+      "timestamp": "2026-12-28T22:30:52.318000Z"
+    },
+    {
+      "uri": "at://did:plc:eezdrz6hcqgae5vygxqxqnxc/app.bsky.feed.post/3n5r4ik2fms2v",
+      "handle": "slippydj.bsky.social",
+      "text": "Hi Richard, my #5albums26 are:\n1 - Radio Free Alice - What\u00b4s In Between\n2 - Yard Act - You\u00b4re Gonna Need A Little Music\n3 - Dinosaur Jr - There Near\n4 - Joe Strummer - The 101\u00b4ers Years\n5 - Fontaines DC - Dopamine Chamber",
+      "timestamp": "2026-12-28T21:46:59.388000Z"
+    },
+    {
+      "uri": "at://did:plc:4jvrgkf65mxh75lws3ckwb2x/app.bsky.feed.post/3n5r2alkwak2m",
+      "handle": "radiok-playlist.bsky.social",
+      "text": "Song: Crest (BBC Live Version, John Peel)\nArtist: Sebadoh\nTime: 3:05 PM\nDJ: Variety Mix",
+      "timestamp": "2026-12-28T21:06:44.951000Z"
+    },
+    {
+      "uri": "at://did:plc:af6nnu6c35tiqaveseurozle/app.bsky.feed.post/3n5qslmmbr32h",
+      "handle": "kexp-playlist.bsky.social",
+      "text": "The Midday Show with Kennady Quille\nSong: Feel the Pain\nArtist: Dinosaur Jr.\nAlbum: Without a Sound (1994)\nLabel: Sire Records\nTime: 10:48 am",
+      "timestamp": "2026-12-28T18:49:45.206000Z"
+    },
+    {
+      "uri": "at://did:plc:br5ljqijmfbqzssqnihdbbmq/app.bsky.feed.post/3n5qskbyaps2r",
+      "handle": "kexp-feed.nvm2u.com",
+      "text": "\u201cFeel the Pain\u201d Dinosaur Jr. \u2014 Without a Sound (1994)",
+      "timestamp": "2026-12-28T18:49:00.623000Z"
+    },
+    {
+      "uri": "at://did:plc:egnjc5efxt6fqx6nglynha77/app.bsky.feed.post/3n5qs5wdzd22d",
+      "handle": "psychpunk.bsky.social",
+      "text": "Some honorable mentions. So much good music this year",
+      "timestamp": "2026-12-28T18:42:05.794000Z"
+    },
     {
       "uri": "at://did:plc:cx7kbyucscfvbknmwr6lhk4r/app.bsky.feed.post/3n5qplfjr4s2e",
       "handle": "lively.bsky.social",
@@ -47,6 +95,12 @@
       "handle": "wizball50.bsky.social",
       "text": "#5albums26\n\nSo excited to share all the new artists I discovered this year!\n\nBoards of Canada\u2014Canada\nBeth Orton\u2014The Ground Above\nDinosaur Jr\u2014There Near\nThe Coral\u2014388\nKim Gordon\u2014Play Me\n\nThanks as always Richard. Miss your album polls on here something terrible. Hope you're having a great chrimbo!",
       "timestamp": "2026-12-28T12:56:47.450000Z"
+    },
+    {
+      "uri": "at://did:plc:yyrxbkhtn2a5bgpgc2bur2t3/app.bsky.feed.post/3n5r42uohp6j2",
+      "handle": "visions.de.web.brid.gy",
+      "text": "",
+      "timestamp": "2026-12-28T12:00:17Z"
     },
     {
       "uri": "at://did:plc:5g3i56pmufyfkquat2zkgtf7/app.bsky.feed.post/3n5pzcabu3s2l",
@@ -2963,60 +3017,6 @@
       "handle": "albumartbot.bsky.social",
       "text": "Dinosaur Jr. \u2014 Sweep It Into Space (2021)\nhttps://musicbrainz.org/release/f0840dd2-1e81-4ed7-9cc5-f0fd332d3afd",
       "timestamp": "2026-12-10T22:32:08Z"
-    },
-    {
-      "uri": "at://did:plc:tv6pcs5vwstpeoh4td35q5l5/app.bsky.feed.post/3n4dvbr2ee72a",
-      "handle": "kdugradio.bsky.social",
-      "text": "\ud83c\udfb5 Now playing on KDUG: Sebadoh - Two Years Two Days\nListen: kdugradio.com",
-      "timestamp": "2026-12-10T22:08:07.403733Z"
-    },
-    {
-      "uri": "at://did:plc:4djfp3b27soxcfkxhirydi6d/app.bsky.feed.post/3n4dtzigz722e",
-      "handle": "standplaatskrk.pl",
-      "text": "\ud83c\udfb5 Now playing: Dinosaur Jr. - Feel the Pain\n\n#standplaatsmusic",
-      "timestamp": "2026-12-10T21:44:33.412283Z"
-    },
-    {
-      "uri": "at://did:plc:fqx46md74csov2hoaspit3o3/app.bsky.feed.post/3n4dtf3ly222y",
-      "handle": "bourgwick.bsky.social",
-      "text": "j's pick landed next to me last night when he tossed it into the crowd.",
-      "timestamp": "2026-12-10T21:34:11.709000Z"
-    },
-    {
-      "uri": "at://did:plc:bjdzihvwjfo6yhulnnh3ao5m/app.bsky.feed.post/3n4dsldqgas2t",
-      "handle": "alexzucker.bsky.social",
-      "text": "One of the evening's highlights; here's the full song: www.youtube.com/watch?v=8G_M...",
-      "timestamp": "2026-12-10T21:19:47.832000Z"
-    },
-    {
-      "uri": "at://did:plc:bjdzihvwjfo6yhulnnh3ao5m/app.bsky.feed.post/3n4dsglytds2w",
-      "handle": "alexzucker.bsky.social",
-      "text": "One more time: www.youtube.com/watch?v=I3eQ...",
-      "timestamp": "2026-12-10T21:17:08.723000Z"
-    },
-    {
-      "uri": "at://did:plc:yfmavhus56xj2tq6qmylyxu4/app.bsky.feed.post/3n4dsbqde4k2t",
-      "handle": "carlosggrimal.bsky.social",
-      "text": "Felicidades #DinosaurJr \ud83c\udf82 \n\n#J.Mascis cumple hoy, 10 de diciembre de 2026, 61 a\u00f1os.\n\nyoutu.be/PBsfuN7kefE?...",
-      "timestamp": "2026-12-10T21:14:25.484000Z"
-    },
-    {
-      "uri": "at://did:plc:34w6p2nygxpqkiqbkrnq56ip/app.bsky.feed.post/3n4ds5ujscs2m",
-      "handle": "double.jplays.au",
-      "text": "#NowPlaying\n\ud83d\udd57 8:11 am\n\n\ud83c\udfb5 Tiny\n\ud83e\uddd1\u200d\ud83c\udfa4 Dinosaur Jr.\n\ud83d\udcbf Give A Glimpse Of What Yer Not\n\n\ud83c\udfa7 Apple Music / YouTube Music\n\n\ud83d\udcdd Lyrics",
-      "timestamp": "2026-12-10T21:11:32Z"
-    },
-    {
-      "uri": "at://did:plc:jmvixb63l2aixziy6oybtawo/app.bsky.feed.post/3n4dqyrgewk2i",
-      "handle": "babrahamse.bsky.social",
-      "text": "hard to imagine Pavement happening without Dinosaur Jr happening first",
-      "timestamp": "2026-12-10T20:51:30.904000Z"
-    },
-    {
-      "uri": "at://did:plc:kze5u7as7ajsjogngdadwvjw/app.bsky.feed.post/3n4dql7lvoc22",
-      "handle": "teenagephlebotomy.bsky.social",
-      "text": "The J. Mascis line, \u201cI got no advice \u2018bout anything, just fuck it up yourself\u201d has long been how I operate.",
-      "timestamp": "2026-12-10T20:43:56.004000Z"
     }
   ]
 }
