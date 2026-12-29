@@ -14,10 +14,46 @@
   ],
   "retention_days": 180,
   "max_results": 500,
-  "fetched_at_utc": "2026-12-29 03:43 UTC",
-  "fetched_at_iso": "2026-12-29T03:43:04Z",
+  "fetched_at_utc": "2026-12-29 06:40 UTC",
+  "fetched_at_iso": "2026-12-29T06:40:53Z",
   "result_count": 500,
   "posts": [
+    {
+      "uri": "at://did:plc:3cqgwkhdk4rekeaelyunj2zb/app.bsky.feed.post/3n5rxvuvk5s2a",
+      "handle": "ofertasmusicales.bsky.social",
+      "text": "t.me/ofertasMusic...",
+      "timestamp": "2026-12-29T05:57:38.044000Z"
+    },
+    {
+      "uri": "at://did:plc:4g4ywsjrojbwohg7sc2bmynk/app.bsky.feed.post/3n5rxgme6v62l",
+      "handle": "chirp-playlist.bsky.social",
+      "text": "Song: Gone Off\nArtist: Dinosaur Jr.\nAlbum: There Near (2026)\nLabel: Jagjaguwar\nTime: 11:48 PM\nDJ: Matt Barr \u2014 https://chirpradio.org/djs/matt-barr",
+      "timestamp": "2026-12-29T05:49:05.579000Z"
+    },
+    {
+      "uri": "at://did:plc:f5lg7tgaai4tqng73wxmautr/app.bsky.feed.post/3n5rw5quekk2b",
+      "handle": "donnygallagher.bsky.social",
+      "text": "Emma Ruth Rundle - These Killing Times\nCourtney Barnett - Creature of Habit\nDinosaur Jr - There Near\nThe Tubs - Hard Life\nFrances Murray - Dreamer\nSuitor - Saw You Out with the Weeds\nProtomartyr - Hotel Usona\nFucked Up - Grass Can Move Stones Part 3: Year of the Rooster",
+      "timestamp": "2026-12-29T05:26:14.743000Z"
+    },
+    {
+      "uri": "at://did:plc:duq63aydlz35vrdymnrsruvo/app.bsky.feed.post/3n5ru5isn5c2s",
+      "handle": "oujt.bsky.social",
+      "text": "m.youtube.com/watch?v=iObE...",
+      "timestamp": "2026-12-29T04:50:18.834000Z"
+    },
+    {
+      "uri": "at://did:plc:geqs5frqtxey3jdimn2736bv/app.bsky.feed.post/3n5rs6v2ghk2e",
+      "handle": "markzep.bsky.social",
+      "text": "The grizzled veterans here include Social Distortion and Dinosaur Jr. The new guard include bands like Protomartyr and the Twilight Sad. It\u2019s also great to rock out with all-female bands, like the Linda Lindas and the Last Dinner Party.",
+      "timestamp": "2026-12-29T04:15:17.007000Z"
+    },
+    {
+      "uri": "at://did:plc:adnpggpccrzmp662oieljvx6/app.bsky.feed.post/3n5rqfj6yik2w",
+      "handle": "ricozola.bsky.social",
+      "text": "On a hot afternoon #soundtracktime is starting with an uncut cd from 2016 #teenagefanclub #ryleywalker #delasoul #lydialoveless #hanschew #cassmccombs #dinosaurjr #coolghouls #annameredith",
+      "timestamp": "2026-12-29T03:43:12.700000Z"
+    },
     {
       "uri": "at://did:plc:4jvrgkf65mxh75lws3ckwb2x/app.bsky.feed.post/3n5rnk7cfs22m",
       "handle": "radiok-playlist.bsky.social",
@@ -2981,42 +3017,6 @@
       "handle": "adamdoesit.bsky.social",
       "text": "Nu, it\u2019s dreidel. Sometimes you roll Dinosaur Jr. Sometimes you roll nun.",
       "timestamp": "2026-12-11T01:16:44.877000Z"
-    },
-    {
-      "uri": "at://did:plc:twabu4zhvvrajvsxzkx3isi2/app.bsky.feed.post/3n4e7meyffs2n",
-      "handle": "mister-saturn.bsky.social",
-      "text": "I went thru a lot of albums I bought and hadn't heard yet (a lot from the previous weekend). Turns out I really liked that Interpol album.\nSome sadboy music, new Ween comp, a little King Gizz and Wire...a lot of stuff happening last week.",
-      "timestamp": "2026-12-11T01:13:01.325000Z"
-    },
-    {
-      "uri": "at://did:plc:i2viiospgk4psyc7b2qviku6/app.bsky.feed.post/3n4e7hl34zx2s",
-      "handle": "893thecurrent.bsky.social",
-      "text": "The Current Music with Mac Wilson\nSong: Feel The Pain\nArtist: Dinosaur Jr.\nAlbum: Without a Sound\nTime: 7:08 pm",
-      "timestamp": "2026-12-11T01:10:19.914000Z"
-    },
-    {
-      "uri": "at://did:plc:4g4ywsjrojbwohg7sc2bmynk/app.bsky.feed.post/3n4e5h64knj2j",
-      "handle": "chirp-playlist.bsky.social",
-      "text": "Song: Show Me the Way\nArtist: Dinosaur Jr.\nAlbum: You're Living All Over Me (1987)\nLabel: SST\nTime: 6:33 PM\nDJ: K-Tel \u2014 https://chirpradio.org/djs/k-tel",
-      "timestamp": "2026-12-11T00:34:18.735000Z"
-    },
-    {
-      "uri": "at://did:plc:nn25okt5dda7tqppsx36mdwx/app.bsky.feed.post/3n4e5dq3xuc2q",
-      "handle": "powderedtoastman3.bsky.social",
-      "text": "youtu.be/6R2eNZuIa_k\nHappy Birthday to my favorite guitar player in one of my favorite bands- Dinosaur Jr- playing my favorite track of theirs. Rock on J!",
-      "timestamp": "2026-12-11T00:32:23.515000Z"
-    },
-    {
-      "uri": "at://did:plc:zqi6osoc6dkt42ocewtssazm/app.bsky.feed.post/3n4e573h63k2j",
-      "handle": "willcanoesick.bsky.social",
-      "text": "I wish . . .",
-      "timestamp": "2026-12-11T00:29:47.643000Z"
-    },
-    {
-      "uri": "at://did:plc:rj7sphb3g7r2bbdclow4hdut/app.bsky.feed.post/3n4e4bycunc2q",
-      "handle": "lif3asmaj.blacksky.app",
-      "text": "Will also put Closing Time by Semisonic & Polyethylene by Radiohead on that list. \n\nAnd maybe something by Dinosaur Jr or Fugazi. What songs you ask? Pick one. You can\u2019t miss.",
-      "timestamp": "2026-12-11T00:13:31.282000Z"
     }
   ]
 }
