@@ -14,10 +14,16 @@
   ],
   "retention_days": 180,
   "max_results": 500,
-  "fetched_at_utc": "2026-12-29 09:33 UTC",
-  "fetched_at_iso": "2026-12-29T09:33:06Z",
+  "fetched_at_utc": "2026-12-29 12:35 UTC",
+  "fetched_at_iso": "2026-12-29T12:35:54Z",
   "result_count": 500,
   "posts": [
+    {
+      "uri": "at://did:plc:4g4ywsjrojbwohg7sc2bmynk/app.bsky.feed.post/3n5sgwtexl42t",
+      "handle": "chirp-playlist.bsky.social",
+      "text": "Song: Let It Ride*\nArtist: Dinosaur Jr.\nAlbum: Bug\nLabel: SST\nTime: 4:26 AM\nDJ: NiteOwl",
+      "timestamp": "2026-12-29T10:26:35.981000Z"
+    },
     {
       "uri": "at://did:plc:kbc5nka7dna4fq47zaxmua7b/app.bsky.feed.post/3n5saowztd22m",
       "handle": "fredzc.eurosky.social",
@@ -3011,12 +3017,6 @@
       "handle": "tropicaldandy.bsky.social",
       "text": "22 hours of posts and not one single hbd for j mascis. disgusting. reprehensible.",
       "timestamp": "2026-12-11T02:26:48.941000Z"
-    },
-    {
-      "uri": "at://did:plc:zfxfdcronzhctrko6ik2v2qx/app.bsky.feed.post/3n4ed3cullq2x",
-      "handle": "kyclopsradio.bsky.social",
-      "text": "\ud83c\udf99\ufe0f El Programa de Mediod\u00eda: Dinosaur Jr. and 90s indie rock\n\u30aa\u30f3\u30a8\u30a2: \u00abSeveral Got Away\u00bb / Dinosaur Jr.\n\u518d\u751f\u958b\u59cb 4:26 \ud83d\udc47",
-      "timestamp": "2026-12-11T02:15:04.123000Z"
     }
   ]
 }
