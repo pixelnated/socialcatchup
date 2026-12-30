@@ -14,10 +14,40 @@
   ],
   "retention_days": 180,
   "max_results": 500,
-  "fetched_at_utc": "2026-12-30 18:34 UTC",
-  "fetched_at_iso": "2026-12-30T18:34:16Z",
+  "fetched_at_utc": "2026-12-30 21:33 UTC",
+  "fetched_at_iso": "2026-12-30T21:33:30Z",
   "result_count": 500,
   "posts": [
+    {
+      "uri": "at://did:plc:qzkzovhq7zg2nemh7ty3subk/app.bsky.feed.post/3n5w4ex6uls26",
+      "handle": "mxhollyclara.bsky.social",
+      "text": "J Mascis of Dinosaur Jr.",
+      "timestamp": "2026-12-30T21:28:17.679000Z"
+    },
+    {
+      "uri": "at://did:plc:4jvrgkf65mxh75lws3ckwb2x/app.bsky.feed.post/3n5w4emjoe52n",
+      "handle": "radiok-playlist.bsky.social",
+      "text": "Song: Crest (Bbc Live Version, John Peel)\nArtist: Sebadoh\nAlbum: Harmacy (30th Anniversary Expanded Edition)\nTime: 3:27 PM\nDJ: DJ Birdhouse",
+      "timestamp": "2026-12-30T21:28:06.347000Z"
+    },
+    {
+      "uri": "at://did:plc:4jvrgkf65mxh75lws3ckwb2x/app.bsky.feed.post/3n5w44nhdze2n",
+      "handle": "radiok-playlist.bsky.social",
+      "text": "Song: Gone Off\nArtist: Dinosaur Jr.\nAlbum: There Near\nTime: 3:23 PM\nDJ: DJ Birdhouse",
+      "timestamp": "2026-12-30T21:23:38.884000Z"
+    },
+    {
+      "uri": "at://did:plc:heetoquhinofy2ktirwxdnom/app.bsky.feed.post/3n5w2stt3xk2g",
+      "handle": "derekkinsman.com",
+      "text": "A bunch of my heavy & regular rotation bands released new albums this year that I enjoyed to varying degrees: Gorillaz, sunn O))), Metric, Broken Social Scene, Modest Mouse, MONO, Dinosaur Jr., Bloc Party, and Queens of the Stone Age.",
+      "timestamp": "2026-12-30T21:00:15.833000Z"
+    },
+    {
+      "uri": "at://did:plc:pvi2olkk2zh6x64qyir5bbfg/app.bsky.feed.post/3n5vxjtcm4y2c",
+      "handle": "95nowplaying.bsky.social",
+      "text": "Dinosaur Jr. - Feel The Pain\n95bFM Breakfast with Rosetta\n2026-12-31 09:01 NZDT",
+      "timestamp": "2026-12-30T20:01:26.526604Z"
+    },
     {
       "uri": "at://did:plc:szeoejyrs2rilyog56hvp5a2/app.bsky.feed.post/3n5vrd2rdmc2d",
       "handle": "djvinniev77.bsky.social",
@@ -2987,36 +3017,6 @@
       "handle": "strayopal.bsky.social",
       "text": "on and on \ud83d\ude14\n\nmusic.youtube.com/watch?v=MCF8...",
       "timestamp": "2026-12-12T09:23:17.320000Z"
-    },
-    {
-      "uri": "at://did:plc:jfzs4dz2vvrathmgvybiw6ny/app.bsky.feed.post/3n4h6u5ghi22y",
-      "handle": "deangloster.bsky.social",
-      "text": "Make a band edible...\n\nDepeche a la Mode\nKorn Fritters.\nInsane Clown Saucy\nFood Fighters\nGreen Vegetables Day\nThe (Honey from Bee) Hives\nThe Red Vines\nCoheed and Camembert\nDinosaur Jr. (Don't bother to change the name. Tastes like chicken...)",
-      "timestamp": "2026-12-12T05:37:27.321000Z"
-    },
-    {
-      "uri": "at://did:plc:53sa34wrn7xplm3gmbr3tpdu/app.bsky.feed.post/3n4h6ajcah22e",
-      "handle": "fuzzboxdjs.bsky.social",
-      "text": "Beauty of the Ride (Combination Mix) - Sebadoh",
-      "timestamp": "2026-12-12T05:26:28.676000Z"
-    },
-    {
-      "uri": "at://did:plc:zmo34zfnufiqslwp5nochfph/app.bsky.feed.post/3n4h5tggtbc23",
-      "handle": "ogruddawg.bsky.social",
-      "text": "Make a band edible: \n\nDinosaur Jr. Nuggies",
-      "timestamp": "2026-12-12T05:19:09.473000Z"
-    },
-    {
-      "uri": "at://did:plc:3was7qj4xbjzz3xk3bxwbeal/app.bsky.feed.post/3n4gwkbons22r",
-      "handle": "petelonesome.bsky.social",
-      "text": "So many people can't tell the difference between Don Jr. and Dinosaur Jr. and I've got something to say about that.  But first, here's my clean tone.",
-      "timestamp": "2026-12-12T03:08:46.299000Z"
-    },
-    {
-      "uri": "at://did:plc:rpbimtehcjmboife7adaeq7x/app.bsky.feed.post/3n4gqgdvquc2h",
-      "handle": "jordanfreiman.bsky.social",
-      "text": "going to the two shows on either side of dinosaur jr and la luz has kind of driven me insane tbh",
-      "timestamp": "2026-12-12T01:19:11.966000Z"
     }
   ]
 }
