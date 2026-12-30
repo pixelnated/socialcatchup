@@ -14,10 +14,34 @@
   ],
   "retention_days": 180,
   "max_results": 500,
-  "fetched_at_utc": "2026-12-30 15:33 UTC",
-  "fetched_at_iso": "2026-12-30T15:33:10Z",
+  "fetched_at_utc": "2026-12-30 18:34 UTC",
+  "fetched_at_iso": "2026-12-30T18:34:16Z",
   "result_count": 500,
   "posts": [
+    {
+      "uri": "at://did:plc:szeoejyrs2rilyog56hvp5a2/app.bsky.feed.post/3n5vrd2rdmc2d",
+      "handle": "djvinniev77.bsky.social",
+      "text": "Some cleaning music. Got into Dino Jr. as my first foray into the new world of alternative music after being trapped in hair metal for quite some time. Great listen for today. music.apple.com/ca/album/gre...",
+      "timestamp": "2026-12-30T18:10:23.162000Z"
+    },
+    {
+      "uri": "at://did:plc:qizheav7t5jrojl33msczhrg/app.bsky.feed.post/3n5vqn5ezdi2i",
+      "handle": "djcheshirecat.bsky.social",
+      "text": "Volume 03 Episode\u00a0435\n\nSelections from Pink Floyd, Alabama Shakes, Graveyard, Death Valley Girls, Dinosaur Jr., King Tuff, Gluecifer, Cheeseburger, Crippling Alcoholism feat. Luxury Skin, Dis Fig, Failure, Corrosion of Conformity, Glowsun, Ghost Funk Orchestra, Beastie Boys, Aesop Rock Blockhead,\u2026",
+      "timestamp": "2026-12-30T17:58:07Z"
+    },
+    {
+      "uri": "at://did:plc:4jvrgkf65mxh75lws3ckwb2x/app.bsky.feed.post/3n5vmh36pm52a",
+      "handle": "radiok-playlist.bsky.social",
+      "text": "Song: Little Fury Things\nArtist: Dinosaur Jr.\nAlbum: You're Living All Over Me\nTime: 10:42 AM\nDJ: Variety Mix",
+      "timestamp": "2026-12-30T16:43:08.962000Z"
+    },
+    {
+      "uri": "at://did:plc:ad3gfn4jj5nq73nto3hx4ogt/app.bsky.feed.post/3n5vkxa7wnk2r",
+      "handle": "djpaleodave.bsky.social",
+      "text": "KTDT Scrambled Sunrise #1459\nBest O' 2026 Unranked Pt. III\nAir date: 12.30.2026 | @ktdttucson.bsky.social \n#communityradio #lpfm #tucsonmusic #downtownradiotucson #scrambledsunrise #paleodave #indiepop #indierock #alternativeroc3",
+      "timestamp": "2026-12-30T16:16:23.774000Z"
+    },
     {
       "uri": "at://did:plc:w7memzocjh67whqxqbbhori4/app.bsky.feed.post/3n5vigjo73b2o",
       "handle": "tinnitist.bsky.social",
@@ -2993,30 +3017,6 @@
       "handle": "jordanfreiman.bsky.social",
       "text": "going to the two shows on either side of dinosaur jr and la luz has kind of driven me insane tbh",
       "timestamp": "2026-12-12T01:19:11.966000Z"
-    },
-    {
-      "uri": "at://did:plc:5sgpehyeziwsknora22sq55x/app.bsky.feed.post/3n4gkprsv2k2q",
-      "handle": "mikeofthewest.bsky.social",
-      "text": "7. Dinosaur Jr. - There Near: www.deezer.com/album/996725...",
-      "timestamp": "2026-12-11T23:37:06.090000Z"
-    },
-    {
-      "uri": "at://did:plc:ocnyspos4oke2bnp3m63z2up/app.bsky.feed.post/3n4gjjnjzlg24",
-      "handle": "willcrain2.bsky.social",
-      "text": "COURTNEY BARNETT, \"CREATURE OF HABIT\"/DINOSAUR JR., \"THERE NEAR\"/ROBYN HITCHCOCK, \"THE CONFUSER.\" These three acts don\u2019t really sound anything like each other and they are  from three different generations of so-called alternative rock, but I\u2019m grouping them together ...",
-      "timestamp": "2026-12-11T23:15:46.421000Z"
-    },
-    {
-      "uri": "at://did:plc:aefks4qz3fnaittbikqjfd4t/app.bsky.feed.post/3n4gczbrwbs2q",
-      "handle": "emamooma.bsky.social",
-      "text": "I like Sebadoh a lot.",
-      "timestamp": "2026-12-11T21:19:14.892000Z"
-    },
-    {
-      "uri": "at://did:plc:34426v334rdehfd2rapmaapr/app.bsky.feed.post/3n4gb7cmi5ccw",
-      "handle": "nicks.im",
-      "text": "Nick's Crucial Tracks December 11, 2026: \"Clam Along\" by Dinosaur Jr.\n\nhttps://www.crucialtracks.org/profile/nsmsn/20261211",
-      "timestamp": "2026-12-11T20:46:49Z"
     }
   ]
 }
