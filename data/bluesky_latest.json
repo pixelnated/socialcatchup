@@ -14,10 +14,34 @@
   ],
   "retention_days": 180,
   "max_results": 500,
-  "fetched_at_utc": "2026-12-30 12:36 UTC",
-  "fetched_at_iso": "2026-12-30T12:36:16Z",
+  "fetched_at_utc": "2026-12-30 15:33 UTC",
+  "fetched_at_iso": "2026-12-30T15:33:10Z",
   "result_count": 500,
   "posts": [
+    {
+      "uri": "at://did:plc:w7memzocjh67whqxqbbhori4/app.bsky.feed.post/3n5vigjo73b2o",
+      "handle": "tinnitist.bsky.social",
+      "text": "Rewinding 2026 | Tinnitist\u2019s Top Albums: The Shorter List (Part 8:\u00a0S)\n\nSebadoh, Social D, Son Volt, Spencer, Staples, Strokes, Strummer & more....",
+      "timestamp": "2026-12-30T15:31:15Z"
+    },
+    {
+      "uri": "at://did:plc:4hosq7lhjys3uw6zxfmq3gvl/app.bsky.feed.post/3n5vh6ryibk2l",
+      "handle": "eddieap76.bsky.social",
+      "text": "43 - Dinosaur Jr. - Blowin' Up\n44 - Peaches - No Lube So Rude\n45 - A - Prang",
+      "timestamp": "2026-12-30T15:09:00.838000Z"
+    },
+    {
+      "uri": "at://did:plc:4tflttzomc4rkurvscoewlmh/app.bsky.feed.post/3n5vftkuqqs2s",
+      "handle": "spielbeobachter.bsky.social",
+      "text": "So, zackig. Ich glaube, morgen kommt keine Platte mehr raus, die noch AOTY werden k\u00f6nnte. Hier also meine Top Ten.\n\nVorabvorab: Shoutout an alte Helden mit sehr guten Platten 2026: Paul McCartney, Deep Purple, Dinosaur Jr, Down.\n\nVorab: Die honourable mentions:",
+      "timestamp": "2026-12-30T14:44:52.024000Z"
+    },
+    {
+      "uri": "at://did:plc:hsilahi3ewvg4vup5j2fdbie/app.bsky.feed.post/3n5ve3qlucs2b",
+      "handle": "davram67.bsky.social",
+      "text": "Album of the day: Day 531\nStarted bad and got steadily worse! Ended with an unforgivable cover of The Cure's Just Like Heaven, which just might be the worst thing I've heard!!\n#musicsky #nowplaying #musicchallenge #1001albums",
+      "timestamp": "2026-12-30T14:13:38.972000Z"
+    },
     {
       "uri": "at://did:plc:6zkxife4ivsxf3lmugbi6zez/app.bsky.feed.post/3n5v4n5g3etv2",
       "handle": "dlundh.mastodon.nu.ap.brid.gy",
@@ -2993,30 +3017,6 @@
       "handle": "nicks.im",
       "text": "Nick's Crucial Tracks December 11, 2026: \"Clam Along\" by Dinosaur Jr.\n\nhttps://www.crucialtracks.org/profile/nsmsn/20261211",
       "timestamp": "2026-12-11T20:46:49Z"
-    },
-    {
-      "uri": "at://did:plc:dxo2oiyuv4x47qsxoso4poyc/app.bsky.feed.post/3n4ganvtjek2e",
-      "handle": "ca1v1n.bsky.social",
-      "text": "John Brannon is an absolute legend and who doesn't love J. Mascis???  They often share the stage but the two of them need to do some sort of formal collaboration with a proper album.  It would be epic.",
-      "timestamp": "2026-12-11T20:37:05.778000Z"
-    },
-    {
-      "uri": "at://did:plc:af6nnu6c35tiqaveseurozle/app.bsky.feed.post/3n4g7mdsso32t",
-      "handle": "kexp-playlist.bsky.social",
-      "text": "The Midday Show with Troy Nelson\nSong: Box of Rain\nArtist: Kurt Vile featuring J Mascis\nAlbum: Day of the Dead (2016)\nLabel: 4AD\nTime: 12:16 pm",
-      "timestamp": "2026-12-11T20:18:19.441000Z"
-    },
-    {
-      "uri": "at://did:plc:br5ljqijmfbqzssqnihdbbmq/app.bsky.feed.post/3n4g7lrrmzo2h",
-      "handle": "kexp-feed.nvm2u.com",
-      "text": "\u201cBox of Rain\u201d Kurt Vile featuring J Mascis \u2014 Day of the Dead (2016)",
-      "timestamp": "2026-12-11T20:18:00.633000Z"
-    },
-    {
-      "uri": "at://did:plc:br5ljqijmfbqzssqnihdbbmq/app.bsky.feed.post/3n4g7gg2u6u2o",
-      "handle": "kexp-feed.nvm2u.com",
-      "text": "\u201cIn a Jar\u201d Dinosaur Jr. \u2014 You\u2019re Living All Over Me (2005)",
-      "timestamp": "2026-12-11T20:15:00.578000Z"
     }
   ]
 }
