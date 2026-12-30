@@ -14,10 +14,22 @@
   ],
   "retention_days": 180,
   "max_results": 500,
-  "fetched_at_utc": "2026-12-30 06:41 UTC",
-  "fetched_at_iso": "2026-12-30T06:41:01Z",
+  "fetched_at_utc": "2026-12-30 09:33 UTC",
+  "fetched_at_iso": "2026-12-30T09:33:20Z",
   "result_count": 500,
   "posts": [
+    {
+      "uri": "at://did:plc:5kpp2cesd242ejzztwwdvqym/app.bsky.feed.post/3n5umnyfsbh2p",
+      "handle": "feed.ballsack.tv",
+      "text": "Dinosaur Jr. - Feel the Pain\nMV: Spike Jonze\nNow streaming on ballsack.tv\n#music #ballsacktv #ballsackradio",
+      "timestamp": "2026-12-30T07:14:20.252166Z"
+    },
+    {
+      "uri": "at://did:plc:tv6pcs5vwstpeoh4td35q5l5/app.bsky.feed.post/3n5um27bm7y22",
+      "handle": "kdugradio.bsky.social",
+      "text": "\ud83c\udfb5 Now playing on KDUG: Dinosaur Jr. - Little Fury Things\nListen: kdugradio.com",
+      "timestamp": "2026-12-30T07:03:17.407182Z"
+    },
     {
       "uri": "at://did:plc:nvefsyywep27xvhtlxnn5rcl/app.bsky.feed.post/3n5uikmm3zk2s",
       "handle": "daveburrdawg.bsky.social",
@@ -3005,18 +3017,6 @@
       "handle": "suzannef.bsky.social",
       "text": "More deviation from chronological order- it was\nJ Mascis\u2019s birthday yesterday - so in celebration we\u2019ll have a clip with Negative Approach. I saw Dino Jr with Negative Approach - go if you can, they\u2019ll blow your fucking head off. \n\n#100punkreleases\n#MusicChallenge\n\nyoutu.be/6Lk1vSUygCA",
       "timestamp": "2026-12-11T17:59:18.530000Z"
-    },
-    {
-      "uri": "at://did:plc:ttkg3qt5hsjwx3osur24ig4z/app.bsky.feed.post/3n4fxkcioe22t",
-      "handle": "obeylittle.bsky.social",
-      "text": "If we don't want to drive out to PnH it's the option for most of the same shows. Dinosaur Jr and Built to Spill haven't played anywhere else in a long time. Son Volt went from PnH to the Music Box downtown last month which is way worse than the Belly Up.",
-      "timestamp": "2026-12-11T17:54:01.160000Z"
-    },
-    {
-      "uri": "at://did:plc:zk55bd6rs66vulfjh5g4tq6b/app.bsky.feed.post/3n4fwsuoexs2w",
-      "handle": "evilpowermaster.bsky.social",
-      "text": "\u201cShe\u2019s probably wondering why everything\u2019s so blue.\u201d\n\n\u201cJ Mascis\u201d",
-      "timestamp": "2026-12-11T17:40:54.916000Z"
     }
   ]
 }
