@@ -14,10 +14,34 @@
   ],
   "retention_days": 180,
   "max_results": 500,
-  "fetched_at_utc": "2026-12-30 09:33 UTC",
-  "fetched_at_iso": "2026-12-30T09:33:20Z",
+  "fetched_at_utc": "2026-12-30 12:36 UTC",
+  "fetched_at_iso": "2026-12-30T12:36:16Z",
   "result_count": 500,
   "posts": [
+    {
+      "uri": "at://did:plc:6zkxife4ivsxf3lmugbi6zez/app.bsky.feed.post/3n5v4n5g3etv2",
+      "handle": "dlundh.mastodon.nu.ap.brid.gy",
+      "text": "A new #minidisc appears! #physicalmedia #dinosaurjr",
+      "timestamp": "2026-12-30T12:00:09Z"
+    },
+    {
+      "uri": "at://did:plc:btru7b54q77bvehxia7zuekl/app.bsky.feed.post/3n5uyf2np5c27",
+      "handle": "calico-gf.bsky.social",
+      "text": "Lol imagine buying my records on the early days of trade me, I have REGRETS tidal.com/track/119068...",
+      "timestamp": "2026-12-30T10:44:06.609000Z"
+    },
+    {
+      "uri": "at://did:plc:ixndl2zngrtvtcg2inz5c5ay/app.bsky.feed.post/3n5uxuj6bos2z",
+      "handle": "elliotchapman.bsky.social",
+      "text": "So many! \n\nPixies, Dinosaur Jr, Cure, Sonic Youth, Husker Du, REM, Public Enemy, NWA, Boogie Down Productions, Ultramagnetic MCs, EPMD",
+      "timestamp": "2026-12-30T10:34:51.406000Z"
+    },
+    {
+      "uri": "at://did:plc:ohrzfw7muhmvljh4rgnhppzc/app.bsky.feed.post/3n5uxaoi2wk22",
+      "handle": "jadeamberdove7.bsky.social",
+      "text": "Too many to list but here\u2019s a few: They Might Be Giants, Sonic Youth, Husker Du, Everything But the Girl, Pixies, Minutemen, Black Flag, Dinosaur Jr, REM, Shonen Knife, the Pretenders etc\nNot to mention bands who were JUST starting at the end of the 80s like Nirvana, the pillows etc.",
+      "timestamp": "2026-12-30T10:23:45.880000Z"
+    },
     {
       "uri": "at://did:plc:5kpp2cesd242ejzztwwdvqym/app.bsky.feed.post/3n5umnyfsbh2p",
       "handle": "feed.ballsack.tv",
@@ -2993,30 +3017,6 @@
       "handle": "kexp-feed.nvm2u.com",
       "text": "\u201cIn a Jar\u201d Dinosaur Jr. \u2014 You\u2019re Living All Over Me (2005)",
       "timestamp": "2026-12-11T20:15:00.578000Z"
-    },
-    {
-      "uri": "at://did:plc:af6nnu6c35tiqaveseurozle/app.bsky.feed.post/3n4g7f6vbon2u",
-      "handle": "kexp-playlist.bsky.social",
-      "text": "The Midday Show with Troy Nelson\nSong: In a Jar\nArtist: Dinosaur Jr.\nAlbum: You\u2019re Living All Over Me (2005)\nLabel: Merge Records\nTime: 12:13 pm",
-      "timestamp": "2026-12-11T20:14:19.387000Z"
-    },
-    {
-      "uri": "at://did:plc:iva7zvkwmtdclltuir224b52/app.bsky.feed.post/3n4g2llwuek2i",
-      "handle": "ricrus77.bsky.social",
-      "text": "J Mascis \ud83d\ude01\ud83d\udc4d\ud83c\udffb",
-      "timestamp": "2026-12-11T18:48:25.841000Z"
-    },
-    {
-      "uri": "at://did:plc:ttkg3qt5hsjwx3osur24ig4z/app.bsky.feed.post/3n4fyjd37ps2t",
-      "handle": "obeylittle.bsky.social",
-      "text": "Very bummed I wasn't on top of Sebadoh at Soda. I can walk to that.",
-      "timestamp": "2026-12-11T18:11:21.956000Z"
-    },
-    {
-      "uri": "at://did:plc:grze7php6ukanty5j5xfayah/app.bsky.feed.post/3n4fxtr6crs2p",
-      "handle": "suzannef.bsky.social",
-      "text": "More deviation from chronological order- it was\nJ Mascis\u2019s birthday yesterday - so in celebration we\u2019ll have a clip with Negative Approach. I saw Dino Jr with Negative Approach - go if you can, they\u2019ll blow your fucking head off. \n\n#100punkreleases\n#MusicChallenge\n\nyoutu.be/6Lk1vSUygCA",
-      "timestamp": "2026-12-11T17:59:18.530000Z"
     }
   ]
 }
