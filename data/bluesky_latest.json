@@ -14,10 +14,52 @@
   ],
   "retention_days": 180,
   "max_results": 500,
-  "fetched_at_utc": "2026-12-29 21:33 UTC",
-  "fetched_at_iso": "2026-12-29T21:33:15Z",
+  "fetched_at_utc": "2026-12-30 00:45 UTC",
+  "fetched_at_iso": "2026-12-30T00:45:12Z",
   "result_count": 500,
   "posts": [
+    {
+      "uri": "at://did:plc:hcbhfw24khyfwusot5ws7u6z/app.bsky.feed.post/3n5tweamxp22b",
+      "handle": "gassouza.bsky.social",
+      "text": "76. Dinosaur Jr. \u2013 There Near\n\nG\u00eanero: Slacker Rock\n\nDestaque: Several Got Away\n\nSpotify: open.spotify.com/intl-pt/albu...\n\nYoutube Music: music.youtube.com/playlist?lis...",
+      "timestamp": "2026-12-30T00:35:10.034000Z"
+    },
+    {
+      "uri": "at://did:plc:ryydowulzkwu43fqxdo6ik7q/app.bsky.feed.post/3n5tt5ezo522y",
+      "handle": "drjytaa.bsky.social",
+      "text": "Dinosaur Jr - Start Choppin' #MrsDrJTakeOver youtu.be/Z_-JapMQUPQ?...",
+      "timestamp": "2026-12-29T23:37:40.604000Z"
+    },
+    {
+      "uri": "at://did:plc:74x5ns6o5rbuylmnpzxsnixc/app.bsky.feed.post/3n5tsbmfut22v",
+      "handle": "crlsn.bsky.social",
+      "text": "Hello, Richard! Glad to see you back here! Checking other people's lists, I have plenty to listen to during my holidays! These are the #5albums26 that really got me!\n\n1. DIIV - Zirp\n2. Sea of Days - Traces\n3. Gurriers - Nobody's Coming to Save You\n4. Deary - Birding\n5. Dinosaur Jr - There Near",
+      "timestamp": "2026-12-29T23:22:08.788000Z"
+    },
+    {
+      "uri": "at://did:plc:4g4ywsjrojbwohg7sc2bmynk/app.bsky.feed.post/3n5tqj7ogde2e",
+      "handle": "chirp-playlist.bsky.social",
+      "text": "Song: Crest (BBC Live Version, John Peel)\nArtist: Sebadoh\nAlbum: Harmacy (30th Anniversary Expanded Edition)\nLabel: Sub Pop\nTime: 4:49 PM\nDJ: Jack Ryan \u2014 https://chirpradio.org/djs/jack-ryan",
+      "timestamp": "2026-12-29T22:50:36.284000Z"
+    },
+    {
+      "uri": "at://did:plc:re3v3efkkenazsiy4hv7rhnm/app.bsky.feed.post/3n5tp3myw3r2l",
+      "handle": "eksenbot.bsky.social",
+      "text": "Sebadoh - Love is Stronger #radyoeksen",
+      "timestamp": "2026-12-29T22:25:06.626000Z"
+    },
+    {
+      "uri": "at://did:plc:phsbnroqweyzhuubpwm53cmb/app.bsky.feed.post/3n5tp2kf7xs2d",
+      "handle": "imfredgarvin.bsky.social",
+      "text": "Dinosaur Jr",
+      "timestamp": "2026-12-29T22:24:30.592000Z"
+    },
+    {
+      "uri": "at://did:plc:2jia3czdcfewgcz4avb5vdv3/app.bsky.feed.post/3n5topbaglknq",
+      "handle": "rawkitbawl.bsky.social",
+      "text": "Amherst ran so Seattle could walk. \n\n(I think Dinosaur Jr. and The Pixies are better than anything that came out of grunge-era Seattle)",
+      "timestamp": "2026-12-29T22:18:11.902000Z"
+    },
     {
       "uri": "at://did:plc:psel5euc46dngprjb462ghsh/app.bsky.feed.post/3n5tlddgkfc2s",
       "handle": "mateussb.bsky.social",
@@ -2975,48 +3017,6 @@
       "handle": "movietvtechgeeks.com",
       "text": "Movie TV Tech Geeks #MusicFeatures #PearlJam #ChrisCornell The 10 Greatest Grunge Tracks of the '90s, Ranked",
       "timestamp": "2026-12-11T10:21:20Z"
-    },
-    {
-      "uri": "at://did:plc:o3bjolcmvudx64j4ve64stir/app.bsky.feed.post/3n4f54yye4c2w",
-      "handle": "zekefromabove.bsky.social",
-      "text": "#IsmuasMonthOfMusic\n#MusicChallenge\n#MusicSky\n\nDay 11: A song that feels restless\n\nDinosaur Jr. ~ Poledo\n\nyoutu.be/CQHOAIiKjE8?...",
-      "timestamp": "2026-12-11T10:01:17.691000Z"
-    },
-    {
-      "uri": "at://did:plc:u666j2556rfao6n5mabwecpf/app.bsky.feed.post/3n4ezqm5blj2n",
-      "handle": "thetonearm.com",
-      "text": "\"Vocalist, guitarist, and songwriter J Mascis discusses observing how others work, longevity and timing, and getting better by just doing it.\"\n\nJ Mascis (Dinosaur Jr.) on the importance of staying in motion:",
-      "timestamp": "2026-12-11T09:00:39.958000Z"
-    },
-    {
-      "uri": "at://did:plc:qrwdq6h22w646q7shqb4idqx/app.bsky.feed.post/3n4exjs2evh2k",
-      "handle": "kalxplaylist.bsky.social",
-      "text": "12:20\u202fAM \"Everything At Once\" by \ud835\udc03\ud835\udc22\ud835\udc27\ud835\udc28\ud835\udc2c\ud835\udc1a\ud835\udc2e\ud835\udc2b \ud835\udc09\ud835\udc2b.\nfrom \ud835\udc47\u210e\ud835\udc52\ud835\udc5f\ud835\udc52 \ud835\udc41\ud835\udc52\ud835\udc4e\ud835\udc5f (Jagjaguwar) #nowplaying",
-      "timestamp": "2026-12-11T08:21:04.123000Z"
-    },
-    {
-      "uri": "at://did:plc:vcyufljb4mexfpsnvo4ry5sm/app.bsky.feed.post/3n4eqzompyc2q",
-      "handle": "lavrami.bsky.social",
-      "text": "@jmascis.com and @yolatengo.bsky.social covering The Velvet Underground \"Heroin\" ala Roky Erickson, Night 6 of 8 Bowery Ballroom, NYC Dec 9, 2026",
-      "timestamp": "2026-12-11T06:24:41.247000Z"
-    },
-    {
-      "uri": "at://did:plc:hhqs222ttz7vjbzp23g3bi52/app.bsky.feed.post/3n4eqiwikw226",
-      "handle": "nicholas-t.bsky.social",
-      "text": "Dinosaur Jr.  - youtu.be/5QTcJ6TylSk?...",
-      "timestamp": "2026-12-11T06:15:19.089000Z"
-    },
-    {
-      "uri": "at://did:plc:milluhhwomrbihvyjyxbu3nm/app.bsky.feed.post/3n4epxhlqhk23",
-      "handle": "tomfromnottm.bsky.social",
-      "text": "#WelcomeHome\n#MusicChallenge\n  \n11. Goin' Home - Dinosaur Jr \n\nmusic.youtube.com/watch?v=30h3...",
-      "timestamp": "2026-12-11T06:05:33.038000Z"
-    },
-    {
-      "uri": "at://did:plc:6vajq3iarhme2xl5b6td2xdl/app.bsky.feed.post/3n4eohgixvk2k",
-      "handle": "geezopete.bsky.social",
-      "text": "Dinosaur Jr.",
-      "timestamp": "2026-12-11T05:38:41.285000Z"
     }
   ]
 }
