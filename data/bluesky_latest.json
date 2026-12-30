@@ -14,10 +14,58 @@
   ],
   "retention_days": 180,
   "max_results": 500,
-  "fetched_at_utc": "2026-12-30 00:45 UTC",
-  "fetched_at_iso": "2026-12-30T00:45:12Z",
+  "fetched_at_utc": "2026-12-30 03:34 UTC",
+  "fetched_at_iso": "2026-12-30T03:34:08Z",
   "result_count": 500,
   "posts": [
+    {
+      "uri": "at://did:plc:ovfbhwoyhnkmogglv5p5ibdd/app.bsky.feed.post/3n5u6ox2hqk24",
+      "handle": "catrandall.bsky.social",
+      "text": "youtu.be/cfeDJv6Z9n0?...",
+      "timestamp": "2026-12-30T03:04:21.090000Z"
+    },
+    {
+      "uri": "at://did:plc:ovfbhwoyhnkmogglv5p5ibdd/app.bsky.feed.post/3n5u6l2e5cs24",
+      "handle": "catrandall.bsky.social",
+      "text": "youtu.be/u5m19SF0ync?...",
+      "timestamp": "2026-12-30T03:02:10.336000Z"
+    },
+    {
+      "uri": "at://did:plc:ovfbhwoyhnkmogglv5p5ibdd/app.bsky.feed.post/3n5u6hg2mh224",
+      "handle": "catrandall.bsky.social",
+      "text": "youtu.be/H69-9v523JY?...",
+      "timestamp": "2026-12-30T03:00:08.389000Z"
+    },
+    {
+      "uri": "at://did:plc:q6ip5gnraurzaeqcog22t3kj/app.bsky.feed.post/3n5u6fl75ws22",
+      "handle": "billsradvermont.bsky.social",
+      "text": "RIYL heady, heavy, and rootsy, Neil Young and Crazy Horse, Dinosaur, Jr, and Band of Horses.",
+      "timestamp": "2026-12-30T02:59:06.672000Z"
+    },
+    {
+      "uri": "at://did:plc:tv6pcs5vwstpeoh4td35q5l5/app.bsky.feed.post/3n5u64v63432k",
+      "handle": "kdugradio.bsky.social",
+      "text": "\ud83c\udfb5 Now playing on KDUG: Sebadoh - Skull\nListen: kdugradio.com",
+      "timestamp": "2026-12-30T02:54:15.086468Z"
+    },
+    {
+      "uri": "at://did:plc:huxvfazi3twq2kwvp63ytrbt/app.bsky.feed.post/3n5u4leismk2p",
+      "handle": "teawhilewriting.bsky.social",
+      "text": "The Police \nTalking Heads\nBruce Springsteen\nPixies\nTom Waits\nDinosaur Jr. \nEcho & The Bunnymen\nBilly Idol\nJoan Jett\nMegadeth",
+      "timestamp": "2026-12-30T02:26:33.490000Z"
+    },
+    {
+      "uri": "at://did:plc:22tmfnuodpgjzdpv2lqjs4hz/app.bsky.feed.post/3n5tz7fi66s2k",
+      "handle": "buckquivas.bsky.social",
+      "text": "\u201cJust Like Heaven\u201d - Dinosaur Jr.",
+      "timestamp": "2026-12-30T01:26:10.630000Z"
+    },
+    {
+      "uri": "at://did:plc:kxtzibkfdqaoh2dqoktz7ryf/app.bsky.feed.post/3n5tyi5xcgt2a",
+      "handle": "listens.solace.music",
+      "text": "'Several Got Away' by Dinosaur Jr. from the 2026 album 'There Near' playing from vinyl",
+      "timestamp": "2026-12-30T01:13:10.845000Z"
+    },
     {
       "uri": "at://did:plc:hcbhfw24khyfwusot5ws7u6z/app.bsky.feed.post/3n5tweamxp22b",
       "handle": "gassouza.bsky.social",
@@ -2969,54 +3017,6 @@
       "handle": "robertham.bsky.social",
       "text": "CDs",
       "timestamp": "2026-12-11T17:20:28.654000Z"
-    },
-    {
-      "uri": "at://did:plc:ws6x4qncrq33ayewit3mx7u4/app.bsky.feed.post/3n4fv662ggk2z",
-      "handle": "sacmusicarchive.bsky.social",
-      "text": "AUDIO: Eels, Sebadoh, Lemonheads- Sacramento Memorial Auditorium 12/11/96 KWOD Chistmas DAT Master Soundboard\n\nOn this date in history- Dec 11\n#eels #sebadoh #lemonheads #evandando #loubarlow #sacramentomemorialauditorium #KWOD #Christmas\nsacramentomusicarchive.com/1996/12/11/s...",
-      "timestamp": "2026-12-11T17:11:26.362000Z"
-    },
-    {
-      "uri": "at://did:plc:2qyzeuxbvtcxxqugk3iauhlm/app.bsky.feed.post/3n4fuxbmjt22w",
-      "handle": "flanneloccluded.bsky.social",
-      "text": "Happy belated birthday Mr Mascis sir",
-      "timestamp": "2026-12-11T17:07:35.221000Z"
-    },
-    {
-      "uri": "at://did:plc:rtoqaoklmhv2dcrfaipmzqjw/app.bsky.feed.post/3n4ftfgywz224",
-      "handle": "dragonguitart.bsky.social",
-      "text": "Drop some GUITARS \ud83c\udfb8 \ud83d\udda4",
-      "timestamp": "2026-12-11T16:39:43.144000Z"
-    },
-    {
-      "uri": "at://did:plc:actx23zsmltcoydpjjslgc6i/app.bsky.feed.post/3n4fqud6ssc2a",
-      "handle": "bjolofs.bsky.social",
-      "text": "Dinosaur JR till Way out west. Hoppas J spelar lite akustiskt. Den h\u00e4r \u00e4r hj\u00e4rtsk\u00e4rande. m.youtube.com/watch?v=fovA...",
-      "timestamp": "2026-12-11T15:54:21.236000Z"
-    },
-    {
-      "uri": "at://did:plc:b42broeir2xe74wzrcsjvelp/app.bsky.feed.post/3n4fjncgxvk2x",
-      "handle": "nuliej.eurosky.social",
-      "text": "Ah oui vrai j'ai achet\u00e9  le nouveau Sunn O))) il est tr\u00e8s cool, le morceau piano l\u00e0 pfiou.\n\nLe weezer est chouette c'est vrai, mais oubli\u00e9 de l'acheter. J'ai fait un rattrapage Dinosaur Jr cette ann\u00e9e suite \u00e0 l'\u00e9mission TVE, mais peut \u00eatre pas \u00e9cout\u00e9 le dernier.",
-      "timestamp": "2026-12-11T13:45:09.383000Z"
-    },
-    {
-      "uri": "at://did:plc:ro64h2s62gqnkmtj6mbbkaz5/app.bsky.feed.post/3n4fjh45xuc2b",
-      "handle": "cariouk.bsky.social",
-      "text": "le Weezer et le Dinosaur Jr sont tr\u00e8s sympa (en tous cas ils tiennent bien mieux la comparaison avec leur discographie que le QOTSA ou le Strokes) de m\u00eame que pour Darkthrone ou Enslaved (pr\u00e9f\u00e9rence pour ce dernier). Ty Segall et Sunn O))) aussi.",
-      "timestamp": "2026-12-11T13:41:41.470000Z"
-    },
-    {
-      "uri": "at://did:plc:u3za3vhlwfluvkunipquhjmd/app.bsky.feed.post/3n4fh65j4bc2a",
-      "handle": "mhopens.bsky.social",
-      "text": "It\u2019s the finally the Friday commute with a belated Happy Birthday to J Mascis. Going with his 2018 solo album Elastic Days for the win. It\u2019s a good one!\n\n#jmascis #elasticdays #cdcollection #cdcollector #morningcommutemusic",
-      "timestamp": "2026-12-11T13:00:53.407000Z"
-    },
-    {
-      "uri": "at://did:plc:qcialxkbt47ir2frzwhk4izx/app.bsky.feed.post/3n4f6atqfj62y",
-      "handle": "movietvtechgeeks.com",
-      "text": "Movie TV Tech Geeks #MusicFeatures #PearlJam #ChrisCornell The 10 Greatest Grunge Tracks of the '90s, Ranked",
-      "timestamp": "2026-12-11T10:21:20Z"
     }
   ]
 }
