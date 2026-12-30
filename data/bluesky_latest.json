@@ -14,10 +14,28 @@
   ],
   "retention_days": 180,
   "max_results": 500,
-  "fetched_at_utc": "2026-12-30 03:34 UTC",
-  "fetched_at_iso": "2026-12-30T03:34:08Z",
+  "fetched_at_utc": "2026-12-30 06:41 UTC",
+  "fetched_at_iso": "2026-12-30T06:41:01Z",
   "result_count": 500,
   "posts": [
+    {
+      "uri": "at://did:plc:nvefsyywep27xvhtlxnn5rcl/app.bsky.feed.post/3n5uikmm3zk2s",
+      "handle": "daveburrdawg.bsky.social",
+      "text": "Dang. Spaced on Church and Afghan Whigs \ud83e\udd26\ud83c\udffb \n\nBut man, \ud83d\udcaa\ud83c\udffb from the Uncs & Aunties in \u201826\n\nLots of listening to do \ud83d\udd0a\ud83c\udf1f \n\nWhigs\nChurch \nBeth Orton\nKim Gordon\nPete Yorn\nTFC\nNEIL YOUNG\nBunnymen\nBeck\nGBV\nMadonna\nInterpol\nKristin Hersh \nDeath Cab\nMacca\nDinosaur Jr\nEBTG\nAvalanches\nBoards o \ud83c\udde8\ud83c\udde6 \n\n #5albums26",
+      "timestamp": "2026-12-30T06:00:53.331000Z"
+    },
+    {
+      "uri": "at://did:plc:ca3v5wwiygwleoz6hpptbjck/app.bsky.feed.post/3n5uftogbwc2k",
+      "handle": "missamy231.bsky.social",
+      "text": "The Cure\nEcho & the bunnymen\nThis mortal coil\nDead Can Dance\nBauhaus\nSiouxsie and the banshees \nDinosaur Jr\nThe Smiths\nThe Pogues\nThe Church\nVisage\nThe Go Betweens\nJoy Division \n\nI could go on and on and on",
+      "timestamp": "2026-12-30T05:12:16.001000Z"
+    },
+    {
+      "uri": "at://did:plc:tbbrfj76xflredpeh4k47kf5/app.bsky.feed.post/3n5ufelghyc2v",
+      "handle": "sierkje.bsky.social",
+      "text": "#DavidsMonthOfMusic #MusicChallenge #MusicSky\n\n12.30 | An acoustic song\n\n\"The Boy with the Thorn in His Side\" by J Mascis (\"Martin + Me\", 1996; original by The Smiths, 1985)\n\n#AcousticRock #AlternativeRock",
+      "timestamp": "2026-12-30T05:03:49.549000Z"
+    },
     {
       "uri": "at://did:plc:ovfbhwoyhnkmogglv5p5ibdd/app.bsky.feed.post/3n5u6ox2hqk24",
       "handle": "catrandall.bsky.social",
@@ -2999,24 +3017,6 @@
       "handle": "evilpowermaster.bsky.social",
       "text": "\u201cShe\u2019s probably wondering why everything\u2019s so blue.\u201d\n\n\u201cJ Mascis\u201d",
       "timestamp": "2026-12-11T17:40:54.916000Z"
-    },
-    {
-      "uri": "at://did:plc:iva7zvkwmtdclltuir224b52/app.bsky.feed.post/3n4fwm2tasc2m",
-      "handle": "ricrus77.bsky.social",
-      "text": "If only I still had my old PC - could have bought the new Dinosaur Jr album on floppy disc!  Are they making a comeback as well?",
-      "timestamp": "2026-12-11T17:37:06.483000Z"
-    },
-    {
-      "uri": "at://did:plc:r5qqbgz6n5huvcsvzzm6fsit/app.bsky.feed.post/3n4fwg6vcj22g",
-      "handle": "stereogum.com",
-      "text": "At their Hanukkah show with @dinosaurjr.com, Yo La Tengo covered Billy Joel with Lou Barlow and the Velvet Underground with J Mascis.\n\nCheck out YLT's spring tour dates and a rundown of the happenings at their annual Hanukkah residency this week:",
-      "timestamp": "2026-12-11T17:33:49.420000Z"
-    },
-    {
-      "uri": "at://did:plc:xrdaasclfy3dyg5spemqv2er/app.bsky.feed.post/3n4fvod7zds2t",
-      "handle": "robertham.bsky.social",
-      "text": "CDs",
-      "timestamp": "2026-12-11T17:20:28.654000Z"
     }
   ]
 }
