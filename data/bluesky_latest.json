@@ -14,10 +14,28 @@
   ],
   "retention_days": 180,
   "max_results": 500,
-  "fetched_at_utc": "2026-12-31 00:42 UTC",
-  "fetched_at_iso": "2026-12-31T00:42:30Z",
+  "fetched_at_utc": "2026-12-31 03:33 UTC",
+  "fetched_at_iso": "2026-12-31T03:33:54Z",
   "result_count": 500,
   "posts": [
+    {
+      "uri": "at://did:plc:ab6w6wfk73bnynligdztheug/app.bsky.feed.post/3n5wnr5dyys2k",
+      "handle": "ramirodl.bsky.social",
+      "text": "Se termina el a\u00f1o y casi queda colgado mi lista anual de lo que m\u00e1s me gust\u00f3/escuch\u00e9. Menos entusiasmo, menos ganas, menos poder de concentraci\u00f3n, menos tiempo... pero as\u00ed y contra toda la mierda reinante se sigue escuchando m\u00fasica nueva (y buena!). Sal\u00fa! \ud83e\udd42\n\n(sin orden, nombres en el Alt Text)",
+      "timestamp": "2026-12-31T02:39:20.402000Z"
+    },
+    {
+      "uri": "at://did:plc:j7mcwnkjecbncepgyah7g2yx/app.bsky.feed.post/3n5wmpntgms2o",
+      "handle": "marcnormandin.bsky.social",
+      "text": "New Dinosaur Jr. was solid but the kind of late-career solid that gets you a mention and not a place on the list. I didn't listen to new Mastodon or new Russian Circles yet, which I aim to fix at some point but just didn't get around to before I ran out of year.",
+      "timestamp": "2026-12-31T02:20:36.840000Z"
+    },
+    {
+      "uri": "at://did:plc:gtxsqmstpopdj3iooo3uzz6w/app.bsky.feed.post/3n5wmfo2qdk2w",
+      "handle": "fendersonia.bsky.social",
+      "text": "Tonight\u2019s list of featured artists",
+      "timestamp": "2026-12-31T02:15:01.532000Z"
+    },
     {
       "uri": "at://did:plc:gtelygmybabvuxing7s3uzau/app.bsky.feed.post/3n5wct7cyt22a",
       "handle": "sonofamonk.bsky.social",
@@ -2999,24 +3017,6 @@
       "handle": "sidewindermarco.bsky.social",
       "text": "I feel the pain of everyone\nThen I feel nothing",
       "timestamp": "2026-12-12T15:36:37.468000Z"
-    },
-    {
-      "uri": "at://did:plc:sttgf52vkk46f6yuknvqxvgh/app.bsky.feed.post/3n4i4aex7ql5b",
-      "handle": "coryd.dev",
-      "text": "\ud83c\udfa5 1991: The Year Punk Broke (\u2605\u2605\u2605\u2606\u2606) #documentary #music\n\nDavid Markey's documentary of life on the road with Sonic Youth and Nirvana during their tour of Europe in late 1991. Also featuring live performances by Dinosaur Jr. , Babes in Toyland, The Ramones and...\n\nwww.coryd.dev/watching/mov...",
-      "timestamp": "2026-12-12T14:23:17Z"
-    },
-    {
-      "uri": "at://did:plc:k45gh4d6jbluphyi3eaype32/app.bsky.feed.post/3n4i2csxsr22s",
-      "handle": "voguingtodanzig.bsky.social",
-      "text": "I\u2019d kinda shrugged at the Dinosaur Jr. album earlier in the year, revisited it yesterday, and it\u2019s STRONG.",
-      "timestamp": "2026-12-12T13:48:50.700000Z"
-    },
-    {
-      "uri": "at://did:plc:4jvrgkf65mxh75lws3ckwb2x/app.bsky.feed.post/3n4hvpg2d232w",
-      "handle": "radiok-playlist.bsky.social",
-      "text": "Song: Crest (BBC Live Version, John Peel)\nArtist: Sebadoh\nTime: 6:25 AM\nDJ: Variety Mix",
-      "timestamp": "2026-12-12T12:26:24.381000Z"
     }
   ]
 }
