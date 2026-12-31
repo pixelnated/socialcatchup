@@ -14,10 +14,34 @@
   ],
   "retention_days": 180,
   "max_results": 500,
-  "fetched_at_utc": "2026-12-31 12:36 UTC",
-  "fetched_at_iso": "2026-12-31T12:36:02Z",
+  "fetched_at_utc": "2026-12-31 15:33 UTC",
+  "fetched_at_iso": "2026-12-31T15:33:07Z",
   "result_count": 500,
   "posts": [
+    {
+      "uri": "at://did:plc:re3v3efkkenazsiy4hv7rhnm/app.bsky.feed.post/3n5xuqtp7zs2g",
+      "handle": "eksenbot.bsky.social",
+      "text": "Dinosaur Jr. - No Friends #radyoeksen",
+      "timestamp": "2026-12-31T14:17:05.935000Z"
+    },
+    {
+      "uri": "at://did:plc:4jvrgkf65mxh75lws3ckwb2x/app.bsky.feed.post/3n5xsjdabb42n",
+      "handle": "radiok-playlist.bsky.social",
+      "text": "Song: Willing to Wait (Alternate Version)\nArtist: Sebadoh\nTime: 7:34 AM\nDJ: Variety Mix",
+      "timestamp": "2026-12-31T13:37:06.439000Z"
+    },
+    {
+      "uri": "at://did:plc:trsjb6uq7jim6ab76loc6wok/app.bsky.feed.post/3n5xrz62kks2h",
+      "handle": "teton3.bsky.social",
+      "text": "\u00c0 l\u2019\u00e9cole o\u00f9 je bosse, un mec m\u2019appelle Triple H, du nom d\u2019un catcheur connu que je ne connais pas. Je pr\u00e9f\u00e8re de tr\u00e8s loin J Mascis",
+      "timestamp": "2026-12-31T13:28:04.287000Z"
+    },
+    {
+      "uri": "at://did:plc:3hnoggrzbbvkhykw5qdzm7lj/app.bsky.feed.post/3n5xrrfrbk22i",
+      "handle": "lambertpascal.eurosky.social",
+      "text": "J\u2019ai pas os\u00e9 sortir une vanne sur J Mascis\u2026 j\u2019aurais d\u00fb \ud83d\ude02\n(jaloux de cette chevelure ondoyante\u2026)",
+      "timestamp": "2026-12-31T13:23:43.937000Z"
+    },
     {
       "uri": "at://did:plc:6fnitqtsvgxde2vxtpztmxgk/app.bsky.feed.post/3n5xlsa4pps2x",
       "handle": "thntrecords.bsky.social",
@@ -2993,30 +3017,6 @@
       "handle": "razorcake.bsky.social",
       "text": "Razorcake Podcast #978 with Kurt Morris\n\n\"I\u2019ve got some new music here including by Pet Fox, Tired Radio, and Dinosaur Jr. But I\u2019ve been leaning into some older stuff like Engine Down (RIP Jason Wood) and Jawbreaker, too.\"\nrazorcake.org/razorcake-po...",
       "timestamp": "2026-12-12T23:26:35.939000Z"
-    },
-    {
-      "uri": "at://did:plc:wojrpuoee3qwtlst7sd5lhmt/app.bsky.feed.post/3n4j2eavpj22g",
-      "handle": "omgnyc.bsky.social",
-      "text": "After seeing a surprise Dinosaur Jr set to open for Yo La Tengo on Wednesday, I\u2019m now sitting next to Kim Gordon at dinner. \n\nSummoning a Pavement run in to come next \ud83e\udd1e\ud83c\udffc",
-      "timestamp": "2026-12-12T23:22:18.602000Z"
-    },
-    {
-      "uri": "at://did:plc:tq5siybalgxn3odq43b43moz/app.bsky.feed.post/3n4j27yinqu2n",
-      "handle": "wnxp-playlist.bsky.social",
-      "text": "Song: Blowing It\nArtist: Dinosaur Jr.\nAlbum: Green Mind (1991)\nLabel: Cherry Red Records Ltd\nTime: 5:19 pm",
-      "timestamp": "2026-12-12T23:19:55.373000Z"
-    },
-    {
-      "uri": "at://did:plc:yv7shiktau3m5reg2csu6rwh/app.bsky.feed.post/3n4izmhlhpk23",
-      "handle": "unklemunkle.bsky.social",
-      "text": "If you haven't read Stevie Chick's excellent and often rather sad piece in the Quietus then you really should\nthequietus.com/interviews/s...",
-      "timestamp": "2026-12-12T23:08:57.733000Z"
-    },
-    {
-      "uri": "at://did:plc:yv7shiktau3m5reg2csu6rwh/app.bsky.feed.post/3n4izmf5z7223",
-      "handle": "unklemunkle.bsky.social",
-      "text": "On the headphones. \nStill sounds just as good 30 years on and thankfully not giving me flashbacks of my time as the world's most awkward 15 year old.",
-      "timestamp": "2026-12-12T23:08:57.732000Z"
     }
   ]
 }
