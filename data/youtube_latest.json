@@ -3,9 +3,9 @@
   "query": "\"dinosaur jr\" OR mascis OR \"j mascis\" OR \"jmascis\" OR sebadoh OR \"lou Barlow\" OR \"dinosaurjr\"",
   "max_results": 500,
   "retention_days": 365,
-  "fetched_at_utc": "2026-12-30 12:03 UTC",
-  "fetched_at_iso": "2026-12-30T12:03:16Z",
-  "result_count": 119,
+  "fetched_at_utc": "2026-12-31 00:05 UTC",
+  "fetched_at_iso": "2026-12-31T00:05:11Z",
+  "result_count": 114,
   "videos": [
     {
       "video_id": "jRatSioK9Ho",
@@ -15,6 +15,15 @@
       "channel_title": "dinosaurjnr",
       "channel_id": "UCfo74Lcf9bcQJd2MMq-XBzw",
       "thumbnail_url": "https://i.ytimg.com/vi/jRatSioK9Ho/hqdefault.jpg"
+    },
+    {
+      "video_id": "gALFR6xi1gg",
+      "title": "Grasshopper&#39;s &#39;&#39;What&#39;s In My Brag&#39;&#39; | Amoeba Music",
+      "description": "Welcome to a very real, completely unsanctioned episode of WHAT'S IN MY BRAG - featuring records I actually bought at ...",
+      "published_at": "2026-12-30T00:00:10Z",
+      "channel_title": "Grasshopper TV",
+      "channel_id": "UC0t7En4itLbFDJprHg_nnaw",
+      "thumbnail_url": "https://i.ytimg.com/vi/gALFR6xi1gg/hqdefault.jpg"
     },
     {
       "video_id": "EqrzN7VzaNQ",
@@ -107,15 +116,6 @@
       "thumbnail_url": "https://i.ytimg.com/vi/8fbKfbeuFoo/hqdefault.jpg"
     },
     {
-      "video_id": "YCathTyFFvY",
-      "title": "Slade, Sweden, and the oddest mammal in the world",
-      "description": "Lou does his best to create an Americanized version of the U.K.'s most beloved Christmas song. He and Adelle then wish an ...",
-      "published_at": "2026-12-28T10:00:29Z",
-      "channel_title": "Lou Barlow",
-      "channel_id": "UCONQk7KuRpH8E3Z7rWH4Hpw",
-      "thumbnail_url": "https://i.ytimg.com/vi/YCathTyFFvY/hqdefault.jpg"
-    },
-    {
       "video_id": "BPdbwlEfUgY",
       "title": "2027\u5e741\u67089\u65e5\u6765\u65e5\uff01Dinosaur Jr.\u3001\u7206\u97f3\u30ae\u30bf\u30fc\u306e\u6e90\u6d41 #Shorts",
       "description": "\u305d\u306e\u4e00\u66f2\u306e\u88cf\u5074\u306b\u3001\u4eba\u751f\u304c\u3042\u308b\u3002\u30a2\u30fc\u30c6\u30a3\u30b9\u30c8\u306e\u610f\u5916\u306a\u7269\u8a9e\u3068\u6765\u65e5\u60c5\u5831\u3092\u3001\u30b8\u30e3\u30f3\u30eb\u554f\u308f\u305a\u7d39\u4ecb\u3057\u307e\u3059\u3002 \u203b\u30ca\u30ec\u30fc\u30b7\u30e7\u30f3\u306fAI\u97f3\u58f0 ...",
@@ -134,15 +134,6 @@
       "thumbnail_url": "https://i.ytimg.com/vi/tP70zCePkqk/hqdefault.jpg"
     },
     {
-      "video_id": "9r3WTNIqacs",
-      "title": "Dinosaur Jr. - Sweep It Into Space (2026 Remaster)",
-      "description": "A personally made EQ remaster of Dinosaur Jr.'s Sweep It Into Space-- a great record that was severely hampered by bad mixing.",
-      "published_at": "2026-12-28T03:44:16Z",
-      "channel_title": "AILM Audio",
-      "channel_id": "UCsO5UqpcU0Pppm2OlF-mtfQ",
-      "thumbnail_url": "https://i.ytimg.com/vi/9r3WTNIqacs/hqdefault.jpg"
-    },
-    {
       "video_id": "ZOVLjgYPN-c",
       "title": "Dinosaur Jr.",
       "description": "",
@@ -150,15 +141,6 @@
       "channel_title": "Fun With Trish",
       "channel_id": "UCDyOVAIg7JG4gOPbM-5QUeQ",
       "thumbnail_url": "https://i.ytimg.com/vi/ZOVLjgYPN-c/hqdefault.jpg"
-    },
-    {
-      "video_id": "C_AygE9RXak",
-      "title": "demian.tmp \u2014 On Fire (Sebadoh cover)",
-      "description": "On Fire \u2014 Sebadoh. Grabado en casa, Diciembre 2026 Bandcamp: https://demiantmp.bandcamp.com/ Instagram: ...",
-      "published_at": "2026-12-27T23:00:11Z",
-      "channel_title": "demian tmp",
-      "channel_id": "UCuECbh9FrrCrKMpXTEfiwlw",
-      "thumbnail_url": "https://i.ytimg.com/vi/C_AygE9RXak/hqdefault.jpg"
     },
     {
       "video_id": "cla_crlPiSo",
@@ -485,15 +467,6 @@
       "thumbnail_url": "https://i.ytimg.com/vi/o_qBRSeQd3o/hqdefault.jpg"
     },
     {
-      "video_id": "Z1zFsbXpjjs",
-      "title": "The Farce - Kildavibe* #newsong #dinosaurjr #90saltrock ",
-      "description": "NEW SONG RELEASE!! Check it out if you like #dinosaurjr #siamesedream #giantdrag and #90saltrock.",
-      "published_at": "2026-11-30T20:43:35Z",
-      "channel_title": "Kildavibe*",
-      "channel_id": "UCNwGzg2yjPMe_iXduaC6Pug",
-      "thumbnail_url": "https://i.ytimg.com/vi/Z1zFsbXpjjs/hqdefault.jpg"
-    },
-    {
       "video_id": "h7vh4UkDVsk",
       "title": "Dinosaur Jr.\u2019s Bouncing Off The Walls - The Green Mind Tour 1991 - New 4CD &amp; vinyl  #vinyl",
       "description": "Dinosaur Jr.'s Bouncing Off The Walls - The Green Mind Tour 1991 is a new 4CD & vinyl release that marks the 35th anniversary ...",
@@ -546,24 +519,6 @@
       "channel_title": "Tiago Laranjo",
       "channel_id": "UC_93eEhH7FZRoXviOe63ASw",
       "thumbnail_url": "https://i.ytimg.com/vi/oHw9c6sE2FE/hqdefault.jpg"
-    },
-    {
-      "video_id": "h65wYpXBJoc",
-      "title": "Willing to Wait (Live)",
-      "description": "Provided to YouTube by Sub Pop Records Willing to Wait (Live) \u00b7 Sebadoh Harmacy \u2117 2026 Sub Pop Records Released on: ...",
-      "published_at": "2026-11-19T10:28:40Z",
-      "channel_title": "Sebadoh - Topic",
-      "channel_id": "UCju-EvozsD8gGa6ggnmwbkg",
-      "thumbnail_url": "https://i.ytimg.com/vi/h65wYpXBJoc/hqdefault.jpg"
-    },
-    {
-      "video_id": "s1GYI27Ht8U",
-      "title": "Weed Against Speed",
-      "description": "Provided to YouTube by Sub Pop Records Weed Against Speed \u00b7 Sebadoh Harmacy \u2117 1996 Sub Pop Records Released on: ...",
-      "published_at": "2026-11-19T10:28:39Z",
-      "channel_title": "Sebadoh - Topic",
-      "channel_id": "UCju-EvozsD8gGa6ggnmwbkg",
-      "thumbnail_url": "https://i.ytimg.com/vi/s1GYI27Ht8U/hqdefault.jpg"
     },
     {
       "video_id": "2kP6JCGoeHw",
@@ -755,15 +710,6 @@
       "thumbnail_url": "https://i.ytimg.com/vi/HXcsBzjc9NU/hqdefault.jpg"
     },
     {
-      "video_id": "txWYEVugyKY",
-      "title": "Dinosaur Jr. Full Opening Set LIVE | Thompson&#39;s Point Portland, ME | September 26, 2026",
-      "description": "Dinosaur Jr. Full Opening Set LIVE at Thompson's Point in Portland, Maine on September 26, 2026 opening for Turnstile.",
-      "published_at": "2026-09-27T18:10:36Z",
-      "channel_title": "Concerts Hub",
-      "channel_id": "UCyvM2pui-AIrtogIEv4qNmQ",
-      "thumbnail_url": "https://i.ytimg.com/vi/txWYEVugyKY/hqdefault.jpg"
-    },
-    {
       "video_id": "Hw3JIVKzZVs",
       "title": "Sebadoh - Beauty of the Ride (Alternate Version) [Official Audio]",
       "description": "\"Beauty of the Ride (Alternate Version)\" by Sebadoh from 'Harmacy (30th Anniversary Expanded Edition)' out November 20, 2026 ...",
@@ -951,6 +897,15 @@
       "channel_title": "Ernie Ball",
       "channel_id": "UC9Wd_EiD8gAly1qwF4OZSSA",
       "thumbnail_url": "https://i.ytimg.com/vi/h4z8KJxiq0s/hqdefault.jpg"
+    },
+    {
+      "video_id": "PQCUOzPZSx8",
+      "title": "Dinosaur Jr. - &quot;Feel the Pain&quot; live in Germany (1997) #dinosaurjr #jmascis #90salternative",
+      "description": "Dinosaur Jr. plays \"Feel the Pain\" live in Germany. The long-running alternative rock band, fronted by guitar virtuoso J Mascis, had ...",
+      "published_at": "2026-06-11T23:20:04Z",
+      "channel_title": "Channel 80",
+      "channel_id": "UC57ov99ruLVkQTskhRqK9Ow",
+      "thumbnail_url": "https://i.ytimg.com/vi/PQCUOzPZSx8/hqdefault.jpg"
     },
     {
       "video_id": "ruBmFDDQLNU",

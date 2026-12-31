@@ -3,9 +3,9 @@
   "query": "\"dinosaur jr\" OR mascis OR \"j mascis\" OR \"jmascis\" OR sebadoh OR \"lou Barlow\" OR \"dinosaurjr\"",
   "max_results": 500,
   "retention_days": 365,
-  "fetched_at_utc": "2026-12-30 12:03 UTC",
-  "fetched_at_iso": "2026-12-30T12:03:16Z",
-  "result_count": 112,
+  "fetched_at_utc": "2026-12-31 00:05 UTC",
+  "fetched_at_iso": "2026-12-31T00:05:11Z",
+  "result_count": 111,
   "playlists": [
     {
       "playlist_id": "PLKwtjGKpgZ4I",
@@ -776,16 +776,6 @@
       "channel_id": "UCrugKQfszaB9nrpvqfF3z0g",
       "thumbnail_url": "https://i.ytimg.com/vi/sm7flMpKK5Y/hqdefault.jpg",
       "video_count": 50
-    },
-    {
-      "playlist_id": "PLeASSzHvQYTloZfoKxMFgb6a0nV-jlwFk",
-      "title": "Dinosaur Jr",
-      "description": "",
-      "published_at": "2026-05-21T16:21:49Z",
-      "channel_title": "Jamie Illman",
-      "channel_id": "UCvPtP4rVqYDI8qRRAULAf3g",
-      "thumbnail_url": "https://i.ytimg.com/vi/Ek7-X8s8YFQ/hqdefault.jpg",
-      "video_count": 141
     },
     {
       "playlist_id": "PL7yUlRpjPP7LQDEiu2iB-0dckC7g55kcE",
