@@ -14,10 +14,40 @@
   ],
   "retention_days": 180,
   "max_results": 500,
-  "fetched_at_utc": "2026-12-31 15:33 UTC",
-  "fetched_at_iso": "2026-12-31T15:33:07Z",
+  "fetched_at_utc": "2026-12-31 18:33 UTC",
+  "fetched_at_iso": "2026-12-31T18:33:00Z",
   "result_count": 500,
   "posts": [
+    {
+      "uri": "at://did:plc:iy7mtxztfswi3mfwxpkohlsn/app.bsky.feed.post/3n5ybenkmi22o",
+      "handle": "kirp.bsky.social",
+      "text": "I recently watched the kind of lackluster dinosaur jr documentary where J casually drops that nirvana tried to get him to join in 1989 but dinosaur were way bigger then so he declined lol",
+      "timestamp": "2026-12-31T18:02:55.769000Z"
+    },
+    {
+      "uri": "at://did:plc:ofx72udgib2xqxhdjvbjf4mx/app.bsky.feed.post/3n5y7mlmkdk2j",
+      "handle": "redclayramble.bsky.social",
+      "text": "Here are my (Rob's) 10 favorite songs of 2026. This list is in no way scientific. And it's not even ranked. Have you heard all of them?\n\nHere's to more great music in 2027!",
+      "timestamp": "2026-12-31T17:31:34.686000Z"
+    },
+    {
+      "uri": "at://did:plc:nipiy3spoqoab74qp3y5dcvn/app.bsky.feed.post/3n5y6ifpqv22k",
+      "handle": "trintran.bsky.social",
+      "text": "Iro Iro!\nMagick Potion\nAcid Mothers Temple\nDalaran\nGolomb\nSpiral XP\nDummy\nDinosaur Jr\nThe Fugees\nClover\nLime Garden\nDavid Benoit",
+      "timestamp": "2026-12-31T17:11:20.522000Z"
+    },
+    {
+      "uri": "at://did:plc:y2ybhbqm6wmacobtl7g3465k/app.bsky.feed.post/3n5y5xfwzoq2p",
+      "handle": "thequietus.com",
+      "text": "Think of this as the missing chapter of Our Band Could Be Your Life... \n\nThe Best Quietus Articles of 2026: Lou Barlow Of #Sebadoh, #DinosaurJr. & Folk Implosion Interviewed \n\nbuff.ly/biNdVxX",
+      "timestamp": "2026-12-31T17:01:50.320000Z"
+    },
+    {
+      "uri": "at://did:plc:5gpspyt7tfdhkzfcgqlqpedi/app.bsky.feed.post/3n5y3oj4wvs24",
+      "handle": "jaredcollier.bsky.social",
+      "text": "\ud83e\udd70 \ud83c\udf84 Just wanna say how I\u2019m the luckiest boy in the whole wide world to have what I do and who I do \ud83e\udd70 I hope you all had a great holiday season and thank you for any kind wishes and glad tidings and whatnot and am sending them back to you \u2764\ufe0f",
+      "timestamp": "2026-12-31T16:21:04.219000Z"
+    },
     {
       "uri": "at://did:plc:re3v3efkkenazsiy4hv7rhnm/app.bsky.feed.post/3n5xuqtp7zs2g",
       "handle": "eksenbot.bsky.social",
@@ -2987,36 +3017,6 @@
       "handle": "standplaatskrk.pl",
       "text": "\ud83c\udfb5 Now playing: Dinosaur Jr. - Just Like Heaven\n\n#standplaatsmusic",
       "timestamp": "2026-12-13T04:14:36.529711Z"
-    },
-    {
-      "uri": "at://did:plc:yjmjwwgrvspzqdx4d32r4j47/app.bsky.feed.post/3n4jj7quxo22l",
-      "handle": "ociocretino.bsky.social",
-      "text": "Pensei vc tb\nyoutu.be/4WAFdBU88bg?...",
-      "timestamp": "2026-12-13T03:48:13.693000Z"
-    },
-    {
-      "uri": "at://did:plc:oyy5orovxqfhumbqjb5pj54v/app.bsky.feed.post/3n4jiu65kr22r",
-      "handle": "penacho.bsky.social",
-      "text": "fui pra rua beijei gente briguei com gente mas ainda to pensando em dinosaur jr",
-      "timestamp": "2026-12-13T03:41:44.972000Z"
-    },
-    {
-      "uri": "at://did:plc:qlbcbxs5lems6o5e3c4hsdmt/app.bsky.feed.post/3n4j3stjybf2e",
-      "handle": "bbcradio2bot.bsky.social",
-      "text": "BBC Radio 2\nAlternative Sounds of the 90s with Dermot O'Leary\n\nNow Playing\nDinosaur Jr.\nStart Choppin'",
-      "timestamp": "2026-12-12T23:48:20.182041Z"
-    },
-    {
-      "uri": "at://did:plc:6flkd5j7g3dba66b6ao7eoju/app.bsky.feed.post/3n4j3sayywd23",
-      "handle": "radio2.bsky.social",
-      "text": "\u201cStart Choppin'\u201d by Dinosaur Jr. #nowplaying #radio2",
-      "timestamp": "2026-12-12T23:48:02.114000Z"
-    },
-    {
-      "uri": "at://did:plc:wqnidujdtp7jr4ekft2hkei3/app.bsky.feed.post/3n4j2lwd25k2c",
-      "handle": "razorcake.bsky.social",
-      "text": "Razorcake Podcast #978 with Kurt Morris\n\n\"I\u2019ve got some new music here including by Pet Fox, Tired Radio, and Dinosaur Jr. But I\u2019ve been leaning into some older stuff like Engine Down (RIP Jason Wood) and Jawbreaker, too.\"\nrazorcake.org/razorcake-po...",
-      "timestamp": "2026-12-12T23:26:35.939000Z"
     }
   ]
 }
