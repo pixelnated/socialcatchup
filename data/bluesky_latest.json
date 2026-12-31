@@ -14,10 +14,34 @@
   ],
   "retention_days": 180,
   "max_results": 500,
-  "fetched_at_utc": "2026-12-31 06:42 UTC",
-  "fetched_at_iso": "2026-12-31T06:42:17Z",
+  "fetched_at_utc": "2026-12-31 09:33 UTC",
+  "fetched_at_iso": "2026-12-31T09:33:07Z",
   "result_count": 500,
   "posts": [
+    {
+      "uri": "at://did:plc:2zub3jc3rmkfimvv2itvltyq/app.bsky.feed.post/3n5xdx7qngc22",
+      "handle": "agarr45.bsky.social",
+      "text": "Some of my faves there Carl.  I really wish more people knew that Ben Auld's one though. I mean, Grand Prix era TFC with J Mascis on guitar....what's not to like? \ud83c\udfb6",
+      "timestamp": "2026-12-31T09:16:26.566000Z"
+    },
+    {
+      "uri": "at://did:plc:iiunbapikniosaz7enszbvjs/app.bsky.feed.post/3n5xdwxorhs24",
+      "handle": "lo-shaun.bsky.social",
+      "text": "El meu any musical amb n\u00fameros:\n- 67 discs comprats aquest any (26 dels quals editats aquest any)\n- 31 singles dels anys 60 i 70 que em van donar\n- 17 concerts, festivals, saraus o activitats musicals en directe \n\nDels discs del 26 em quedo amb el darrer de Dinosaur Jr,  l\u2019edici\u00f3 dels Cramps de \u2026..",
+      "timestamp": "2026-12-31T09:16:18.114000Z"
+    },
+    {
+      "uri": "at://did:plc:4g4ywsjrojbwohg7sc2bmynk/app.bsky.feed.post/3n5x4hvvoyt2o",
+      "handle": "chirp-playlist.bsky.social",
+      "text": "Song: Feel the Pain\nArtist: Dinosaur Jr.\nAlbum: Without a Sound\nLabel: Reprise\nTime: 1:01 AM\nDJ: NiteOwl",
+      "timestamp": "2026-12-31T07:02:36.593000Z"
+    },
+    {
+      "uri": "at://did:plc:2p2mhxoxrm26o3y6jnegvb6e/app.bsky.feed.post/3n5x47ioe522r",
+      "handle": "joelnb.bsky.social",
+      "text": "31 Dec 26: Lou Barlow - Mary\n\nwww.youtube.com/watch?v=LhLN...",
+      "timestamp": "2026-12-31T06:57:54.429000Z"
+    },
     {
       "uri": "at://did:plc:4jvrgkf65mxh75lws3ckwb2x/app.bsky.feed.post/3n5x32ci76n2j",
       "handle": "radiok-playlist.bsky.social",
@@ -2993,30 +3017,6 @@
       "handle": "doubledrat.bsky.social",
       "text": "Rock paper scissors",
       "timestamp": "2026-12-12T20:12:30.642000Z"
-    },
-    {
-      "uri": "at://did:plc:qbolwlvl54ldbpik45rlqyg5/app.bsky.feed.post/3n4ipfctokc2f",
-      "handle": "rachelevil.bsky.social",
-      "text": "Posting a different song I love every day until I don't feel like it anymore.\n\nDay 1093\n\n\"Freak Scene\" by Dinosaur Jr\n\nwww.youtube.com/watch?v=5eO6...",
-      "timestamp": "2026-12-12T20:06:03.029000Z"
-    },
-    {
-      "uri": "at://did:plc:ayprqltgtsnuk5rsdgpk4dpg/app.bsky.feed.post/3n4inhgc7y226",
-      "handle": "nowonfuzzy.bsky.social",
-      "text": "\ud83d\udcbf Start Choppin\n\ud83c\udfb5 Dinosaur Jr\n\nOn air now, online and on DAB in East London and Essex (presenters wanted). If you like this kind of music then follow @fuzzyradio.co.uk\n\n#NowPlaying #FuzzyRadio\nfuzzyradio.co.uk/listen-live/",
-      "timestamp": "2026-12-12T19:31:25.215000Z"
-    },
-    {
-      "uri": "at://did:plc:zg3glxmrfqlcrlguunxvoy3l/app.bsky.feed.post/3n4imvcw57s2e",
-      "handle": "michaelrmuller.bsky.social",
-      "text": "Orange Juice Newton, Celine Dijon, King Tubbeans, Big Daddy Kane Sugar, King Crimsoup, Interpollack, Nia ArChives, Roni Biggie Size Fries, Yoghurt La Tengo, Dinosaur Jr. Bacon Cheeseburger, Janelle Monayonaise, Sun City Girlasagna, Biscuit Copy, Imagine Dragons Fruit, Harvey Milk of Magnesia",
-      "timestamp": "2026-12-12T19:21:18.756000Z"
-    },
-    {
-      "uri": "at://did:plc:twmwrj3bhvj4i4zpslq3uif3/app.bsky.feed.post/3n4ifgr4ki22a",
-      "handle": "phlogiston1.bsky.social",
-      "text": "Need to hit eBay for a floppy drive or minidisc player\u2026 www.theverge.com/entertainmen...",
-      "timestamp": "2026-12-12T17:07:54.136000Z"
     }
   ]
 }
