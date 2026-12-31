@@ -14,10 +14,28 @@
   ],
   "retention_days": 180,
   "max_results": 500,
-  "fetched_at_utc": "2026-12-31 09:33 UTC",
-  "fetched_at_iso": "2026-12-31T09:33:07Z",
+  "fetched_at_utc": "2026-12-31 12:36 UTC",
+  "fetched_at_iso": "2026-12-31T12:36:02Z",
   "result_count": 500,
   "posts": [
+    {
+      "uri": "at://did:plc:6fnitqtsvgxde2vxtpztmxgk/app.bsky.feed.post/3n5xlsa4pps2x",
+      "handle": "thntrecords.bsky.social",
+      "text": "We go on with 28 new and not-so new additions by: \n* @thelosttrades.bsky.social\n* Michelly Possu\n* The Valerie Solanas \n* Jethro Tull\n* Simon Hodges\n* @qotsa-official.bsky.social \n* @wearephantomplanet.bsky.social \n* Nimbus Cart\n* Sebadoh\n* Ben Trexel / Amacio Favor\n\ud83c\udfa4\ud83c\udfb8\ud83d\udd0a",
+      "timestamp": "2026-12-31T11:36:46.022000Z"
+    },
+    {
+      "uri": "at://did:plc:tq5siybalgxn3odq43b43moz/app.bsky.feed.post/3n5xjlavzei22",
+      "handle": "wnxp-playlist.bsky.social",
+      "text": "Song: Several Got Away\nArtist: Dinosaur Jr.\nAlbum: There Near (2026)\nLabel: Jagjaguwar\nTime: 4:56 am",
+      "timestamp": "2026-12-31T10:57:07.437000Z"
+    },
+    {
+      "uri": "at://did:plc:iico5ihskmlzkrdzd6mwvuty/app.bsky.feed.post/3n5xfnnlrrc2q",
+      "handle": "lossless.net",
+      "text": "Another good year of monthly listening.",
+      "timestamp": "2026-12-31T09:46:53.024000Z"
+    },
     {
       "uri": "at://did:plc:2zub3jc3rmkfimvv2itvltyq/app.bsky.feed.post/3n5xdx7qngc22",
       "handle": "agarr45.bsky.social",
@@ -2999,24 +3017,6 @@
       "handle": "unklemunkle.bsky.social",
       "text": "On the headphones. \nStill sounds just as good 30 years on and thankfully not giving me flashbacks of my time as the world's most awkward 15 year old.",
       "timestamp": "2026-12-12T23:08:57.732000Z"
-    },
-    {
-      "uri": "at://did:plc:iop7wcv4chhdrevcmv65k67r/app.bsky.feed.post/3n4irnwbgwk2u",
-      "handle": "nickrathert.com",
-      "text": "Eminems \nPearl Strawberry Jam\nDinosaur Jr Mints\nFatboy Slim Jim\nChocolate Cake\nSponge Cake\nGraham Cracker\nKenny Yule Loggins\nReel Big Swedish Fish\nNot Poison",
-      "timestamp": "2026-12-12T20:46:39.320000Z"
-    },
-    {
-      "uri": "at://did:plc:2ekrqfdiavczxlxvlnor6zff/app.bsky.feed.post/3n4iq62linc24",
-      "handle": "kairimiyu.bsky.social",
-      "text": "Let It Ride \u00b7 Dinosaur Jr.\n\nyoutu.be/pMV2ia1t_tE",
-      "timestamp": "2026-12-12T20:19:53.233000Z"
-    },
-    {
-      "uri": "at://did:plc:wb3uugiv7q2tfdtubjz2ht5z/app.bsky.feed.post/3n4ipquiouk2o",
-      "handle": "doubledrat.bsky.social",
-      "text": "Rock paper scissors",
-      "timestamp": "2026-12-12T20:12:30.642000Z"
     }
   ]
 }
