@@ -3,10 +3,64 @@
   "query": "\"dinosaur jr\" OR mascis OR \"j mascis\" OR \"jmascis\" OR sebadoh OR \"lou Barlow\" OR \"dinosaurjr\"",
   "max_results": 500,
   "retention_days": 365,
-  "fetched_at_utc": "2026-12-31 00:05 UTC",
-  "fetched_at_iso": "2026-12-31T00:05:11Z",
-  "result_count": 114,
+  "fetched_at_utc": "2026-12-31 12:03 UTC",
+  "fetched_at_iso": "2026-12-31T12:03:24Z",
+  "result_count": 121,
   "videos": [
+    {
+      "video_id": "tMnQy2tHUzI",
+      "title": "Freak Scene by Dinosaur Jr. (Guitar Cover) #alternativerock #grunge #guitarcover",
+      "description": "",
+      "published_at": "2026-12-31T05:28:24Z",
+      "channel_title": "Bladegazer",
+      "channel_id": "UCK9KOUaH9sbIp_apuqTV9ow",
+      "thumbnail_url": "https://i.ytimg.com/vi/tMnQy2tHUzI/hqdefault.jpg"
+    },
+    {
+      "video_id": "JJY9j-IXLEM",
+      "title": "garrrr Reacts to Dinosaur Jr. - &quot;Don&#39;t&quot;",
+      "description": "Full video here: https://www.youtube.com/watch?v=joJCM7u5rBY Listening and Reacting to Dinosaur Jr. - \"Don't\" ...",
+      "published_at": "2026-12-31T03:42:32Z",
+      "channel_title": "Alku2ezio",
+      "channel_id": "UCRMlfxX-jesYf01EmLhg-Cg",
+      "thumbnail_url": "https://i.ytimg.com/vi/JJY9j-IXLEM/hqdefault.jpg"
+    },
+    {
+      "video_id": "2M5AmniiWbE",
+      "title": "garrrr Reacts to Dinosaur Jr. - &quot;Let It Ride&quot;",
+      "description": "Full video here: https://www.youtube.com/watch?v=joJCM7u5rBY Listening and Reacting to Dinosaur Jr. - \"Let It Ride\" ...",
+      "published_at": "2026-12-31T03:42:32Z",
+      "channel_title": "Alku2ezio",
+      "channel_id": "UCRMlfxX-jesYf01EmLhg-Cg",
+      "thumbnail_url": "https://i.ytimg.com/vi/2M5AmniiWbE/hqdefault.jpg"
+    },
+    {
+      "video_id": "joJCM7u5rBY",
+      "title": "garrrr Reacts to Dinosaur Jr. - &quot;Bug,&quot; B-Sides from &quot;Fossils&quot; and a couple of Comps",
+      "description": "Listening and Reacting to Dinosaur Jr.'s chaotic 3rd album \"Bug,\" plus \"Bug\" session outtakes from \"Fossils\" and a couple of ...",
+      "published_at": "2026-12-31T03:26:01Z",
+      "channel_title": "Alku2ezio",
+      "channel_id": "UCRMlfxX-jesYf01EmLhg-Cg",
+      "thumbnail_url": "https://i.ytimg.com/vi/joJCM7u5rBY/hqdefault.jpg"
+    },
+    {
+      "video_id": "JlyPNdnOwN0",
+      "title": "\u043a\u0438\u0440\u0438\u043b \u043e\u0431\u0440\u0430\u0437\u0438\u043d\u0430, \u044d\u043c\u0438\u043b\u044c \u0430\u043f\u0447\u0445\u0438 \u2013 HOME GOTH (2026) #gothic #slackerrock #indierock #dinosaurjr #newyear",
+      "description": "\u043d\u043e\u0432\u043e\u0433\u043e\u0434\u043d\u044f\u044f \u0445\u0438\u0442\u044f\u0440\u0430=",
+      "published_at": "2026-12-31T00:39:24Z",
+      "channel_title": "viemfella 47",
+      "channel_id": "UCTHohqE0D0J8CDEIYYdhUMg",
+      "thumbnail_url": "https://i.ytimg.com/vi/JlyPNdnOwN0/hqdefault.jpg"
+    },
+    {
+      "video_id": "LVL_V93FS38",
+      "title": "Why J Mascis &amp; Prince Should Have Collaborated | Grasshopper",
+      "description": "Grasshopper shares why Dinosaur Jr.'s J Mascis and Prince are two of his favorite guitarists and why the \"purple wizards\" should ...",
+      "published_at": "2026-12-31T00:27:55Z",
+      "channel_title": "Grasshopper TV",
+      "channel_id": "UC0t7En4itLbFDJprHg_nnaw",
+      "thumbnail_url": "https://i.ytimg.com/vi/LVL_V93FS38/hqdefault.jpg"
+    },
     {
       "video_id": "jRatSioK9Ho",
       "title": "The Lung live from 1988 #dinosaurjr #archive #rockmusic #foryou",
@@ -134,6 +188,15 @@
       "thumbnail_url": "https://i.ytimg.com/vi/tP70zCePkqk/hqdefault.jpg"
     },
     {
+      "video_id": "9r3WTNIqacs",
+      "title": "Dinosaur Jr. - Sweep It Into Space (2026 Remaster)",
+      "description": "A personally made EQ remaster of Dinosaur Jr.'s Sweep It Into Space-- a great record that was severely hampered by bad mixing.",
+      "published_at": "2026-12-28T03:44:16Z",
+      "channel_title": "AILM Audio",
+      "channel_id": "UCsO5UqpcU0Pppm2OlF-mtfQ",
+      "thumbnail_url": "https://i.ytimg.com/vi/9r3WTNIqacs/hqdefault.jpg"
+    },
+    {
       "video_id": "ZOVLjgYPN-c",
       "title": "Dinosaur Jr.",
       "description": "",
@@ -177,6 +240,15 @@
       "channel_title": "dinosaurjnr",
       "channel_id": "UCfo74Lcf9bcQJd2MMq-XBzw",
       "thumbnail_url": "https://i.ytimg.com/vi/XHKzFSPX1K0/hqdefault.jpg"
+    },
+    {
+      "video_id": "o7cK68cyX9k",
+      "title": "\u30ed\u30b4\u306e\u8272\u3060\u3051\u3058\u3083\u306a\u3044\uff1fDINOSAUR Jr.\u300cGREEN MIND\u300d\u306e\u7d2b\u6587\u5b57\u3068\u7dd1\u6587\u5b57\u306e\u9055\u3044",
+      "description": "DINOSAUR Jr.\u306e\u540d\u4f5c\u300cGREEN MIND\u300d\u3002 \u7d2b\u6587\u5b57\u3068\u7dd1\u6587\u5b57\u3067\u306f\u3001\u30ed\u30b4\u306e\u8272\u3060\u3051\u3067\u306a\u304f\u5199\u771f\u306e\u30d7\u30ea\u30f3\u30c8\u306b\u3082\u9055\u3044\u304c\u3042\u308a\u307e\u3059\u3002 \u30d0\u30f3\u30c9 ...",
+      "published_at": "2026-12-26T10:00:13Z",
+      "channel_title": "Luxury&Vintage Kasacolle\u3010\u30ab\u30b5\u30b3\u30ec\u3011\u516c\u5f0f\u30c1\u30e3\u30f3\u30cd\u30eb",
+      "channel_id": "UC4dIZg1TVhgvkfllXfzkMKw",
+      "thumbnail_url": "https://i.ytimg.com/vi/o7cK68cyX9k/hqdefault.jpg"
     },
     {
       "video_id": "2eisVJDg6FQ",
@@ -240,15 +312,6 @@
       "channel_title": "Low End University",
       "channel_id": "UC3TqK2sSktlk7CmXGpw7_Cg",
       "thumbnail_url": "https://i.ytimg.com/vi/LUNzn-EjpKg/hqdefault.jpg"
-    },
-    {
-      "video_id": "lagHT7pRwUA",
-      "title": "@dinosaurjrtv  \u2014 Farm ROCKS!",
-      "description": "DINOSAUR JR. \u2014 Farm I can't speak in volumes about this band. I don't even remember how I got into them. But I know what I like ...",
-      "published_at": "2026-12-22T16:14:49Z",
-      "channel_title": "CirdecSongs",
-      "channel_id": "UClXlJsRp1mQa8AN1RM3mBDQ",
-      "thumbnail_url": "https://i.ytimg.com/vi/lagHT7pRwUA/hqdefault.jpg"
     },
     {
       "video_id": "BaU_tv81tXw",
@@ -323,6 +386,15 @@
       "thumbnail_url": "https://i.ytimg.com/vi/3NpxZ5d3lss/hqdefault.jpg"
     },
     {
+      "video_id": "qwU28HouMC0",
+      "title": "J Mascis live @ Irving Plaza.",
+      "description": "12/11/26 NYC Jesse Malins Annual Christmas Show.",
+      "published_at": "2026-12-12T21:59:25Z",
+      "channel_title": "Maria G",
+      "channel_id": "UCZCn-VxWOGNWKHGZQGpTbuA",
+      "thumbnail_url": "https://i.ytimg.com/vi/qwU28HouMC0/hqdefault.jpg"
+    },
+    {
       "video_id": "hl_kpfU1Qw8",
       "title": "DINOSAUR JR. performing &quot;The Wagon&quot; with Don Fleming at the Bowery Ballroom!",
       "description": "Dino Jr. and Don Fleming were special guests at Yo La Tengo Hanukkah at the Bowery Ballroom on Dec 9, 2026. #JMascis ...",
@@ -339,6 +411,15 @@
       "channel_title": "Autonomy16",
       "channel_id": "UCmKDIqaBiGGgLV_yADWY0IQ",
       "thumbnail_url": "https://i.ytimg.com/vi/YFbU1TKEgyk/hqdefault.jpg"
+    },
+    {
+      "video_id": "mmCPYXyt3Pk",
+      "title": "Dinosaur Jr.- Feel the Pain, 2026 YLT Hanukkah Night 6, Bowery Ballroom, NYC (12.09.26)",
+      "description": "Dinosaur Jr. Song: Feel the Pain 2026 YLT Hanukkah Night 6 Bowery Ballroom 12.09.26.",
+      "published_at": "2026-12-10T14:34:02Z",
+      "channel_title": "Mark Riley",
+      "channel_id": "UCxYKX91zLcDxk8VTtZOBcKA",
+      "thumbnail_url": "https://i.ytimg.com/vi/mmCPYXyt3Pk/hqdefault.jpg"
     },
     {
       "video_id": "IhquJ83c9wQ",
@@ -375,15 +456,6 @@
       "channel_title": "nicolle.mp3",
       "channel_id": "UCEqd1m56drOQRYkgZK-puzg",
       "thumbnail_url": "https://i.ytimg.com/vi/hXs1iATaxGg/hqdefault.jpg"
-    },
-    {
-      "video_id": "Xn4rOflGOxY",
-      "title": "When did the faith break the faithful? #dinosaurjr #loubarlow #jmascis #livemusic",
-      "description": "Video by Syd through Fan Moments!",
-      "published_at": "2026-12-08T22:20:37Z",
-      "channel_title": "dinosaurjnr",
-      "channel_id": "UCfo74Lcf9bcQJd2MMq-XBzw",
-      "thumbnail_url": "https://i.ytimg.com/vi/Xn4rOflGOxY/hqdefault.jpg"
     },
     {
       "video_id": "bEYMizfuqxk",
@@ -449,15 +521,6 @@
       "thumbnail_url": "https://i.ytimg.com/vi/SzJE3WQ4lAQ/hqdefault.jpg"
     },
     {
-      "video_id": "V-bAG5ZbHz0",
-      "title": "Dinosaur Jr. - Concert Flashback (2026)",
-      "description": "music #100Songs #concert #dinosaurjr.",
-      "published_at": "2026-12-01T23:00:36Z",
-      "channel_title": "NorCal Live",
-      "channel_id": "UCHOIeBCKD2vOiylvuli9pzg",
-      "thumbnail_url": "https://i.ytimg.com/vi/V-bAG5ZbHz0/hqdefault.jpg"
-    },
-    {
       "video_id": "o_qBRSeQd3o",
       "title": "Dinosaur Jr.&#39;s &quot;What&#39;s In My Bag?&quot; | Amoeba Music",
       "description": "Dinosaur Jr. go record shopping at Amoeba Hollywood in this \"What's In My Bag?\" episode. Murph, Lou Barlow, and J Mascis talk ...",
@@ -521,6 +584,15 @@
       "thumbnail_url": "https://i.ytimg.com/vi/oHw9c6sE2FE/hqdefault.jpg"
     },
     {
+      "video_id": "FZ3IRZCxDnM",
+      "title": "I Feel O.K. (BBC Live Version, Radio 1)",
+      "description": "Provided to YouTube by Sub Pop Records I Feel O.K. (BBC Live Version, Radio 1) \u00b7 Sebadoh Harmacy \u2117 2026 BBC, under ...",
+      "published_at": "2026-11-19T10:28:39Z",
+      "channel_title": "Sebadoh - Topic",
+      "channel_id": "UCju-EvozsD8gGa6ggnmwbkg",
+      "thumbnail_url": "https://i.ytimg.com/vi/FZ3IRZCxDnM/hqdefault.jpg"
+    },
+    {
       "video_id": "2kP6JCGoeHw",
       "title": "Mind Reader (Live)",
       "description": "Provided to YouTube by Sub Pop Records Mind Reader (Live) \u00b7 Sebadoh Harmacy \u2117 2026 Sub Pop Records Released on: ...",
@@ -528,15 +600,6 @@
       "channel_title": "Sebadoh - Topic",
       "channel_id": "UCju-EvozsD8gGa6ggnmwbkg",
       "thumbnail_url": "https://i.ytimg.com/vi/2kP6JCGoeHw/hqdefault.jpg"
-    },
-    {
-      "video_id": "tsjlSda0WLQ",
-      "title": "Prince-S",
-      "description": "Provided to YouTube by Sub Pop Records Prince-S \u00b7 Sebadoh Harmacy \u2117 1996 Sub Pop Records Released on: 2026-11-20 ...",
-      "published_at": "2026-11-19T10:28:38Z",
-      "channel_title": "Sebadoh - Topic",
-      "channel_id": "UCju-EvozsD8gGa6ggnmwbkg",
-      "thumbnail_url": "https://i.ytimg.com/vi/tsjlSda0WLQ/hqdefault.jpg"
     },
     {
       "video_id": "qnu_PiVFfeQ",
