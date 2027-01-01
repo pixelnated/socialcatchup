@@ -14,10 +14,52 @@
   ],
   "retention_days": 180,
   "max_results": 500,
-  "fetched_at_utc": "2027-01-01 15:33 UTC",
-  "fetched_at_iso": "2027-01-01T15:33:42Z",
+  "fetched_at_utc": "2027-01-01 18:33 UTC",
+  "fetched_at_iso": "2027-01-01T18:33:03Z",
   "result_count": 500,
   "posts": [
+    {
+      "uri": "at://did:plc:ulktti6yoduyveqbgjh6zuky/app.bsky.feed.post/3n62sjoja2s2g",
+      "handle": "bartlebooth45.bsky.social",
+      "text": "This week I have mostly been listening to",
+      "timestamp": "2027-01-01T18:15:17.629000Z"
+    },
+    {
+      "uri": "at://did:plc:lgy6mjdja6stoqubg4em5dnz/app.bsky.feed.post/3n62s2vlirc2h",
+      "handle": "timmcintyre11.bsky.social",
+      "text": "Friday sounds\u2026when music brain says double down on that noise you silly mofo.\ud83d\udc4a\ud83c\udfb6\n\nDinosaur Jr. - Budge\n\nyoutu.be/EzCGccNuvDE?...",
+      "timestamp": "2027-01-01T18:07:01.729000Z"
+    },
+    {
+      "uri": "at://did:plc:3wwqhr4nwg4golhrpvgbgmk2/app.bsky.feed.post/3n62qou52h22l",
+      "handle": "mikeblue2.bsky.social",
+      "text": "Tickets purchased so far - Wynton Marsalis, Duane Betts and Dinosaur Jr.",
+      "timestamp": "2027-01-01T17:42:23.812000Z"
+    },
+    {
+      "uri": "at://did:plc:lgy6mjdja6stoqubg4em5dnz/app.bsky.feed.post/3n62qhtsrek2h",
+      "handle": "timmcintyre11.bsky.social",
+      "text": "Friday sounds\u2026when music brain heads for the ditch and says crank that shit up.\ud83d\udc4a\ud83c\udfb6\n\nDinosaur Jr. - Freak Scene\n\nyoutu.be/5eO6up9Gpv0?...",
+      "timestamp": "2027-01-01T17:38:28.593000Z"
+    },
+    {
+      "uri": "at://did:plc:gz3wsaxnjrwqaopamop66pnk/app.bsky.feed.post/3n62ofijule2b",
+      "handle": "guitar-world.bsky.social",
+      "text": "J Mascis on playing with Pete Townshend and Lou Reed, and his hatred of guitar cases www.guitarworld.com/artists/guit...",
+      "timestamp": "2027-01-01T17:01:19.220632Z"
+    },
+    {
+      "uri": "at://did:plc:awxfhpz4xsqihdmycz65h3jz/app.bsky.feed.post/3n62riaufwtp2",
+      "handle": "guitarworld.com.web.brid.gy",
+      "text": "",
+      "timestamp": "2027-01-01T17:00:00Z"
+    },
+    {
+      "uri": "at://did:plc:vsqbiurxpo6f73zaq6n2ga4b/app.bsky.feed.post/3n62npbntk22z",
+      "handle": "iammudlet.bsky.social",
+      "text": "Damn my lack of taste\n\nyoutu.be/PBsfuN7kefE?...",
+      "timestamp": "2027-01-01T16:48:56.768000Z"
+    },
     {
       "uri": "at://did:plc:axkmzmpw7mbtkvivxpabo76u/app.bsky.feed.post/3n62awo2wbc2f",
       "handle": "lucasgracc.bsky.social",
@@ -2975,48 +3017,6 @@
       "handle": "rockballe.bsky.social",
       "text": "J Mascis og co. udgiver p\u00e5 floppy disc og MiniDisc. \n\nHvor indie kan man blive??\n\nI den anledning, de 10 bedste sange med Dinosaur jr. i alfabetisk r\u00e6kkef\u00f8lge:\n\nBe a Part\nGarden\nI Ran Away\nI Walk For Miles\nLittle Fury Things\nLove Is\u2026\nPieces\nQuicksand (Wagon Reprise)\nWatch the Corners\nYeah We Know",
       "timestamp": "2026-12-14T16:27:22.672000Z"
-    },
-    {
-      "uri": "at://did:plc:fpbjexmdupe4l2ngpa74dx5j/app.bsky.feed.post/3n4ncqg3e3t23",
-      "handle": "wxpn-now-playing.bsky.social",
-      "text": "\ud83c\udfb5 \u201cIn a Jar\u201d by Dinosaur Jr\n\ud83d\udcbf You're Living All Over Me",
-      "timestamp": "2026-12-14T16:02:55.382778Z"
-    },
-    {
-      "uri": "at://did:plc:e3lkbuinrdsheptr6d4ztagp/app.bsky.feed.post/3n4nbl3cqph2r",
-      "handle": "robinbannks.com",
-      "text": "You\u2019re Living All Over\u00a0Me\n\n#dinosaurjr #yourelivingalloverme #eightiesrock #rock #rockmusic #music #musicsky #musiciansky #altrock #alternativerock #indierock #grunge #jmascis Dinosaur Jr. release their second album on December 14, 1987. It's one of the more important albums -- a key building block\u2026",
-      "timestamp": "2026-12-14T15:42:02Z"
-    },
-    {
-      "uri": "at://did:plc:6smdztjrq7bjjlojkrnpcnxm/app.bsky.feed.post/3n4namxuu2j25",
-      "handle": "worbler.bsky.social",
-      "text": "now playing on uncertain.fm \u00bb\u00a0Dinosaur Jr., \"Start Choppin\"",
-      "timestamp": "2026-12-14T15:25:12.094273Z"
-    },
-    {
-      "uri": "at://did:plc:lavh7wfoehz4udlhl6onhc7e/app.bsky.feed.post/3n4na3koa5726",
-      "handle": "thelineofbestfit.com",
-      "text": "Dinosaur Jr. released their new album There Near at the end of August. Now, they've made it available on the semi-obsolete floppy disc and MiniDisc formats via their website.",
-      "timestamp": "2026-12-14T15:15:27.580000Z"
-    },
-    {
-      "uri": "at://did:plc:u56xlxa42zm7ab4glbvp24hd/app.bsky.feed.post/3n4n7avb3g427",
-      "handle": "3313books.bsky.social",
-      "text": "On this day in 1987, Dinosaur Jr. released a blueprint for alternative rock. Through interviews with band members and their friends, Nick Attfield's 33 1/3 shows how You're Living All Over Me inspired a whole new wave of alt-rockers.\n\nGet your copy: https://bit.ly/49h64NL",
-      "timestamp": "2026-12-14T15:00:33.268301Z"
-    },
-    {
-      "uri": "at://did:plc:xj5yoim6udkqdp6smrlkjomx/app.bsky.feed.post/3n4n6atmcqk2u",
-      "handle": "440370.bsky.social",
-      "text": "youtu.be/2_Z3ed46qtA",
-      "timestamp": "2026-12-14T14:42:37.921000Z"
-    },
-    {
-      "uri": "at://did:plc:cmhan4ysxob7daextrow56zb/app.bsky.feed.post/3n4n4rap7r227",
-      "handle": "slaanice.bsky.social",
-      "text": "for @surber.bsky.social and the real bucket heads\n\nmusic.youtube.com/watch?v=8Td3...",
-      "timestamp": "2026-12-14T14:16:01.031000Z"
     }
   ]
 }
