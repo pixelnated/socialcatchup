@@ -3,10 +3,37 @@
   "query": "\"dinosaur jr\" OR mascis OR \"j mascis\" OR \"jmascis\" OR sebadoh OR \"lou Barlow\" OR \"dinosaurjr\"",
   "max_results": 500,
   "retention_days": 365,
-  "fetched_at_utc": "2026-12-31 12:03 UTC",
-  "fetched_at_iso": "2026-12-31T12:03:24Z",
-  "result_count": 121,
+  "fetched_at_utc": "2027-01-01 00:05 UTC",
+  "fetched_at_iso": "2027-01-01T00:05:23Z",
+  "result_count": 118,
   "videos": [
+    {
+      "video_id": "DOHXlK__JLI",
+      "title": "Alexa in the box! Gumtree is insane #dinosaurjr #thenational #bigthief #newmusic #fyp #newyear #2027",
+      "description": "",
+      "published_at": "2026-12-31T21:17:15Z",
+      "channel_title": "Yaz Le\u00f3n",
+      "channel_id": "UCJvUf9xoD143T4034mGTVkw",
+      "thumbnail_url": "https://i.ytimg.com/vi/DOHXlK__JLI/hqdefault.jpg"
+    },
+    {
+      "video_id": "KxPjv_kRavo",
+      "title": "Sebadoh \u2013 Got It (Unofficial Music Video) | Meta Muse Video 2 | Josh Graff",
+      "description": "A day in the life of a man finding unexpected beauty, humor and meaning in his surroundings. An AI music video by Josh Graff, ...",
+      "published_at": "2026-12-31T15:54:09Z",
+      "channel_title": "Josh Graff",
+      "channel_id": "UC62LbepLgq_ePiWzR7P73yg",
+      "thumbnail_url": "https://i.ytimg.com/vi/KxPjv_kRavo/hqdefault.jpg"
+    },
+    {
+      "video_id": "_OumMY4Po7Y",
+      "title": "Dinosaur Jr. ft. Del the Funky Homosapien - The missing link (bass)",
+      "description": "",
+      "published_at": "2026-12-31T13:53:34Z",
+      "channel_title": "Ozonk",
+      "channel_id": "UCx5vUQ83n32GQROfydoT7Cw",
+      "thumbnail_url": "https://i.ytimg.com/vi/_OumMY4Po7Y/hqdefault.jpg"
+    },
     {
       "video_id": "tMnQy2tHUzI",
       "title": "Freak Scene by Dinosaur Jr. (Guitar Cover) #alternativerock #grunge #guitarcover",
@@ -126,7 +153,7 @@
     },
     {
       "video_id": "Q1RW-ZFiwp8",
-      "title": "Pick Me Up- Dinosaur Jr (Drum-Along 42)",
+      "title": "Pick Me Up- Dinosaur Jr (Drum Cover 42)",
       "description": "",
       "published_at": "2026-12-29T08:08:26Z",
       "channel_title": "Colemans-Drumming",
@@ -204,15 +231,6 @@
       "channel_title": "Fun With Trish",
       "channel_id": "UCDyOVAIg7JG4gOPbM-5QUeQ",
       "thumbnail_url": "https://i.ytimg.com/vi/ZOVLjgYPN-c/hqdefault.jpg"
-    },
-    {
-      "video_id": "cla_crlPiSo",
-      "title": "Out There - Dinosaur Jr cover",
-      "description": "",
-      "published_at": "2026-12-27T22:48:13Z",
-      "channel_title": "Dylan Grey",
-      "channel_id": "UC6NFqlUj6hzsteDGF4iEPNA",
-      "thumbnail_url": "https://i.ytimg.com/vi/cla_crlPiSo/hqdefault.jpg"
     },
     {
       "video_id": "9Ege4Y0unaQ",
@@ -305,15 +323,6 @@
       "thumbnail_url": "https://i.ytimg.com/vi/TRCuK3j3ezI/hqdefault.jpg"
     },
     {
-      "video_id": "LUNzn-EjpKg",
-      "title": "Bass Teacher REACTS to \u201cThe Lung\u201d by Dinosaur Jr.",
-      "description": "",
-      "published_at": "2026-12-22T22:38:42Z",
-      "channel_title": "Low End University",
-      "channel_id": "UC3TqK2sSktlk7CmXGpw7_Cg",
-      "thumbnail_url": "https://i.ytimg.com/vi/LUNzn-EjpKg/hqdefault.jpg"
-    },
-    {
       "video_id": "BaU_tv81tXw",
       "title": "\ud83d\udc7d #dinosaurjr #thecure #justlikeheaven #rockmusic video by Matt",
       "description": "",
@@ -359,15 +368,6 @@
       "thumbnail_url": "https://i.ytimg.com/vi/l2D789J0VtM/hqdefault.jpg"
     },
     {
-      "video_id": "8ssfafRrSSk",
-      "title": "Dinosaur Jr. - Whatever&#39;s Cool with Me (1991) [Full album]",
-      "description": "",
-      "published_at": "2026-12-14T15:00:25Z",
-      "channel_title": "Islasur",
-      "channel_id": "UCUgvEmEqMjdcSn08rs2exjg",
-      "thumbnail_url": "https://i.ytimg.com/vi/8ssfafRrSSk/hqdefault.jpg"
-    },
-    {
       "video_id": "Do_rAweilr4",
       "title": "14 December 2026",
       "description": "band #music #dinosaurjr #newsong #newband #pieses @dinosaurjrtv.",
@@ -384,15 +384,6 @@
       "channel_title": "ALTERSTATE",
       "channel_id": "UCsuqfYnWNam__kDe7hcMnOQ",
       "thumbnail_url": "https://i.ytimg.com/vi/3NpxZ5d3lss/hqdefault.jpg"
-    },
-    {
-      "video_id": "qwU28HouMC0",
-      "title": "J Mascis live @ Irving Plaza.",
-      "description": "12/11/26 NYC Jesse Malins Annual Christmas Show.",
-      "published_at": "2026-12-12T21:59:25Z",
-      "channel_title": "Maria G",
-      "channel_id": "UCZCn-VxWOGNWKHGZQGpTbuA",
-      "thumbnail_url": "https://i.ytimg.com/vi/qwU28HouMC0/hqdefault.jpg"
     },
     {
       "video_id": "hl_kpfU1Qw8",
@@ -458,6 +449,15 @@
       "thumbnail_url": "https://i.ytimg.com/vi/hXs1iATaxGg/hqdefault.jpg"
     },
     {
+      "video_id": "Xn4rOflGOxY",
+      "title": "When did the faith break the faithful? #dinosaurjr #loubarlow #jmascis #livemusic",
+      "description": "Video by Syd through Fan Moments!",
+      "published_at": "2026-12-08T22:20:37Z",
+      "channel_title": "dinosaurjnr",
+      "channel_id": "UCfo74Lcf9bcQJd2MMq-XBzw",
+      "thumbnail_url": "https://i.ytimg.com/vi/Xn4rOflGOxY/hqdefault.jpg"
+    },
+    {
       "video_id": "bEYMizfuqxk",
       "title": "Por qu\u00e9 sacaron a Lou Barlow de Dinosaur Jr en 1989 y por qu\u00e9 regres\u00f3 despu\u00e9s a seguir tocando?",
       "description": "Por qu\u00e9 sacaron a Lou Barlow de Dinosaur Jr en 1989 y por qu\u00e9 regres\u00f3 despu\u00e9s a seguir tocando? #losruckers #dinosaurjr ...",
@@ -512,15 +512,6 @@
       "thumbnail_url": "https://i.ytimg.com/vi/DZT0f6hZ7Y8/hqdefault.jpg"
     },
     {
-      "video_id": "SzJE3WQ4lAQ",
-      "title": "Dinosaur Jr. L. Barlow on Vocals - Blowin&#39; Up (NEW SONG). Live. Front row. Bellwether, LA.16/10/2026",
-      "description": "\"Blowin' Up\" (Live performance \u2014 Front row) Bassist Lou Barlow steps up to the mic to lead a melodic, R.E.M.-tinged protest ...",
-      "published_at": "2026-12-02T01:58:22Z",
-      "channel_title": "Yan Foss",
-      "channel_id": "UCUc42dR1Q8IMgyyJ3QBXtvw",
-      "thumbnail_url": "https://i.ytimg.com/vi/SzJE3WQ4lAQ/hqdefault.jpg"
-    },
-    {
       "video_id": "o_qBRSeQd3o",
       "title": "Dinosaur Jr.&#39;s &quot;What&#39;s In My Bag?&quot; | Amoeba Music",
       "description": "Dinosaur Jr. go record shopping at Amoeba Hollywood in this \"What's In My Bag?\" episode. Murph, Lou Barlow, and J Mascis talk ...",
@@ -546,15 +537,6 @@
       "channel_title": "The Red Channel",
       "channel_id": "UCdE2adI9xR0iu4YQ-p6rQyQ",
       "thumbnail_url": "https://i.ytimg.com/vi/DiOJuwxremc/hqdefault.jpg"
-    },
-    {
-      "video_id": "ixLZCcPiSZU",
-      "title": "Green Mind (Live, Maxwell&#39;s, Hoboken, NJ, 17 January 1991)",
-      "description": "Provided to YouTube by Cherry Red Records Green Mind (Live, Maxwell's, Hoboken, NJ, 17 January 1991) \u00b7 Dinosaur Jr.",
-      "published_at": "2026-11-26T10:00:05Z",
-      "channel_title": "Dinosaur Jr - Topic",
-      "channel_id": "UCIhZQ-Z3wMKtMVJ7k9gc-gA",
-      "thumbnail_url": "https://i.ytimg.com/vi/ixLZCcPiSZU/hqdefault.jpg"
     },
     {
       "video_id": "ZNqbh9oTvmY",
@@ -960,15 +942,6 @@
       "channel_title": "Ernie Ball",
       "channel_id": "UC9Wd_EiD8gAly1qwF4OZSSA",
       "thumbnail_url": "https://i.ytimg.com/vi/h4z8KJxiq0s/hqdefault.jpg"
-    },
-    {
-      "video_id": "PQCUOzPZSx8",
-      "title": "Dinosaur Jr. - &quot;Feel the Pain&quot; live in Germany (1997) #dinosaurjr #jmascis #90salternative",
-      "description": "Dinosaur Jr. plays \"Feel the Pain\" live in Germany. The long-running alternative rock band, fronted by guitar virtuoso J Mascis, had ...",
-      "published_at": "2026-06-11T23:20:04Z",
-      "channel_title": "Channel 80",
-      "channel_id": "UC57ov99ruLVkQTskhRqK9Ow",
-      "thumbnail_url": "https://i.ytimg.com/vi/PQCUOzPZSx8/hqdefault.jpg"
     },
     {
       "video_id": "ruBmFDDQLNU",
