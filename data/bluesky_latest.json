@@ -14,10 +14,34 @@
   ],
   "retention_days": 180,
   "max_results": 500,
-  "fetched_at_utc": "2027-01-01 00:48 UTC",
-  "fetched_at_iso": "2027-01-01T00:48:48Z",
+  "fetched_at_utc": "2027-01-01 03:35 UTC",
+  "fetched_at_iso": "2027-01-01T03:35:29Z",
   "result_count": 500,
   "posts": [
+    {
+      "uri": "at://did:plc:6566tpbrxjjurok6l4y5fghy/app.bsky.feed.post/3n5z7hrihsk24",
+      "handle": "ameliamagjik.bsky.social",
+      "text": "Posting this a lot lately and ill donit again untilr youve all listened to the lyrics and appreciated the fine line described also kow we leave the typos youtu.be/JXkN3nJyWEA?...",
+      "timestamp": "2027-01-01T03:01:32.810000Z"
+    },
+    {
+      "uri": "at://did:plc:gsf64uquarh7mdocyysdksa6/app.bsky.feed.post/3n5z6zp2qrq2j",
+      "handle": "cyclegearcompass.bsky.social",
+      "text": "Today on cyclegearcompass.com: 9 reads on cycling jersey \ud83d\udc47\n\n5 Best Dinosaur Jr Cycling Jersey Picks for Dino Fans in 2026\n\n#Cycling #BikeGear",
+      "timestamp": "2027-01-01T02:53:12Z"
+    },
+    {
+      "uri": "at://did:plc:h3bfqkbetgxztjbkmpsylpfq/app.bsky.feed.post/3n5z3qrv2kd26",
+      "handle": "hoopinion.bsky.social",
+      "text": "Grace Ives - Girlfriend \nTwisted Teens (x3)\nSweeping Promises - You Say I Romanticize\nSharp Pins - Mod Mayday 23\nSunday Mourners - A-Rhythm Absolute\nWestside Cowboy - It Goes On\nDinosaur Jr. - There Near\nThe Mountain Goats - Days\nThe Outfit - Preservers Of The Pearl\nWishy - Nature\u2019s Pill",
+      "timestamp": "2027-01-01T01:55:00.240000Z"
+    },
+    {
+      "uri": "at://did:plc:ksx2gcebccuz3uh4w5sdna3h/app.bsky.feed.post/3n5yyy5w5as27",
+      "handle": "dojoshibagaki.bsky.social",
+      "text": "Rebound by Sebadoh is one of the finest pop songs ever recorded.",
+      "timestamp": "2027-01-01T01:05:26.514000Z"
+    },
     {
       "uri": "at://did:plc:pvi2olkk2zh6x64qyir5bbfg/app.bsky.feed.post/3n5ywg3522i2n",
       "handle": "95nowplaying.bsky.social",
@@ -2993,30 +3017,6 @@
       "handle": "95nowplaying.bsky.social",
       "text": "Dinosaur Jr. - Start Choppin\n95bFM Drive with Matthew Crawley\n2026-12-14 18:49 NZDT",
       "timestamp": "2026-12-14T05:49:26.696834Z"
-    },
-    {
-      "uri": "at://did:plc:cws2ebrax3t3ciqs6i5uw5js/app.bsky.feed.post/3n4m3cvk3bs2c",
-      "handle": "rynoisneato.bsky.social",
-      "text": "\u201cGet me a bucket\u201d youtu.be/h94x1r5-vyw?...",
-      "timestamp": "2026-12-14T04:17:26.090000Z"
-    },
-    {
-      "uri": "at://did:plc:gjhjedzpk5uyvtozjyu46eqq/app.bsky.feed.post/3n4m2rjjhys2f",
-      "handle": "doglouse.bsky.social",
-      "text": "Jesus Lizard opening for Nivana and Dinosaur Jr (Green Mind tour) summer 1991. Liked Dinosaur Jr but mainly was there for Nirvana (yes I\u2019m totally cool and liked them before Nevermind \ud83d\ude1c) but the Jesus Lizard unexpectedly blew me away.",
-      "timestamp": "2026-12-14T04:07:43.055000Z"
-    },
-    {
-      "uri": "at://did:plc:scs6emtd7j7f42ngktwpc7fz/app.bsky.feed.post/3n4lnyyjkxz2v",
-      "handle": "surlykilljoy.bsky.social",
-      "text": "Played Everything At Once\n\nby Dinosaur Jr.",
-      "timestamp": "2026-12-14T00:19:14Z"
-    },
-    {
-      "uri": "at://did:plc:4jvrgkf65mxh75lws3ckwb2x/app.bsky.feed.post/3n4lis4gxle2d",
-      "handle": "radiok-playlist.bsky.social",
-      "text": "Song: Crest (Bbc Live Version, John Peel)\nArtist: Sebadoh\nAlbum: Harmacy (30th Anniversary Expanded Edition) (2026)\nTime: 4:44 PM\nDJ: DJ Cicada",
-      "timestamp": "2026-12-13T22:45:55.397000Z"
     }
   ]
 }
