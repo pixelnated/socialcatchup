@@ -13,10 +13,43 @@
   ],
   "retention_days": 180,
   "max_results": 500,
-  "fetched_at_utc": "2027-01-01 18:21 UTC",
-  "fetched_at_iso": "2027-01-01T18:21:08Z",
-  "result_count": 86,
+  "fetched_at_utc": "2027-01-01 21:19 UTC",
+  "fetched_at_iso": "2027-01-01T21:19:32Z",
+  "result_count": 89,
   "posts": [
+    {
+      "id": "17922713235265104",
+      "permalink": "https://www.instagram.com/reel/DhqpSdwSBwT/",
+      "timestamp": "2027-01-01T20:20:35Z",
+      "caption": "#dinosaurjr they always come cover \n(i messed up alot im new to jazzmasta)",
+      "media_type": "VIDEO",
+      "media_count": 1,
+      "hashtags": [
+        "dinosaurjr"
+      ]
+    },
+    {
+      "id": "17987386233137501",
+      "permalink": "https://www.instagram.com/p/DhqpALAE7_I/",
+      "timestamp": "2027-01-01T20:17:05Z",
+      "caption": "Negative creep",
+      "media_type": "CAROUSEL_ALBUM",
+      "media_count": 1,
+      "hashtags": [
+        "dinosaurjr"
+      ]
+    },
+    {
+      "id": "17902362051654208",
+      "permalink": "https://www.instagram.com/p/Dhql-TgHWWE/",
+      "timestamp": "2027-01-01T19:50:37Z",
+      "caption": "THE REPLACEMENTS\n\nLimited to a one-time run and available until this coming Sunday January 3rd at 11:45pm central time. Screen printed on Comfort Colors blanks. These are PREORDER ONLY. No extras will be made outside of orders. \n\n#thereplacements #paulwesterberg #huskerdu #dinosaurjr #pavement",
+      "media_type": "CAROUSEL_ALBUM",
+      "media_count": 1,
+      "hashtags": [
+        "dinosaurjr"
+      ]
+    },
     {
       "id": "17927326572532857",
       "permalink": "https://www.instagram.com/p/DhqWHfJJegB/",
