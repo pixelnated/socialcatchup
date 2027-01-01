@@ -14,10 +14,34 @@
   ],
   "retention_days": 180,
   "max_results": 500,
-  "fetched_at_utc": "2026-12-31 21:32 UTC",
-  "fetched_at_iso": "2026-12-31T21:32:51Z",
+  "fetched_at_utc": "2027-01-01 00:48 UTC",
+  "fetched_at_iso": "2027-01-01T00:48:48Z",
   "result_count": 500,
   "posts": [
+    {
+      "uri": "at://did:plc:pvi2olkk2zh6x64qyir5bbfg/app.bsky.feed.post/3n5ywg3522i2n",
+      "handle": "95nowplaying.bsky.social",
+      "text": "Dinosaur Jr. - Get Me\nLand Of The Good Groove with Murray Cammick\n2027-01-01 13:19 NZDT",
+      "timestamp": "2027-01-01T00:19:26.879316Z"
+    },
+    {
+      "uri": "at://did:plc:vshy5cdxtwlfaljivehqqzq4/app.bsky.feed.post/3n5yu66bg4k2w",
+      "handle": "hoistthatrag.bsky.social",
+      "text": "HONOURABLE MENTIONS\nThe Alabama Shakes, Fcukers, Marilyn Manson, Silversun Pick Ups, Metric, Dinosaur Jr., Gooey Cookie, PISS, Death Cab For Cutie, The Avalanches, Boy Golden, Everlast, Les Claypool/Lennon Delirium, Jack White, Thundercat, NIN, Neil Young, U2.",
+      "timestamp": "2026-12-31T23:39:19.507000Z"
+    },
+    {
+      "uri": "at://did:plc:vshy5cdxtwlfaljivehqqzq4/app.bsky.feed.post/3n5ytsvuifs2w",
+      "handle": "hoistthatrag.bsky.social",
+      "text": "My top Albums of 2026\n\n2026 seemed very much like 1996: new Weezer, new Goldfinger, new Social Distortion, new Sublime, new RATM (Tom Morello), new Manson, new Dinosaur Jr., new U2.  As well, lots of protest albums.",
+      "timestamp": "2026-12-31T23:33:01.595000Z"
+    },
+    {
+      "uri": "at://did:plc:4jvrgkf65mxh75lws3ckwb2x/app.bsky.feed.post/3n5yr4dnfus2i",
+      "handle": "radiok-playlist.bsky.social",
+      "text": "Song: Crest (Bbc Live Version, John Peel)\nArtist: Sebadoh\nAlbum: Harmacy (30th Anniversary Expanded Edition)\nTime: 4:43 PM\nDJ: DJ Bruce Lee",
+      "timestamp": "2026-12-31T22:44:36.656000Z"
+    },
     {
       "uri": "at://did:plc:viixj6ds4mcu6job7jcsnwon/app.bsky.feed.post/3n5ymqym2rs2w",
       "handle": "bonio77.bsky.social",
@@ -2993,30 +3017,6 @@
       "handle": "radiok-playlist.bsky.social",
       "text": "Song: Crest (Bbc Live Version, John Peel)\nArtist: Sebadoh\nAlbum: Harmacy (30th Anniversary Expanded Edition) (2026)\nTime: 4:44 PM\nDJ: DJ Cicada",
       "timestamp": "2026-12-13T22:45:55.397000Z"
-    },
-    {
-      "uri": "at://did:plc:qskh6nwze4hsygaodrgdxzur/app.bsky.feed.post/3n4lfdq3dlf2z",
-      "handle": "vortexradio.bsky.social",
-      "text": "\ud83d\udd34 LIVE: Vortex Night \ud83c\udfb8 (Shoegaze & Alternatif)\n\ud83c\udfb5 Dinosaur Jr. - Freak Scene\n\n\u25b6\ufe0f \u00c9couter : lesonduvortex.net\n\ud83d\udcac Discord\n\n#VortexWave #DinosaurJr #AlternativeRock #NoiseRock #90s ",
-      "timestamp": "2026-12-13T21:44:11.507830Z"
-    },
-    {
-      "uri": "at://did:plc:fblk27rxhe5qgjpx3qka2ojm/app.bsky.feed.post/3n4le4yqcd22x",
-      "handle": "rainartchik.bsky.social",
-      "text": "I love Dinosaur Jr",
-      "timestamp": "2026-12-13T21:22:32.053000Z"
-    },
-    {
-      "uri": "at://did:plc:fblk27rxhe5qgjpx3qka2ojm/app.bsky.feed.post/3n4ldjkdpbc2x",
-      "handle": "rainartchik.bsky.social",
-      "text": "",
-      "timestamp": "2026-12-13T21:11:39.425000Z"
-    },
-    {
-      "uri": "at://did:plc:5ncgj7twq5ypb7fia3dwzg36/app.bsky.feed.post/3n4ld65iwik2k",
-      "handle": "benodell.bsky.social",
-      "text": "Dinosaur Jr. - Forget the Swan",
-      "timestamp": "2026-12-13T21:05:16.866000Z"
     }
   ]
 }
