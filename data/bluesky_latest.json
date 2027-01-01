@@ -14,10 +14,16 @@
   ],
   "retention_days": 180,
   "max_results": 500,
-  "fetched_at_utc": "2027-01-01 12:36 UTC",
-  "fetched_at_iso": "2027-01-01T12:36:12Z",
+  "fetched_at_utc": "2027-01-01 15:33 UTC",
+  "fetched_at_iso": "2027-01-01T15:33:42Z",
   "result_count": 500,
   "posts": [
+    {
+      "uri": "at://did:plc:axkmzmpw7mbtkvivxpabo76u/app.bsky.feed.post/3n62awo2wbc2f",
+      "handle": "lucasgracc.bsky.social",
+      "text": "Dinosaur Jr - Bug",
+      "timestamp": "2027-01-01T13:00:26.010000Z"
+    },
     {
       "uri": "at://did:plc:3jx3qfntupftvbb22eidcpxn/app.bsky.feed.post/3n6274epxw22w",
       "handle": "famousblue.bsky.social",
@@ -3011,12 +3017,6 @@
       "handle": "slaanice.bsky.social",
       "text": "for @surber.bsky.social and the real bucket heads\n\nmusic.youtube.com/watch?v=8Td3...",
       "timestamp": "2026-12-14T14:16:01.031000Z"
-    },
-    {
-      "uri": "at://did:plc:tv6pcs5vwstpeoh4td35q5l5/app.bsky.feed.post/3n4mw7egzu42h",
-      "handle": "kdugradio.bsky.social",
-      "text": "\ud83c\udfb5 Now playing on KDUG: Dinosaur Jr. - In a Jar\nListen: kdugradio.com",
-      "timestamp": "2026-12-14T12:18:38.484055Z"
     }
   ]
 }
