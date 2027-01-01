@@ -14,10 +14,22 @@
   ],
   "retention_days": 180,
   "max_results": 500,
-  "fetched_at_utc": "2027-01-01 06:40 UTC",
-  "fetched_at_iso": "2027-01-01T06:40:53Z",
+  "fetched_at_utc": "2027-01-01 09:33 UTC",
+  "fetched_at_iso": "2027-01-01T09:33:05Z",
   "result_count": 500,
   "posts": [
+    {
+      "uri": "at://did:plc:ji4ufusq2h7xbi6ulzbirzfq/app.bsky.feed.post/3n5zuwrthlc22",
+      "handle": "mmmdreik.bsky.social",
+      "text": "youtube.com/watch?v=UJey...\n\nGood morning 2027.\n\n#MusicSky \n#DinosaurJr",
+      "timestamp": "2027-01-01T09:25:45.063000Z"
+    },
+    {
+      "uri": "at://did:plc:psdu5qt2tv5fopt5dc5vnbxj/app.bsky.feed.post/3n5zuodozcn2v",
+      "handle": "bbcradio6musicbot.bsky.social",
+      "text": "BBC Radio 6 Music\nNemone\n\nNow Playing\nDinosaur Jr.\nFreak Scene",
+      "timestamp": "2027-01-01T09:21:00.247631Z"
+    },
     {
       "uri": "at://did:plc:r62qixbqqk4zqt6vdzc4x3up/app.bsky.feed.post/3n5zjdg6efc25",
       "handle": "therealnbw.bsky.social",
@@ -3005,18 +3017,6 @@
       "handle": "double.jplays.au",
       "text": "#NowPlaying\n\ud83d\udd58 9:23 pm\n\n\ud83c\udfb5 Take A Run At The Sun\n\ud83e\uddd1\u200d\ud83c\udfa4 Dinosaur Jr.\n\ud83d\udcbf Hand It Over\n\n\ud83c\udfa7 Apple Music\n\n\ud83d\udcdd Lyrics",
       "timestamp": "2026-12-14T10:23:32Z"
-    },
-    {
-      "uri": "at://did:plc:lm7qr3eg7qtqxnufvolcmcba/app.bsky.feed.post/3n4mmbiowhs2z",
-      "handle": "georgiosmasman.bsky.social",
-      "text": "\"the most agape rock music to have come out of America this year\" and calling the band \"the missing link between H\u00fcsker D\u00fc and REM\" #NME \n\n#OnThisDay December 14, 1987 #dinosaurjr released 'You're Living All Over Me'. \n\n#musicsky #alternative #indiemusic #80smusic #80s #otd #rockmusic #rockhistory",
-      "timestamp": "2026-12-14T09:20:52.674000Z"
-    },
-    {
-      "uri": "at://did:plc:hhqs222ttz7vjbzp23g3bi52/app.bsky.feed.post/3n4mcroqbcs26",
-      "handle": "nicholas-t.bsky.social",
-      "text": "Dinosaur Jr. -  youtu.be/9lN8we7ErgA?...",
-      "timestamp": "2026-12-14T06:30:58.463000Z"
     }
   ]
 }
