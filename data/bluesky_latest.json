@@ -14,10 +14,34 @@
   ],
   "retention_days": 180,
   "max_results": 500,
-  "fetched_at_utc": "2027-01-02 00:42 UTC",
-  "fetched_at_iso": "2027-01-02T00:42:27Z",
+  "fetched_at_utc": "2027-01-02 03:33 UTC",
+  "fetched_at_iso": "2027-01-02T03:33:18Z",
   "result_count": 500,
   "posts": [
+    {
+      "uri": "at://did:plc:i2ewbculglkeq4xyn7torxy5/app.bsky.feed.post/3n63pxi2yj224",
+      "handle": "queengizzard.bsky.social",
+      "text": "it is my goal to get YOU into dinosaur jr this year",
+      "timestamp": "2027-01-02T03:01:59.149000Z"
+    },
+    {
+      "uri": "at://did:plc:i2ewbculglkeq4xyn7torxy5/app.bsky.feed.post/3n63pkerwsk24",
+      "handle": "queengizzard.bsky.social",
+      "text": "open.spotify.com/track/2blB4z...",
+      "timestamp": "2027-01-02T02:54:39.499000Z"
+    },
+    {
+      "uri": "at://did:plc:3ocf4yrao7zwr77mwq2cj75o/app.bsky.feed.post/3n63otjgmkk2z",
+      "handle": "smallupsetter.bsky.social",
+      "text": "",
+      "timestamp": "2027-01-02T02:41:52.601000Z"
+    },
+    {
+      "uri": "at://did:plc:zgr7lbhrbbhb3pfm77ull4ds/app.bsky.feed.post/3n63m3cvh7k2z",
+      "handle": "thiccceywicket.bsky.social",
+      "text": "Lambchop - Punching the Clown\nJess Williamson - A Mile South of Heaven\nTwisted Teens - Blame the Clown/Florida Water Blues/The Holy Cross Tigers\nStar Moles - Highway to Hell\nBroken Social Scene - Remember the Humans\nThis is Lorelei - The Singer in my Band\nDinosaur Jr. - There Near",
+      "timestamp": "2027-01-02T01:52:32.974000Z"
+    },
     {
       "uri": "at://did:plc:34w6p2nygxpqkiqbkrnq56ip/app.bsky.feed.post/3n63fqrfxse2u",
       "handle": "double.jplays.au",
@@ -2993,30 +3017,6 @@
       "handle": "namcitsale.bsky.social",
       "text": "Drove to and from work to Where You Been by Dinosaur Jr.\nyoutu.be/Z_-JapMQUPQ?...",
       "timestamp": "2026-12-14T20:11:52.319000Z"
-    },
-    {
-      "uri": "at://did:plc:ygofa6cot6o3mgek5zhplgi6/app.bsky.feed.post/3n4nq4rvbvk23",
-      "handle": "discosfup.bsky.social",
-      "text": "A m\u00ed es que creo que me gustan todos, incluso los que no est\u00e1 Lou Barlow. El de este a\u00f1o, ya lo dije, m\u00e1s de lo mismo y para qu\u00e9 otra cosa si son los mejores haciendo eso.",
-      "timestamp": "2026-12-14T20:02:29.248000Z"
-    },
-    {
-      "uri": "at://did:plc:lpoaw4rbbtktyfapduar6g2t/app.bsky.feed.post/3n4nolykzce2n",
-      "handle": "astra-radio.bsky.social",
-      "text": "Dinosaur Jr. venden There Near, su \u00faltimo disco, en disquete (40 libras) y MiniDisc (75 libras) en su web. Son ediciones limitadas y numeradas, y el MiniDisc trae dos temas exclusivos: Stay Warm y Broke the Bubble.",
-      "timestamp": "2026-12-14T19:35:10.969000Z"
-    },
-    {
-      "uri": "at://did:plc:vlov3iasi6gfz7l3xmfg3jyx/app.bsky.feed.post/3n4nod6n7o22y",
-      "handle": "mattshoelace.bsky.social",
-      "text": "You\u2019re going to miss all my posts about dinosaur jr - how\u2019d you pin that one on me",
-      "timestamp": "2026-12-14T19:30:16.457000Z"
-    },
-    {
-      "uri": "at://did:plc:ygofa6cot6o3mgek5zhplgi6/app.bsky.feed.post/3n4nnw7tius2m",
-      "handle": "discosfup.bsky.social",
-      "text": "No s\u00f3lo el mejor disco de Dinosaur Jr, sino uno de los mejores de la m\u00fasica alternativa, uno que Nirvana saquea sin pudor, lleno de ruido, s\u00ed, pero tambi\u00e9n de melod\u00edas. Y con su canci\u00f3n definitiva. \nyoutu.be/4WAFdBU88bg",
-      "timestamp": "2026-12-14T19:23:01.506000Z"
     }
   ]
 }
