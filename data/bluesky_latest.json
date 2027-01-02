@@ -14,10 +14,28 @@
   ],
   "retention_days": 180,
   "max_results": 500,
-  "fetched_at_utc": "2027-01-02 12:32 UTC",
-  "fetched_at_iso": "2027-01-02T12:32:57Z",
+  "fetched_at_utc": "2027-01-02 15:32 UTC",
+  "fetched_at_iso": "2027-01-02T15:32:51Z",
   "result_count": 500,
   "posts": [
+    {
+      "uri": "at://did:plc:tv6pcs5vwstpeoh4td35q5l5/app.bsky.feed.post/3n64yhcbbxr2a",
+      "handle": "kdugradio.bsky.social",
+      "text": "\ud83c\udfb5 Now playing on KDUG: Dinosaur Jr. - Little Fury Things\nListen: kdugradio.com",
+      "timestamp": "2027-01-02T15:06:39.561132Z"
+    },
+    {
+      "uri": "at://did:plc:4jvrgkf65mxh75lws3ckwb2x/app.bsky.feed.post/3n64xso5ma62z",
+      "handle": "radiok-playlist.bsky.social",
+      "text": "Song: Little Fury Things\nArtist: Dinosaur Jr.\nAlbum: You're Living All Over Me\nTime: 8:55 AM\nDJ: Variety Mix",
+      "timestamp": "2027-01-02T14:55:07.273000Z"
+    },
+    {
+      "uri": "at://did:plc:mmurf625poxr3v4f4bukrnzv/app.bsky.feed.post/3n64we3umfc2h",
+      "handle": "stereohysteria.bsky.social",
+      "text": "Happy new year - enjoy 2 hours of 2026's best music by @ratboysband.bsky.social, @kiwijrgroup.bsky.social, @thetammyshine.bsky.social, @themountaingoats.bsky.social, @tmbg.bsky.social, @cheekface.bsky.social, @joepernice.bsky.social, @plasticsoulmusic.bsky.social, @decemberists.bsky.social and more!",
+      "timestamp": "2027-01-02T14:29:04.749000Z"
+    },
     {
       "uri": "at://did:plc:6smdztjrq7bjjlojkrnpcnxm/app.bsky.feed.post/3n64j625rp223",
       "handle": "worbler.bsky.social",
@@ -2999,24 +3017,6 @@
       "handle": "kalxplaylist.bsky.social",
       "text": "6:09\u202fPM \"No Friends\" by \ud835\udc03\ud835\udc22\ud835\udc27\ud835\udc28\ud835\udc2c\ud835\udc1a\ud835\udc2e\ud835\udc2b \ud835\udc09\ud835\udc2b.\nfrom \ud835\udc47\u210e\ud835\udc52\ud835\udc5f\ud835\udc52 \ud835\udc41\ud835\udc52\ud835\udc4e\ud835\udc5f (Jagjaguwar) #nowplaying",
       "timestamp": "2026-12-15T02:11:04.495000Z"
-    },
-    {
-      "uri": "at://did:plc:6vwzq6ohuaspqpg3sa6ebsgw/app.bsky.feed.post/3n4od6ctjgs2j",
-      "handle": "new3rd.bsky.social",
-      "text": "\u4f1d\u8aac\u306e\u30aa\u30eb\u30bf\u30ca\u30d0\u30f3\u30c9Dinosaur Jr.\u304c\u6771\u4eac\u30d5\u30a7\u30f3\u30c0\u30fc\u5e97\u3067\u7279\u5225\u30a4\u30d9\u30f3\u30c8\u3092\u958b\u50ac\uff01 #\u6771\u4eac\u90fd #\u6e0b\u8c37\u533a #\u30d5\u30a7\u30f3\u30c0\u30fc #\u6771\u4eac\u30a4\u30d9\u30f3\u30c8 #Dinosaur_Jr.\n\n\u30aa\u30eb\u30bf\u30ca\u30c6\u30a3\u30d6\u30fb\u30ed\u30c3\u30af\u306e\u5de8\u661f\u3001Dinosaur Jr.\u304c2027\u5e741\u670810\u65e5\u306b\u6771\u4eac\u306e\u30d5\u30a7\u30f3\u30c0\u30fc\u65d7\u8266\u5e97\u3067\u7279\u5225\u30a4\u30d9\u30f3\u30c8\u3092\u5b9f\u65bd\u3002\u89b3\u89a7\u8005\u306f\u62bd\u9078\u3067\u306e\u3054\u62db\u5f85\u3002",
-      "timestamp": "2026-12-15T01:43:18Z"
-    },
-    {
-      "uri": "at://did:plc:g5hh2ts676cksqx37jaxl4if/app.bsky.feed.post/3n4ocgzdzii2b",
-      "handle": "entamerush.bsky.social",
-      "text": "\u7c73\u56fd\u306e\u30aa\u30eb\u30bf\u30ca\u30c6\u30a3\u30d6\u30fb\u30ed\u30c3\u30af\u30d0\u30f3\u30c9\u3092\u4ee3\u8868\u3059\u308b\u3010Dinosaur Jr.\u3011\u30d5\u30a7\u30f3\u30c0\u30fc\u65d7\u8266\u5e97\u30a4\u30d9\u30f3\u30c8\u306b\u51fa\u6f14\u6c7a\u5b9a\uff012027\u5e741\u670810\u65e5\uff08\u65e5\uff09\u958b\u50ac",
-      "timestamp": "2026-12-15T01:30:19Z"
-    },
-    {
-      "uri": "at://did:plc:6smdztjrq7bjjlojkrnpcnxm/app.bsky.feed.post/3n4oaal6hbj2a",
-      "handle": "worbler.bsky.social",
-      "text": "now playing on uncertain.fm \u00bb\u00a0The 6ths, \"In The City In The Rain (with Lou Barlow)\"",
-      "timestamp": "2026-12-15T00:50:55.860780Z"
     }
   ]
 }
